@@ -13,7 +13,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": "main-npcs-portaits/Alexander-Raiku.png",
     "imageStatus": null,
-    "summary": "Alexander Raiku is recorded in the SRX Information Archive as Government Leadership, Civilian Administration.",
+    "summary": "Alexander Raiku is recorded in the SRX Public Archive as Government Leadership, Civilian Administration.",
     "body": [],
     "facts": [
       [
@@ -92,10 +92,10 @@
           ]
         ],
         "notes": [
-          "Mother: Xanos Ariada (Pyrowolf Clan) — DECEASED (Killed by Raiders at Dreadfast Keep)",
+          "Mother: Xanos Ariada (Pyrowolf Clan, Ariada branch) — DECEASED (Killed by Raiders at Dreadfast Keep)",
           "Aunt: Jasmine Pyrce (Sephiroth's half-sister)",
           "Son: Arthas Raiku (Age 18; Current President of Shinra Kingdom)",
-          "Wife: Jeanna Pyrowolf (Pyrowolf Clan; mother of Arthas)"
+          "Wife: Jeanna Plumba (Pyrowolf Clan, Plumba branch; mother of Arthas)"
         ]
       },
       {
@@ -115,7 +115,7 @@
             "Vice President of the Shinra Kingdom"
           ],
           [
-            "Secondary Title (approximately twenty years ago)",
+            "Secondary Title (SA era)",
             "President of the Republic of Shinra"
           ],
           [
@@ -124,7 +124,7 @@
           ],
           [
             "Period of Service",
-            "Founding through 3120 CE"
+            "Founding through present (3120 CE)"
           ],
           [
             "Joined SRX",
@@ -170,19 +170,19 @@
           ]
         ],
         "notes": [
-          "Zoey Cinclaire (romantic connection, approximately twenty years ago)",
+          "Zoey Cinclaire (romantic connection, SA era)",
           "Xeria Silveredge/Ayame (diplomatic and security partnership)",
           "Sephiroth Raiku (father)",
           "Arthas Raiku (son)",
-          "Jeanna Pyrowolf (wife/spouse)"
+          "Jeanna Plumba (wife/spouse)"
         ]
       }
     ],
     "highlights": [
-      "Mother: Xanos Ariada (Pyrowolf Clan) — DECEASED (Killed by Raiders at Dreadfast Keep)",
+      "Mother: Xanos Ariada (Pyrowolf Clan, Ariada branch) — DECEASED (Killed by Raiders at Dreadfast Keep)",
       "Aunt: Jasmine Pyrce (Sephiroth's half-sister)",
       "Son: Arthas Raiku (Age 18; Current President of Shinra Kingdom)",
-      "Wife: Jeanna Pyrowolf (Pyrowolf Clan; mother of Arthas)"
+      "Wife: Jeanna Plumba (Pyrowolf Clan, Plumba branch; mother of Arthas)"
     ],
     "related": [],
     "source": "data/srx_database/dossiers/ALEXANDER_RAIKU_DOSSIER.md"
@@ -198,7 +198,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Chaz M. Asheline is recorded in the SRX Information Archive as Founding Member, Scientific R&D Director.",
+    "summary": "Chaz M. Asheline is recorded in the SRX Public Archive as Founding Member, Scientific R&D Director.",
     "body": [],
     "facts": [
       [
@@ -366,7 +366,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Dalton Tobi Rogers is recorded in the SRX Information Archive as Turk Member (Gen 4) / Field Operative.",
+    "summary": "Dalton Tobi Rogers is recorded in the SRX Public Archive as Turk Member (Gen 4) / Field Operative.",
     "body": [],
     "facts": [
       [
@@ -465,7 +465,7 @@
         "facts": [],
         "notes": [
           "Federation HQ — Primary command; research director status (implied)",
-          "SRX — Founding-era Gen 4 Turk member; briefly served as acting command (3098 CE)",
+          "SRX — Gen 4 Turk member; briefly served as acting command (3098 CE)",
           "Alexander Raiku (worked under his formalized command post-3098)",
           "Sephiroth Raiku (served under during brief pre-death period)",
           "Zoey Cinclaire (referenced in private lab scene; assisted with lab setup post-departure)",
@@ -476,7 +476,7 @@
       {
         "title": "KNOWN CONTACTS & ASSOCIATES",
         "paragraphs": [
-          "| Name | Relationship | Last Confirmed Contact | Status | |---|---|---|---| | Zoey Cinclaire | Co-operative (post-departure) | Private lab scene (undated) | Active / Gen 4 Advisory | | Alexander Raiku | Formalized commanding officer | BFE era | Active / Gen 6 VP | | Sephiroth Raiku | Commanding officer (pre-death) | March 3098 CE | [DECEASED/VOID] | | The Turks roster | Peer operatives | BFE era | Mixed status | | Lil Hal | Companion/puppet | Current | Active (with Dalton) | | Federation HQ command | Current superior officers | Ongoing | [UNKNOWN IDENTITIES] |"
+          "| Name | Relationship | Last Confirmed Contact | Status | |---|---|---|---| | Zoey Cinclaire | Co-operative (post-departure) | Private lab scene (undated) | Deceased (3118 CE) | | Alexander Raiku | Formalized commanding officer | BFE era | Active / Gen 6 VP | | Sephiroth Raiku | Commanding officer (pre-death) | March 3098 CE | [DECEASED/VOID] | | The Turks roster | Peer operatives | BFE era | Mixed status | | Lil Hal | Companion/puppet | Current | Active (with Dalton) | | Federation HQ command | Current superior officers | Ongoing | [UNKNOWN IDENTITIES] |"
         ],
         "facts": [],
         "notes": []
@@ -497,7 +497,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Drakath Everlasting Amaranth is recorded in the SRX Information Archive as The One That Was Never Meant To Be Born.",
+    "summary": "Drakath Everlasting Amaranth is recorded in the SRX Public Archive as The One That Was Never Meant To Be Born.",
     "body": [],
     "facts": [
       [
@@ -587,7 +587,7 @@
           ],
           [
             "Position Titles",
-            "Turks Member (Combat Specialist), First Lord of DeathShade Citadel (3120 CE)"
+            "Turks Member (Combat Specialist), First Lord of DeathShade Citadel (current)"
           ],
           [
             "Rank",
@@ -614,7 +614,7 @@
           ],
           [
             "Secondary",
-            "SRX (approximately twenty years ago operational partnership)"
+            "SRX (SA-era operational partnership)"
           ],
           [
             "Allied",
@@ -655,14 +655,14 @@
           "Kaitlyn Deathshade (First Queen; co-parent of Tamashii)",
           "Tamashii Everlasting Deathshade (daughter; age ~12)",
           "Kelborn DeathShade (brother-in-law/family connection)",
-          "Zoey Cinclaire (fiancée, engaged approximately twenty years ago; relationship evolved into co-parental structure)",
+          "Zoey Cinclaire (fiancée, engaged SA era; relationship evolved into co-parental structure)",
           "Sephiroth Raiku (commanding officer / war ally)",
           "Tamashii Deathshade (field team coordination; noted positive synergy)",
-          "Zoey Cinclaire (DECEASED ~3118 CE; unresolved fae inheritance complications)"
+          "Zoey Cinclaire (DECEASED 3118 CE; unresolved fae inheritance complications)"
         ]
       },
       {
-        "title": "3120 CE STATUS & TRANSITION",
+        "title": "CURRENT STATUS (3120 CE) & TRANSITION",
         "paragraphs": [],
         "facts": [
           [
@@ -704,7 +704,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Drake M. Strider is recorded in the SRX Information Archive as Lead Engineer, Scientific R&D Director.",
+    "summary": "Drake M. Strider is recorded in the SRX Public Archive as Lead Engineer, Scientific R&D Director.",
     "body": [],
     "facts": [
       [
@@ -843,14 +843,14 @@
         "notes": [
           "Sephiroth Raiku (direct superior; mentor; intellectual partner)",
           "Alexander Raiku (government liaison)",
-          "Arthas Raiku (current government liaison, 3120 CE)",
+          "Arthas Raiku (current government liaison)",
           "Tamashii Deathshade (field operation coordination)",
           "Lenta Kagamine (primary android subject for XENO project)",
           "Multiple unnamed research assistants and technicians"
         ]
       },
       {
-        "title": "3120 CE STATUS",
+        "title": "CURRENT STATUS (3120 CE)",
         "paragraphs": [],
         "facts": [
           [
@@ -859,11 +859,11 @@
           ],
           [
             "Record Status",
-            "Minimal documentation of 3120 CE activities; institutional continuity suggests he remains in position"
+            "Minimal documentation of current-era activities; institutional continuity suggests he remains in position"
           ],
           [
             "Project Status",
-            "XENO project and other approximately twenty years ago initiatives presumed ongoing; no completion announcements in public record"
+            "XENO project and other SA-era initiatives presumed ongoing; no completion announcements in public record"
           ]
         ],
         "notes": []
@@ -890,7 +890,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Enishi Yukishiro is recorded in the SRX Information Archive as Founding-Era Operative (Gen 1).",
+    "summary": "Enishi Yukishiro is recorded in the SRX Public Archive as Founding-Era Operative (Gen 1).",
     "body": [],
     "facts": [
       [
@@ -949,7 +949,7 @@
         "facts": [
           [
             "Date of Birth",
-            "Unknown (approximately 3051 CE, age 29 during historic service period)"
+            "Unknown (approximately 3051 CE, age 29 during the founding era)"
           ],
           [
             "Place of Birth",
@@ -989,7 +989,7 @@
         "paragraphs": [],
         "facts": [],
         "notes": [
-          "SRX (Shinra Resurrected X) — Founding member; First Head of The Turks",
+          "SRX (Shinra Robotics and Xenogenetics) — Founding member; First Head of The Turks",
           "Sephiroth Raiku — Direct commanding officer; close professional relationship evidenced by personal deployment authorization",
           "The Turks roster — Recruited and trained founding members of the Investigative Division"
         ]
@@ -1018,7 +1018,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Lenta Iona Cierra Kagamine is recorded in the SRX Information Archive as Turks Member, Investigative Affairs.",
+    "summary": "Lenta Iona Cierra Kagamine is recorded in the SRX Public Archive as Turks Member, Investigative Affairs.",
     "body": [],
     "facts": [
       [
@@ -1108,7 +1108,7 @@
         "facts": [
           [
             "Generation",
-            "4 (Turks founding member)"
+            "4 (Turks member)"
           ],
           [
             "Department",
@@ -1136,10 +1136,10 @@
           ]
         ],
         "notes": [
-          "Activated and recruited as first Turks generation member (alongside Zoey Cinclaire)",
+          "Activated and recruited as a Generation 4 Turks member (alongside Zoey Cinclaire)",
           "Participated in all major Turks operations throughout SA",
           "Underwent sustained damage during combat mission; sent to SRX R&D for repairs",
-          "Status during approximately twenty years ago absence: Nonoperational pending repair completion",
+          "Status during SA-era absence: Nonoperational pending repair completion",
           "Stairway to Heaven operation: ORACLE uplink specialist; Red-eye sensor stream lead",
           "Received bio-mechanical nano skin upgrade during Stairway to Heaven era"
         ]
@@ -1172,7 +1172,7 @@
           "Short attention span; easily bored; prone to distraction",
           "When Focused: Completely different person — defensive, situationally aware, capable fighter",
           "Robotic augmentations create \"near-unstoppable force of power and speed\" when fully charged",
-          "Scheduled for exoskeleton upgrade next quarter (approximately twenty years ago; current status unknown)",
+          "Scheduled for exoskeleton upgrade next quarter (SA era; current status unknown)",
           "Comedic malfunction tendency: Behavior degrades in amusing ways when systems glitch",
           "Social engagement: Unusual high charm score for android suggests either sophisticated AI or deliberate personality modeling",
           "Tactical awareness: Low when routine, exceptional when mission-focused (binary mode switch)"
@@ -1192,7 +1192,7 @@
         ]
       },
       {
-        "title": "3120 CE STATUS",
+        "title": "CURRENT STATUS (3120 CE)",
         "paragraphs": [],
         "facts": [
           [
@@ -1201,7 +1201,7 @@
           ],
           [
             "Operational Role",
-            "Likely continued in Turks or specialized operations role, though reduced from approximately twenty years ago prominence"
+            "Likely continued in Turks or specialized operations role, though reduced from SA-era prominence"
           ]
         ],
         "notes": []
@@ -1222,7 +1222,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for Libro Edgar.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for Libro Edgar.",
     "body": [],
     "facts": [
       [
@@ -1285,7 +1285,7 @@
           ],
           [
             "Birth Date",
-            "Approximately 3076 CE (age 22 at approximately twenty years ago 3098 CE)"
+            "Approximately 3076 CE (age 22 at SA era 3098 CE)"
           ],
           [
             "Family",
@@ -1407,7 +1407,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": "oracle/personnel/portraits/lilith-darkhaven-nightwind.png",
     "imageStatus": null,
-    "summary": "The SRX Information Archive maintains an authorized historical record for Lilith (Nightwind → Darkhaven).",
+    "summary": "The SRX Public Archive maintains an authorized historical record for Lilith (Nightwind → Darkhaven).",
     "body": [
       "| Field | Value | |---|---| | Birth Era | First Age | | Original House | House Nightwind (Elven) | | Current House | House Darkhaven (Vampire) | | Family Status | Matriarch of reformed Darkhaven clan (half-elf/vampire hybrid faction) | | Known Associates | Sephiroth Raiku (turned into vampire by Lilith; fought alongside her); Kallisti DeCairn (served with her) |"
     ],
@@ -1454,7 +1454,7 @@
       ],
       [
         "Physical Changes from Turning",
-        "[RECORD INCOMPLETE]"
+        "[TO BE DOCUMENTED]"
       ],
       [
         "Birth Era",
@@ -1501,7 +1501,7 @@
           "Known Members: Lilith (leader), Sephiroth Raiku (ally/vampire), Kallisti DeCairn (operative)",
           "Base of Operations: [LOCATION UNKNOWN]",
           "Relationship with SRX: [STATUS UNKNOWN — Lilith's connection to SRX/Sephiroth's role to be clarified]",
-          "[ARCHIVE GAP — Activities during the SRX-RIA conflict and later crises remain unrecovered.]"
+          "[DETAILED CHRONICLE NEEDED — What did Lilith and her reformed family do during the SRX-RIA war, BFE, etc.?]"
         ]
       },
       {
@@ -1514,7 +1514,7 @@
           "Original House Darkhaven — Challenged and reformed (status after reformation unclear)",
           "Sephiroth Raiku — Turned into vampire by Lilith; allied fighter; presumed with her",
           "Kallisti DeCairn — Operative; served alongside Lilith; presumed with her",
-          "Reformed Darkhaven Members — roster unrecovered"
+          "Reformed Darkhaven Members — [NAMES NEEDED]"
         ]
       }
     ],
@@ -1533,7 +1533,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": "oracle/notices/madara-hiroshima-wanted-poster.png",
     "imageStatus": null,
-    "summary": "The SRX Information Archive maintains an authorized historical record for Madara Hiroshima.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for Madara Hiroshima.",
     "body": [],
     "facts": [
       [
@@ -1657,7 +1657,7 @@
           "Mari Guerrero (operative; role/loyalty unrecorded)",
           "Jade & Sapphire (founding members; roles unspecified)",
           "Rephiam Congurion (weapons/technology supplier; relationship appears transactional only)",
-          "Kira Hitokii (abducted then recruited; release date March 3098 CE)"
+          "Kira Hitokii (abducted then recruited; release date March 3109 CE)"
         ]
       }
     ],
@@ -1676,7 +1676,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Misaki Anya Promethiae is recorded in the SRX Information Archive as Turks Member, Investigative Affairs.",
+    "summary": "Misaki Anya Promethiae is recorded in the SRX Public Archive as Turks Member, Investigative Affairs.",
     "body": [],
     "facts": [
       [
@@ -1762,7 +1762,7 @@
         "facts": [
           [
             "Generation",
-            "4 (Turks founding member)"
+            "4 (Turks member)"
           ],
           [
             "Department",
@@ -1786,7 +1786,7 @@
           ],
           [
             "XP (Experience Points)",
-            "100,000 (high for approximately twenty years ago operative)"
+            "100,000 (high for SA-era operative)"
           ]
         ],
         "notes": [
@@ -1849,7 +1849,7 @@
         ]
       },
       {
-        "title": "3120 CE STATUS",
+        "title": "CURRENT STATUS (3120 CE)",
         "paragraphs": [],
         "facts": [
           [
@@ -1858,7 +1858,7 @@
           ],
           [
             "Location",
-            "Unspecified in 3120 CE records"
+            "Unspecified in current records"
           ]
         ],
         "notes": []
@@ -1879,7 +1879,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Nico Takahashi is recorded in the SRX Information Archive as Personal Guardian, Protection Specialist.",
+    "summary": "Nico Takahashi is recorded in the SRX Public Archive as Personal Guardian, Protection Specialist.",
     "body": [],
     "facts": [
       [
@@ -1900,7 +1900,7 @@
       ],
       [
         "Current Status",
-        "ACTIVE — Child-form Sephiroth guardian"
+        "ACTIVE — Guardian assignment ended with Sephiroth's fall (3108 CE)"
       ],
       [
         "Birth/Origin",
@@ -1928,7 +1928,7 @@
       ],
       [
         "Position",
-        "Bodyguard to Sephiroth Raiku"
+        "Bodyguard to Sephiroth Raiku (until his fall in 3108 CE)"
       ]
     ],
     "sections": [
@@ -1950,7 +1950,7 @@
           ],
           [
             "Current Residence",
-            "Raiku Estate (presumed with Sephiroth)"
+            "Raiku Estate (presumed)"
           ],
           [
             "Nationality",
@@ -1973,7 +1973,7 @@
           ],
           [
             "Position",
-            "Bodyguard to Sephiroth Raiku"
+            "Bodyguard to Sephiroth Raiku (until his fall in 3108 CE)"
           ],
           [
             "Status",
@@ -1993,18 +1993,13 @@
       "people"
     ],
     "category": "people",
-    "title": "Ren Odinashi",
-    "subtitle": "Ageless ice wielder, pilot, and Kantonian ally",
+    "title": "Odinashi Ren",
+    "subtitle": "SRX personnel archive record",
     "classification": "Authorized Personnel Record",
-    "imagePath": "archive/ren-odinashi.webp",
+    "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Ren Odinashi is an ageless ice wielder from Wofre Ingras whose long record connects Valhalla aviation, the old Dark Order network, and the present strategic alliance with SRX.",
-    "body": [
-      "Ren was born in Wofre Ingras and developed normally until approximately age seven. A near-fatal blizzard triggered his ice abilities; his aging later ceased at the physical appearance of seventeen.",
-      "Roughly twenty years ago, Ren served as a pilot and air-support specialist using the VA-314 stealth helicopter. His record places him within Rephiam Congurion's Valhalla weapons and technology network.",
-      "After the AMTRAC operation, Ren withdrew from the Dark Order and moved into an allied relationship with SRX. The old affiliation is historical and does not represent his present loyalty.",
-      "Modern records retain Ren as an active allied operative with Kantonian ties, extensive aviation experience, and thousands of years of life behind a permanently youthful appearance."
-    ],
+    "summary": "The SRX Public Archive maintains an authorized historical record for Odinashi Ren.",
+    "body": [],
     "facts": [
       [
         "Full Name",
@@ -2074,7 +2069,7 @@
           ],
           [
             "Current Residence",
-            "Unconfirmed in the current record"
+            "UNKNOWN (post-SA status unconfirmed)"
           ],
           [
             "Nationality",
@@ -2094,9 +2089,25 @@
           [
             "Position",
             "Pilot / Air Support (VA-314 Stealth Chopper operations)"
+          ],
+          [
+            "Period of Active Service",
+            "AMTRAC era (March 3109 CE) + [Unrecorded additional missions]"
+          ],
+          [
+            "Status Post-AMTRAC",
+            "Formal withdrawal from Dark Order (March/April 3109 CE)"
           ]
         ],
-        "notes": []
+        "notes": [
+          "Stationed/trained at Kantonia/Valhalla City (military infrastructure access)",
+          "Reported to Rephiam Congurion (superior in weapons supply chain)",
+          "Possessed advanced technical certifications (stealth chopper piloting)",
+          "Unknown if formal Valhalla military commission held",
+          "Listed as member of DeathShade Citadel in compendium index",
+          "Role: [UNSPECIFIED — operational details redacted]",
+          "Status: Active affiliate of militarized state"
+        ]
       },
       {
         "title": "ORGANIZATIONAL AFFILIATIONS",
@@ -2107,15 +2118,15 @@
             "SRX Strategic Alliance (Resolved operative)"
           ],
           [
-            "Historical (approximately twenty years ago)",
+            "Historical (SA era)",
             "The Dark Order (Direct operative — resolved)"
           ],
           [
-            "Associated (approximately twenty years ago)",
+            "Associated (SA era)",
             "Rephiam Congurion / Valhalla weapons supply network (operational detail; resolved)"
           ],
           [
-            "Associated (approximately twenty years ago)",
+            "Associated (SA era)",
             "DeathShade Citadel (Member affiliate; current status aligned with SRX alliance)"
           ],
           [
@@ -2163,7 +2174,7 @@
         ]
       },
       {
-        "title": "3120 CE STATUS & TRANSITION",
+        "title": "CURRENT STATUS (3120 CE) & TRANSITION",
         "paragraphs": [],
         "facts": [
           [
@@ -2172,7 +2183,7 @@
           ],
           [
             "Assessment",
-            "Historical transition completed successfully; reliable allied partner with proven commitment to the SRX alliance framework"
+            "Post-SA transition completed successfully; reliable allied partner with proven commitment to SRX alliance framework"
           ]
         ],
         "notes": []
@@ -2191,15 +2202,10 @@
     "title": "Rephiam Congurion",
     "subtitle": "Military Commander, Infrastructure Operator, Weapons Supplier",
     "classification": "Authorized Personnel Record",
-    "imagePath": "archive/rephiam-congurion.webp",
+    "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Rephiam Congurion is the ruler and military administrator of Kantonia, an independent western technological power allied with SRX.",
-    "body": [
-      "Rephiam emerged from Valhalla's weapons and technology network roughly twenty years ago. His record connects him to experimental aircraft, nanobot systems, automated defenses, and the military infrastructure that preceded modern Kantonia.",
-      "He later established Kantonia as an independent military state on Cubax Island. The C.O.S.C.O. mainframe now supports the country's grid, vehicle materialization, satellite mapping, security systems, and automated Sentinel air patrols.",
-      "Kantonia maintains a formal strategic alliance with SRX while preserving its own government, territory, military, and technological priorities. Older Dark Order supply relationships were dissolved and do not represent Rephiam's present policy.",
-      "Rephiam remains a highly controlled and calculating commander whose public authority rests on military administration, infrastructure management, and technological independence."
-    ],
+    "summary": "Rephiam Congurion is recorded in the SRX Public Archive as Military Commander, Infrastructure Operator, Weapons Supplier.",
+    "body": [],
     "facts": [
       [
         "Full Name",
@@ -2230,7 +2236,7 @@
         "Male"
       ],
       [
-        "Recorded Age (approximately twenty years ago)",
+        "Age (SA Era)",
         "19 years old"
       ],
       [
@@ -2257,7 +2263,7 @@
         "facts": [
           [
             "Birth Date",
-            "Approximately 3079 CE (recorded as age 19 roughly twenty years ago)"
+            "Approximately 3079 CE (SA-era age 19 noted at 3098 CE)"
           ],
           [
             "Current Residence",
@@ -2283,16 +2289,16 @@
             "SRX Strategic Alliance (Formal partner)"
           ],
           [
-            "Historical (approximately twenty years ago)",
+            "Historical (SA era)",
             "The Dark Order (Technology/Weapons supplier — operational detail, resolved)"
           ],
           [
             "Relationship to Dark Order",
-            "Rephiam was Ren Odinashi's superior in the Valhalla supply chain and provided technology, weapons, and operational support to Dark Order missions, including AMTRAC. That relationship was later dissolved as Rephiam formalized an alliance with SRX."
+            "Rephiam was Ren Odinashi's superior in Valhalla supply chain; provided technology, weapons, and operational support to Dark Order missions (including AMTRAC operation). Post-SA, this operational relationship was dissolved as Rephiam formalised alliance with SRX."
           ],
           [
             "Current Status with Dark Order",
-            "Dissolved; no active affiliation"
+            "Dissolved post-SA; no active affiliation"
           ]
         ],
         "notes": []
@@ -2321,13 +2327,13 @@
         "paragraphs": [],
         "facts": [],
         "notes": [
-          "Derrick (historic Kantonian resident)",
-          "Kalona (historic Kantonian resident)",
-          "Chase (historic Kantonian resident)",
-          "Kiro (historic Kantonian resident; also a Dark Order operative)",
-          "Stark (historic Kantonian resident)",
-          "Cory (historic Kantonian resident)",
-          "Multiple unidentified facility personnel at \"The Shack\"",
+          "Derrick (SA-era Kantonia resident)",
+          "Kalona (SA-era Kantonia resident)",
+          "Chase (SA-era Kantonia resident)",
+          "Kiro (SA-era Kantonia resident; also Dark Order operative)",
+          "Stark (SA-era Kantonia resident)",
+          "Cory (SA-era Kantonia resident)",
+          "Multiple [NPC] facility staff at \"The Shack\"",
           "Ren Odinashi (subordinate in supply chain; primary contact point)",
           "Madara Hiroshima (AMTRAC commander; weapons client)",
           "Muphrades Kabis (AMTRAC operative; weapons client)",
@@ -2336,7 +2342,7 @@
         ]
       },
       {
-        "title": "3120 CE STATUS & TRANSITION",
+        "title": "CURRENT STATUS (3120 CE) & TRANSITION",
         "paragraphs": [],
         "facts": [
           [
@@ -2374,7 +2380,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Tamashii Everlasting Deathshade (formal title) is recorded in the SRX Information Archive as Turks Leader, Investigative Affairs.",
+    "summary": "Tamashii Everlasting Deathshade (formal title) is recorded in the SRX Public Archive as Turks Leader, Investigative Affairs.",
     "body": [],
     "facts": [
       [
@@ -2462,7 +2468,7 @@
         "facts": [
           [
             "Generation",
-            "4 (Founding Turks Member)"
+            "4 (Turks Member)"
           ],
           [
             "Department",
@@ -2478,11 +2484,11 @@
           ],
           [
             "Period of Service",
-            "3102 CE – 3108 CE (peak operational period, approximately twenty years ago)"
+            "3102 CE – 3108 CE (peak operational period, SA era)"
           ],
           [
             "Joined SRX",
-            "November 30, 3102 CE (last Turks original recruit)"
+            "November 30, 3102 CE (last recruit of the Generation 4 Turks roster)"
           ],
           [
             "XP (Experience Points)",
@@ -2490,13 +2496,13 @@
           ]
         ],
         "notes": [
-          "First Turks recruit: Kaitlyn Deathshade (3102 CE)",
+          "First recruit of the Generation 4 Turks roster: Kaitlyn Deathshade (3102 CE)",
           "Second: Misaki Promethiae (same date)",
           "Third: Lenta Kagamine (same date)",
           "Fourth: Tamashii Deathshade (November 30, 3102 CE) — became head shortly after recruitment",
           "Rose rapidly to leadership position",
           "Commanded multiple high-classification operations",
-          "Withdrawal from SRX following 3120 CE transition; retained advisory/political role"
+          "Withdrawal from SRX during the Long Silence; retained advisory/political role"
         ]
       },
       {
@@ -2509,11 +2515,11 @@
           ],
           [
             "Secondary",
-            "DeathShade Citadel (Civilian princess role, 3120 CE)"
+            "DeathShade Citadel (Civilian princess role, current)"
           ],
           [
             "Authority",
-            "Direct reporting to Sephiroth Raiku (approximately twenty years ago)"
+            "Direct reporting to Sephiroth Raiku (SA era)"
           ]
         ],
         "notes": []
@@ -2538,7 +2544,7 @@
         ]
       },
       {
-        "title": "3120 CE STATUS & TRANSITION",
+        "title": "CURRENT STATUS (3120 CE) & TRANSITION",
         "paragraphs": [],
         "facts": [
           [
@@ -2559,7 +2565,7 @@
           ],
           [
             "Active Duty",
-            "Unknown in 3120 CE records; presumed focused on civilian leadership and family responsibilities"
+            "Unknown in current records; presumed focused on civilian leadership and family responsibilities"
           ]
         ],
         "notes": []
@@ -2605,7 +2611,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": "npc/Ayame.png",
     "imageStatus": null,
-    "summary": "Ayame Silveredge is recorded in the SRX Information Archive as Deep Cover Intelligence Operative, Special Forces (ANBU Corps).",
+    "summary": "Ayame Silveredge is recorded in the SRX Public Archive as Deep Cover Intelligence Operative, Special Forces (ANBU Corps).",
     "body": [],
     "facts": [
       [
@@ -2685,8 +2691,8 @@
         ],
         "notes": [
           "Brother: Zero Silveredge (not biologically born — cultivated from genetic cells of fallen Silveredge from unmarked grave; first subject fully revived after nearly 5 years dead; kept alive by MM-X2 battle armor; spent 3 years in Stasis Recovery)",
-          "Extended Family: The Silveredge Clan (adoptive family; home destroyed during service mission; all members deceased; home burned)",
-          "Status: Last known surviving members of House Silveredge: Zero and Xeria"
+          "Extended Family: The Silveredge Clan (adoptive family; home destroyed during service mission; most members deceased; home burned)",
+          "Status: Last known surviving members of House Silveredge: Zero, Xeria, and Nico Takahashi (born Graves Silveredge; changed his name after the family fell)"
         ]
       },
       {
@@ -2711,7 +2717,7 @@
           ],
           [
             "Period of Service",
-            "~3098 CE to present (20+ years approximately twenty years ago service documented)"
+            "~3098 CE to present (20+ years SA-era service documented)"
           ],
           [
             "Joined SRX",
@@ -2761,8 +2767,8 @@
     ],
     "highlights": [
       "Brother: Zero Silveredge (not biologically born — cultivated from genetic cells of fallen Silveredge from unmarked grave; first subject fully revived after nearly 5 years dead; kept alive by MM-X2 battle armor; spent 3 years in Stasis Recovery)",
-      "Extended Family: The Silveredge Clan (adoptive family; home destroyed during service mission; all members deceased; home burned)",
-      "Status: Last known surviving members of House Silveredge: Zero and Xeria"
+      "Extended Family: The Silveredge Clan (adoptive family; home destroyed during service mission; most members deceased; home burned)",
+      "Status: Last known surviving members of House Silveredge: Zero, Xeria, and Nico Takahashi (born Graves Silveredge; changed his name after the family fell)"
     ],
     "related": [],
     "source": "data/srx_database/dossiers/XERIA_SILVEREDGE_DOSSIER.md"
@@ -2778,7 +2784,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": "oracle/personnel/portraits/yakumo-kaoryu.png",
     "imageStatus": null,
-    "summary": "Yakumo Kaoryu is recorded in the SRX Information Archive as Interdimensional being, supernatural ally.",
+    "summary": "Yakumo Kaoryu is recorded in the SRX Public Archive as Interdimensional being, supernatural ally.",
     "body": [],
     "facts": [
       [
@@ -2956,7 +2962,7 @@
         ]
       },
       {
-        "title": "3120 CE STATUS",
+        "title": "CURRENT STATUS (3120 CE)",
         "paragraphs": [],
         "facts": [
           [
@@ -2997,12 +3003,12 @@
     "classification": "Authorized Personnel Record",
     "imagePath": "oracle/personnel/portraits/zoey-cinclaire-city.png",
     "imageStatus": null,
-    "summary": "Zoey Cinclaire is recorded in the SRX Information Archive as Turks Member, Urban Development, Acting Director.",
+    "summary": "Zoey Cinclaire is recorded in the SRX Public Archive as Turks Member, Urban Development, Acting Director.",
     "body": [],
     "facts": [
       [
         "Full Name",
-        "Zoey Cinclaire (Birth Name: Zoey Sage Cinclair)"
+        "Zoey Cinclaire (Birth Name: Zoey Sage Cinclaire)"
       ],
       [
         "Alternate Names",
@@ -3072,7 +3078,7 @@
           ]
         ],
         "notes": [
-          "Father: Carlos Cinclair (Founder and owner of The Imperials Organization; lives in Zoey's home Realm)",
+          "Father: Carlos Cinclaire (Founder and owner of The Imperials Organization; lives in Zoey's home Realm)",
           "Mother: Amber Sage Cinclaire (DECEASED — Killed during mission when Zoey was age 10; caused power surge that broke fae-suppression bracelet)",
           "Siblings: Mason Cinclaire (older brother; took over Imperial leadership as father grew ill; carries resentment toward Zoey's mysterious abilities), Blake Cinclaire (half-brother), Melody & Mackenzie (twin half-sisters)",
           "Grandfather: Fae Leader (Head of the Fae; appeared to Zoey in dream state to warn her of death and necessity to master inheritance)",
@@ -3089,7 +3095,7 @@
         "facts": [
           [
             "Generation",
-            "4 (First Turks Recruit)"
+            "4 (First Generation 4 Turks Recruit)"
           ],
           [
             "Department",
@@ -3097,7 +3103,7 @@
           ],
           [
             "Position Titles",
-            "Assistant Director of Urban Development; Acting Director of SRX Military (during Sephiroth's absence); First Turks Recruit"
+            "Assistant Director of Urban Development; Acting Director of SRX Military (during Sephiroth's absence); First Generation 4 Turks Recruit"
           ],
           [
             "Rank",
@@ -3105,7 +3111,7 @@
           ],
           [
             "Period of Service",
-            "3102 CE – 3118 CE (SA through early 3120 CE)"
+            "3102 CE – 3118 CE (SA through the Long Silence)"
           ],
           [
             "Joined SRX",
@@ -3128,7 +3134,7 @@
           ],
           [
             "Historical",
-            "Enemy faction (approximately twenty years ago defection; faction unspecified)"
+            "Enemy faction (SA-era defection; faction unspecified)"
           ],
           [
             "Allied",
@@ -3152,22 +3158,8 @@
           "Drakath Amaranth (fiancé; co-parent engagement proposed)",
           "Barron Nevermore (RIA liaison)",
           "Chasiel Roelhaiphar (contact during BFE period)",
-          "Father: Carlos Cinclair (The Imperials, home Realm)",
+          "Father: Carlos Cinclaire (The Imperials, home Realm)",
           "Brother: Mason Cinclaire (Imperial leadership, home Realm)"
-        ]
-      },
-      {
-        "title": "3120 CE STATUS & DEATH",
-        "paragraphs": [],
-        "facts": [],
-        "notes": [
-          "Death Date: ~3118 CE",
-          "Cause: Complications of Fae inheritance — unresolved ritual, fluctuating powers, grandfather's warning that she was dying",
-          "Mechanism: The Fae claimed her before she could master the inheritance",
-          "Timeline: Two years deceased by 3120 CE opening (3120 CE)",
-          "Statue erected in East Garden (E Garden), Sector 0, Shinra Building grounds",
-          "Honors her contributions during reconstruction era",
-          "Maintained by SRX as memorial to fallen leadership"
         ]
       },
       {
@@ -3196,7 +3188,7 @@
       }
     ],
     "highlights": [
-      "Father: Carlos Cinclair (Founder and owner of The Imperials Organization; lives in Zoey's home Realm)",
+      "Father: Carlos Cinclaire (Founder and owner of The Imperials Organization; lives in Zoey's home Realm)",
       "Mother: Amber Sage Cinclaire (DECEASED — Killed during mission when Zoey was age 10; caused power surge that broke fae-suppression bracelet)",
       "Siblings: Mason Cinclaire (older brother; took over Imperial leadership as father grew ill; carries resentment toward Zoey's mysterious abilities), Blake Cinclaire (half-brother), Melody & Mackenzie (twin half-sisters)",
       "Grandfather: Fae Leader (Head of the Fae; appeared to Zoey in dream state to warn her of death and necessity to master inheritance)",
@@ -3217,7 +3209,7 @@
     "classification": "Public Historical Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for Almao.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for Almao.",
     "body": [],
     "facts": [
       [
@@ -3278,7 +3270,7 @@
     "classification": "Public Historical Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Ayla Kyrissean is recorded in the SRX Information Archive as Dragonlord; Mistress of Dragons.",
+    "summary": "Ayla Kyrissean is recorded in the SRX Public Archive as Dragonlord; Mistress of Dragons.",
     "body": [],
     "facts": [
       [
@@ -3335,11 +3327,11 @@
     ],
     "category": "people",
     "title": "Barron J. Nevermore",
-    "subtitle": "Co-founder and historic commander of the Realm Inspection Agency",
+    "subtitle": "Founder and historic commander of the Realm Inspection Agency",
     "classification": "Public Historical Record",
     "imagePath": "oracle/personnel/portraits/barron-nevermore-gala.png",
     "imageStatus": null,
-    "summary": "Barron J. Nevermore is recorded in the SRX Information Archive as Co-founder and historic commander of the Realm Inspection Agency.",
+    "summary": "Barron J. Nevermore is recorded in the SRX Public Archive as Founder and historic commander of the Realm Inspection Agency.",
     "body": [
       "Nevermore remained a field commander long after becoming a national leader. Public records connect him to the defense of Cameron City, joint containment operations in Cerium, interdimensional threat responses, and the coalition that opposed the weaponization of Eternium.",
       "His reputation was built as much on direct intervention as command. Surviving accounts consistently describe a marksman, pilot, and tactical leader who entered crises personally and expected the same discipline from his officers."
@@ -3351,7 +3343,7 @@
       ],
       [
         "Known Office",
-        "Co-founder and historic commander of the Realm Inspection Agency"
+        "Founder and historic commander of the Realm Inspection Agency"
       ],
       [
         "Origin",
@@ -3370,10 +3362,6 @@
         "Realm Inspection Agency"
       ],
       [
-        "Historic Co-Founder",
-        "Pernos Kail"
-      ],
-      [
         "Treaty Counterpart",
         "Sephiroth Raiku"
       ],
@@ -3390,7 +3378,7 @@
       {
         "title": "PUBLIC HISTORY",
         "paragraphs": [
-          "As far as SRX records show, Barron Nevermore entered Realm history before SRX existed and established the Realm Inspection Agency after helping destroy the conquest-minded Alliance. Pernos Kail appears in related historical records, but SRX does not identify him as an RIA founder.",
+          "As far as SRX records show, Barron Nevermore entered Realm history before SRX existed and established the Realm Inspection Agency after helping destroy the conquest-minded Alliance. Pernos Kail appears in related historical records, but he was not an RIA founder.",
           "More than forty years ago, Nevermore's confrontations with a young Sephiroth Raiku helped define the rivalry from which SRX emerged. The struggle became institutional, and the two organizations fought openly and covertly for roughly a decade. Neither side achieved a clean victory. The destruction instead forced both commanders toward negotiation.",
           "More than thirty years ago, Nevermore signed the Treaty of Ceasefire for the RIA. The treaty ended the SRX-RIA war, recognized both organizations as sovereign powers, and created the guarded peace that still shapes relations between Midgar and Cameron City."
         ],
@@ -3424,10 +3412,6 @@
             "Realm Inspection Agency"
           ],
           [
-            "Historic Co-Founder",
-            "Not independently verified"
-          ],
-          [
             "Treaty Counterpart",
             "Sephiroth Raiku"
           ],
@@ -3445,7 +3429,7 @@
       {
         "title": "CURRENT STATUS",
         "paragraphs": [
-          "As far as SRX knows, no verified direct contact has been received from Barron Nevermore for approximately fifteen years. This describes the limits of SRX intelligence, not Barron's definitive status or continuing story. No authenticated death notice, succession declaration, or confirmed remains are held in the destination archive.",
+          "As far as SRX knows, no verified direct contact has been received from Barron Nevermore for approximately fifteen years. This describes the limits of SRX intelligence, not Barron's definitive status or continuing story. No authenticated death notice, succession declaration, or confirmed remains are held in the public archive.",
           "The RIA continues to operate across Cameron City and its wider sphere of influence. SRX does not infer Nevermore's location, present duties, or private circumstances from the continued activity of the institution he founded."
         ],
         "facts": [],
@@ -3467,7 +3451,7 @@
     "classification": "Public Historical Record",
     "imagePath": "oracle/personnel/portraits/chasiel-roelhaiphar-gala.png",
     "imageStatus": null,
-    "summary": "Chasiel Roelhaiphar is recorded in the SRX Information Archive as Seraph.",
+    "summary": "Chasiel Roelhaiphar is recorded in the SRX Public Archive as Seraph.",
     "body": [],
     "facts": [
       [
@@ -3542,7 +3526,7 @@
     "classification": "Public Historical Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for Denath.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for Denath.",
     "body": [],
     "facts": [
       [
@@ -3603,7 +3587,7 @@
     "classification": "Public Historical Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for Kyra.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for Kyra.",
     "body": [],
     "facts": [
       [
@@ -3668,7 +3652,7 @@
     "classification": "Public Historical Record",
     "imagePath": "oracle/personnel/portraits/meiori-nevermore-gala.png",
     "imageStatus": null,
-    "summary": "Meiori Nevermore is recorded in the SRX Information Archive as RIA executive officer and field operative.",
+    "summary": "Meiori Nevermore is recorded in the SRX Public Archive as RIA executive officer and field operative.",
     "body": [],
     "facts": [
       [
@@ -3731,7 +3715,7 @@
     "classification": "Public Historical Record",
     "imagePath": "oracle/personnel/portraits/meka-alyis-gala.png",
     "imageStatus": null,
-    "summary": "The SRX Information Archive maintains an authorized historical record for Meka Alyis.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for Meka Alyis.",
     "body": [],
     "facts": [
       [
@@ -3793,7 +3777,7 @@
     "classification": "Public Historical Record",
     "imagePath": "oracle/personnel/portraits/nexa-rei-gala.png",
     "imageStatus": null,
-    "summary": "Nexa Rei is recorded in the SRX Information Archive as Mistress of the Weyr of Dragonlords.",
+    "summary": "Nexa Rei is recorded in the SRX Public Archive as Mistress of the Weyr of Dragonlords.",
     "body": [
       "Nexa Rei appears throughout SRX's oldest surviving records as a Dragonlord, territorial sovereign, and neutral arbiter among powers that rarely accepted one another's authority. Her humanoid presentation and the dragon consciousness identified as Rei occupy one body and express distinct temperaments.",
       "Nexa is consistently described as diplomatic, measured, and capable of long planning. Rei is the more primal guardian: territorial, immediate, and intensely protective of the Keep, its dragons, and those accepted beneath its law. Archive witnesses identified shifts through changes in voice, posture, and eye color, though SRX does not claim a complete medical or spiritual explanation for the union."
@@ -3927,10 +3911,10 @@
     "classification": "Public Historical Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for Pernos Kail.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for Pernos Kail.",
     "body": [
       "Kail survived the major factional struggles surrounding SRX's rise and remained recognizable to leaders from multiple houses. His public reputation emphasized strategic patience, formal courtesy, and an ability to read danger before it became visible to the room around him.",
-      "SRX files contain references to forces and private objectives associated with his later rule. Their scale and purpose were never established well enough for public release and are not repeated as fact here."
+      "SRX files contain references to forces and private objectives associated with him. Their scale and purpose were never established well enough for public release and are not repeated as fact here."
     ],
     "facts": [
       [
@@ -3943,27 +3927,15 @@
       ],
       [
         "Historic Offices",
-        "King of Ixen Narod; co-founder of the Realm Inspection Agency"
-      ],
-      [
-        "Known Later Seat",
-        "Valhalla / Kantonia political sphere"
+        "King of Ixen Narod"
       ],
       [
         "Current Record",
         "No death record; present office and location unverified"
       ],
       [
-        "Co-Founder",
-        "Realm Inspection Agency"
-      ],
-      [
         "Historic Realm",
         "Ixen Narod"
-      ],
-      [
-        "Later Political Association",
-        "Valhalla / Kantonia"
       ],
       [
         "Gala Companion",
@@ -3979,7 +3951,7 @@
         "title": "PUBLIC HISTORY",
         "paragraphs": [
           "Pernos Kail appears in SRX's surviving archive as an old political power in his own right. The incomplete record joins royal authority, military organization, and the adaptive diplomacy that earned him the name \"The Fox.\"",
-          "SRX records place Kail near figures associated with the RIA and later in the transition from Ixen Narod to Valhalla's political order. They do not establish that he founded or helped establish the RIA, and they should not be read as defining his current story."
+          "SRX records place Kail near figures associated with the RIA. He was not a founder of the RIA, and he holds no place in Valhalla or Kantonia. These records should not be read as defining his current story."
         ],
         "facts": [],
         "notes": []
@@ -3988,7 +3960,7 @@
         "title": "HISTORICAL SERVICE",
         "paragraphs": [
           "Kail survived the major factional struggles surrounding SRX's rise and remained recognizable to leaders from multiple houses. His public reputation emphasized strategic patience, formal courtesy, and an ability to read danger before it became visible to the room around him.",
-          "SRX files contain references to forces and private objectives associated with his later rule. Their scale and purpose were never established well enough for public release and are not repeated as fact here."
+          "SRX files contain references to forces and private objectives associated with him. Their scale and purpose were never established well enough for public release and are not repeated as fact here."
         ],
         "facts": [],
         "notes": []
@@ -4007,16 +3979,8 @@
         "paragraphs": [],
         "facts": [
           [
-            "Co-Founder",
-            "Realm Inspection Agency"
-          ],
-          [
             "Historic Realm",
             "Ixen Narod"
-          ],
-          [
-            "Later Political Association",
-            "Valhalla / Kantonia"
           ],
           [
             "Gala Companion",
@@ -4032,7 +3996,7 @@
       {
         "title": "CURRENT STATUS",
         "paragraphs": [
-          "No authenticated death record is held for Pernos Kail. SRX has not verified his present title, command, location, or relationship to Kantonia's current institutions."
+          "No authenticated death record is held for Pernos Kail. SRX has not verified his present title, command, or location."
         ],
         "facts": [],
         "notes": []
@@ -4053,7 +4017,7 @@
     "classification": "Public Historical Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Sabrine of DragonsKeep is recorded in the SRX Information Archive as Lady Seneschal of DragonsKeep.",
+    "summary": "Sabrine of DragonsKeep is recorded in the SRX Public Archive as Lady Seneschal of DragonsKeep.",
     "body": [],
     "facts": [
       [
@@ -4114,7 +4078,7 @@
     "classification": "Public Historical Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "Soren Lyte is recorded in the SRX Information Archive as Ancient vampire; former warrior and wanderer.",
+    "summary": "Soren Lyte is recorded in the SRX Public Archive as Ancient vampire; former warrior and wanderer.",
     "body": [],
     "facts": [
       [
@@ -4220,7 +4184,7 @@
     "classification": "Public Historical Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for Traga Seisen.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for Traga Seisen.",
     "body": [],
     "facts": [
       [
@@ -4281,7 +4245,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "KYO KUSANAGIXII is recorded in the SRX Information Archive as Director of SOLDIER Department.",
+    "summary": "KYO KUSANAGIXII is recorded in the SRX Public Archive as Director of SOLDIER Department.",
     "body": [],
     "facts": [
       [
@@ -4352,7 +4316,7 @@
           ],
           [
             "Status",
-            "Unknown — 3120 CE location unconfirmed"
+            "Unknown — current location unconfirmed"
           ],
           [
             "Archive Assessment",
@@ -4377,7 +4341,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for NEO KORTEZ.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for NEO KORTEZ.",
     "body": [],
     "facts": [
       [
@@ -4445,7 +4409,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for NIGHT SHADEZENISA (Zenisa Nightshade).",
+    "summary": "The SRX Public Archive maintains an authorized historical record for NIGHT SHADEZENISA (Zenisa Nightshade).",
     "body": [],
     "facts": [
       [
@@ -4517,7 +4481,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for RENO NIGHTBLADE.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for RENO NIGHTBLADE.",
     "body": [],
     "facts": [
       [
@@ -4585,7 +4549,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for REIZ DARKHEART.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for REIZ DARKHEART.",
     "body": [],
     "facts": [
       [
@@ -4653,7 +4617,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for SAGE RAVENDAWN.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for SAGE RAVENDAWN.",
     "body": [],
     "facts": [
       [
@@ -4721,7 +4685,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "THE GOD CERBERUS (Cerberus Amon) is recorded in the SRX Information Archive as The God Cerberus.",
+    "summary": "THE GOD CERBERUS (Cerberus Amon) is recorded in the SRX Public Archive as The God Cerberus.",
     "body": [],
     "facts": [
       [
@@ -4793,7 +4757,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for ASCH GRAYHEART.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for ASCH GRAYHEART.",
     "body": [],
     "facts": [
       [
@@ -4873,7 +4837,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for FIREBRAND KUROSAI.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for FIREBRAND KUROSAI.",
     "body": [],
     "facts": [
       [
@@ -4965,11 +4929,11 @@
     ],
     "category": "people",
     "title": "PERCULIOUS SWAIN",
-    "subtitle": "SRX Special Ops (approximately twenty years ago organizational chart)",
+    "subtitle": "SRX Special Ops (SA era organizational chart)",
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "PERCULIOUS SWAIN is recorded in the SRX Information Archive as SRX Special Ops (approximately twenty years ago organizational chart).",
+    "summary": "PERCULIOUS SWAIN is recorded in the SRX Public Archive as SRX Special Ops (SA era organizational chart).",
     "body": [],
     "facts": [
       [
@@ -4982,7 +4946,7 @@
       ],
       [
         "Title",
-        "SRX Special Ops (approximately twenty years ago organizational chart)"
+        "SRX Special Ops (SA era organizational chart)"
       ],
       [
         "Archive Assessment",
@@ -5004,7 +4968,7 @@
           ],
           [
             "Title",
-            "SRX Special Ops (approximately twenty years ago organizational chart)"
+            "SRX Special Ops (SA era organizational chart)"
           ],
           [
             "Physical Description",
@@ -5020,7 +4984,7 @@
           ],
           [
             "Status",
-            "Unknown — 3120 CE status unconfirmed"
+            "Unknown — current status unconfirmed"
           ],
           [
             "Archive Assessment",
@@ -5041,11 +5005,11 @@
     ],
     "category": "people",
     "title": "XAVIER SPICEY",
-    "subtitle": "SRX Special Ops (approximately twenty years ago organizational chart)",
+    "subtitle": "SRX Special Ops (SA era organizational chart)",
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "XAVIER SPICEY is recorded in the SRX Information Archive as SRX Special Ops (approximately twenty years ago organizational chart).",
+    "summary": "XAVIER SPICEY is recorded in the SRX Public Archive as SRX Special Ops (SA era organizational chart).",
     "body": [],
     "facts": [
       [
@@ -5058,7 +5022,7 @@
       ],
       [
         "Title",
-        "SRX Special Ops (approximately twenty years ago organizational chart)"
+        "SRX Special Ops (SA era organizational chart)"
       ],
       [
         "Archive Assessment",
@@ -5080,7 +5044,7 @@
           ],
           [
             "Title",
-            "SRX Special Ops (approximately twenty years ago organizational chart)"
+            "SRX Special Ops (SA era organizational chart)"
           ],
           [
             "Physical Description",
@@ -5096,7 +5060,7 @@
           ],
           [
             "Status",
-            "Unknown — 3120 CE status unconfirmed"
+            "Unknown — current status unconfirmed"
           ],
           [
             "Archive Assessment",
@@ -5121,7 +5085,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for DR. ELARA VOSS.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for DR. ELARA VOSS.",
     "body": [],
     "facts": [
       [
@@ -5197,7 +5161,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for MAGNUS KADE.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for MAGNUS KADE.",
     "body": [],
     "facts": [
       [
@@ -5265,16 +5229,12 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for KAEL ARCTURUS.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for KAEL ARCTURUS.",
     "body": [],
     "facts": [
       [
         "Full Name",
         "Kael Arcturus"
-      ],
-      [
-        "Alternate Name",
-        "Kael Riven (variant in some records)"
       ],
       [
         "Generation",
@@ -5297,10 +5257,6 @@
           [
             "Full Name",
             "Kael Arcturus"
-          ],
-          [
-            "Alternate Name",
-            "Kael Riven (variant in some records)"
           ],
           [
             "Generation",
@@ -5331,26 +5287,26 @@
     "source": "data/srx_database/dossiers/GENERATION_6_DOSSIERS.md"
   },
   {
-    "id": "jeanna-plumba-jeanna-pyrowolf",
+    "id": "jeanna-plumba",
     "directories": [
       "people"
     ],
     "category": "people",
-    "title": "JEANNA PLUMBA (Jeanna Pyrowolf)",
+    "title": "JEANNA PLUMBA",
     "subtitle": "SRX personnel archive record",
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for JEANNA PLUMBA (Jeanna Pyrowolf).",
+    "summary": "The SRX Public Archive maintains an authorized historical record for JEANNA PLUMBA.",
     "body": [],
     "facts": [
       [
         "Full Name",
-        "Jeanna Plumba (born Jeanna Pyrowolf)"
+        "Jeanna Plumba"
       ],
       [
         "Family Affiliation",
-        "Pyrowolf Clan"
+        "Pyrowolf Clan, Plumba branch"
       ],
       [
         "Generation",
@@ -5362,7 +5318,7 @@
       ],
       [
         "Bloodline Significance",
-        "Same clan as Xanos Ariada (Sephiroth's wife, Alexander's mother)"
+        "Same clan as Xanos Ariada (Sephiroth's wife, Alexander's mother), who was of the clan's Ariada branch"
       ],
       [
         "Personal History",
@@ -5380,11 +5336,11 @@
         "facts": [
           [
             "Full Name",
-            "Jeanna Plumba (born Jeanna Pyrowolf)"
+            "Jeanna Plumba"
           ],
           [
             "Family Affiliation",
-            "Pyrowolf Clan"
+            "Pyrowolf Clan, Plumba branch"
           ],
           [
             "Generation",
@@ -5396,7 +5352,7 @@
           ],
           [
             "Bloodline Significance",
-            "Same clan as Xanos Ariada (Sephiroth's wife, Alexander's mother)"
+            "Same clan as Xanos Ariada (Sephiroth's wife, Alexander's mother), who was of the clan's Ariada branch"
           ],
           [
             "Physical Description",
@@ -5433,7 +5389,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for SERA HALCYON.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for SERA HALCYON.",
     "body": [],
     "facts": [
       [
@@ -5501,7 +5457,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "CAPTAIN RHO VANTOR is recorded in the SRX Information Archive as Captain.",
+    "summary": "CAPTAIN RHO VANTOR is recorded in the SRX Public Archive as Captain.",
     "body": [],
     "facts": [
       [
@@ -5577,7 +5533,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for SERENA SILVERFANG (Selena).",
+    "summary": "The SRX Public Archive maintains an authorized historical record for SERENA SILVERFANG (Selena).",
     "body": [],
     "facts": [
       [
@@ -5643,7 +5599,7 @@
             "Legion of Loki; later defected to SRX"
           ],
           [
-            "3120 CE Status",
+            "Current Status",
             "Part of reconstruction generation; no longer with SRX; presumed civilian/retired"
           ],
           [
@@ -5681,7 +5637,7 @@
     "classification": "Authorized Personnel Record",
     "imagePath": null,
     "imageStatus": "No authenticated public portrait is currently assigned.",
-    "summary": "The SRX Information Archive maintains an authorized historical record for LETHAL SERENITY (Serenity Vale) — GEN 1.",
+    "summary": "The SRX Public Archive maintains an authorized historical record for LETHAL SERENITY (Serenity Vale) — GEN 1.",
     "body": [],
     "facts": [
       [
