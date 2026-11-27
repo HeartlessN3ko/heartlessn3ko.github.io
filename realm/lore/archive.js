@@ -36,10 +36,12 @@ function initArchiveHome() {
   document.getElementById("archive-last-updated").textContent = archive.updated;
   document.getElementById("archive-current-era").textContent = archive.currentEra;
   document.getElementById("archive-record-count").textContent = archive.records.length;
-  const realmMap = archive.records.find((record) => record.id === "the-realm");
-  const continentalSurvey = archive.records.find((record) => record.id === "continental-survey");
-  document.getElementById("archive-featured").innerHTML =
-    featuredRecord(realmMap, "primary") + featuredRecord(continentalSurvey, "secondary");
+  const findRecord = (id) => archive.records.find((record) => record.id === id || (record.aliases || []).includes(id));
+  document.getElementById("archive-featured").innerHTML = [["the-realm", "primary"], ["continental-survey", "secondary"]]
+    .map(([id, rank]) => [findRecord(id), rank])
+    .filter(([record]) => record)
+    .map(([record, rank]) => featuredRecord(record, rank))
+    .join("");
   const directorySelect = document.getElementById("archive-directory-select");
   directorySelect.insertAdjacentHTML("beforeend", archive.directories.map((directory) => {
     const count = archive.records.filter((record) => record.directories.includes(directory.id)).length;

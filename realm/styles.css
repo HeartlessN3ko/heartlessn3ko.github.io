@@ -359,3 +359,23 @@ input:focus, textarea:focus, select:focus { border-color: var(--cyan); box-shado
   .fields { grid-template-columns: 1fr; }
   .footer { flex-direction: column; }
 }
+
+/* Header and accessibility pass (2026-11): nav labels never break mid-label,
+   the header stacks before it runs out of room, keyboard focus is visible,
+   and motion respects the visitor's system setting. */
+.nav { font-size: 11px; }
+.nav a { white-space: nowrap; padding: 6px 0; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+@media (max-width: 1280px) {
+  .site-header { position: static; height: auto; flex-direction: column; align-items: flex-start; gap: 12px; padding: 18px 22px; }
+  .nav { width: 100%; margin-left: 0; gap: 22px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+  .nav::before { display: none; }
+  .hero { padding-top: 70px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

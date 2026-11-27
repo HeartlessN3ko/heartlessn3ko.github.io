@@ -203,7 +203,7 @@ window.SRX_PUBLIC_ARCHIVE = {
       id: "lower-plate",
       directories: ["places"], category: "places", title: "Midgar Lower Plate", subtitle: "Open-sky sectors 1, 3, 5, and 7",
       classification: "Open Civic Record",
-      image: srxAsset("locations/lower-plate-train_station.png", "Lower-plate transit station serving Midgar's open-sky sectors."),
+      image: srxAsset("locations/sector-7-open-sky-park.png", "Open-sky parkland in Sector 7 on Midgar's lower plate."),
       summary: "The lower plate contains Midgar's financial, commercial, residential, and recreation districts.",
       body: [
         "Sector 1 is the Financial District; Sector 3 is the Commercial District; Sector 5 contains managed residential housing; Sector 7 serves as the principal recreation and cultural district.",
@@ -218,7 +218,7 @@ window.SRX_PUBLIC_ARCHIVE = {
       id: "upper-plate",
       directories: ["places"], category: "places", title: "Midgar Upper Plate", subtitle: "Enclosed sectors 2, 4, 6, and 8",
       classification: "Open Civic Record",
-      image: srxAsset("locations/upper-plate-train_station.png", "Upper-plate transit station serving Midgar's enclosed sectors."),
+      image: srxAsset("locations/realm-train-station-above-plate.png", "Train station above the plate, serving Midgar's enclosed upper sectors."),
       summary: "The upper plate contains Midgar's industrial, military, entertainment, and research districts.",
       body: [
         "Sector 2 houses industry and energy control; Sector 4 is reserved for military operations; Sector 6 contains Wall Market and the principal entertainment district; Sector 8 houses corporate and research facilities.",
