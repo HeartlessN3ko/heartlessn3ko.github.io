@@ -3,181 +3,138 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SRX — Shinra Robotics &amp; Xenogenetics</title>
-<meta name="description" content="SRX Interdimensional Relay: learn about Terra, register as a traveler, and prepare for transfer to the Realm.">
+<title>SRX Public Intelligence Database — Shinra Robotics &amp; Xenogenetics</title>
+<meta name="description" content="The SRX public intelligence database: open records on Terra, Midgar, governments, history, and people of record, published by Shinra Robotics &amp; Xenogenetics.">
 <link rel="canonical" href="https://srxnexus.org/">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body class="db-home">
 <header class="site-header">
   <a class="brand" href="./" aria-label="SRX home">
     <span class="brand-sigil"></span>
     <span class="brand-title brand-title-full">Shinra Robotics &amp; Xenogenetics</span>
   </a>
   <nav class="nav" aria-label="Realm navigation">
-    <a class="active" href="./">Home Page</a>
+    <a class="active" href="./">Database</a>
+    <a href="lore/">Full Archive</a>
     <a href="intake/">Application</a>
     <a href="tactical/">Tactical Registry</a>
-    <a href="lore/">SRX Information Archive</a>
     <a href="/humanity/">Laws of Humanity</a>
     <a href="rules/">Traveler Guide</a>
     <a class="enter" href="waiting/">Application Status</a>
   </nav>
 </header>
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-kicker">SRX Interdimensional Relay // A New Path Is Available</div>
-    <h1>SRX is here to help.<br>A new beginning may be waiting.</h1>
-    <p class="hero-text">
-      Shinra Robotics &amp; Xenogenetics offers voluntary dimensional transfer for people seeking safety, stability, or a fresh start beyond their current reality. This relay allows you to learn about Terra, speak with SRX intake personnel, and decide whether life in the Realm may be right for you.
-    </p>
-    <div class="actions">
-      <a class="btn" href="intake/">Begin Pre-Registration</a>
-      <a class="btn ghost" href="lore/">Explore Terra</a>
-    </div>
-    <p class="portal-note" style="max-width:620px;margin-top:28px">
-      SRX NOTICE // You have not crossed dimensions. Registration does not obligate you to transfer. A Gateway will only be opened after your application has been reviewed, your needs have been discussed, and you have chosen to continue.
-    </p>
-  </div>
-</section>
+<div class="db-banner" role="note">
+  <span>SRX Intelligence Division</span>
+  <span>Public release tier // Open access</span>
+  <span>Local year <strong id="db-era">—</strong></span>
+  <span>Index revised <strong id="db-updated">—</strong></span>
+</div>
 
 <main>
-  <section class="section">
+  <section class="db-hero">
     <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Your Transfer Journey</div>
-          <h2>A careful path toward somewhere new.</h2>
-        </div>
-        <p>
-          Every traveler arrives with a different history, body, culture, and set of needs. SRX prepares each transfer individually so that you can arrive safely, retain your identity, and begin life in Terra with the right support already in place.
-        </p>
+      <div class="hero-kicker">SRX Public Intelligence Database</div>
+      <h1>What SRX knows about Terra, on the public record.</h1>
+      <p class="db-lede">
+        Verified surveys, institutional assessments, historical extracts, and personnel files released for travelers and residents of the Realm. Every entry is an authenticated SRX record. Restricted material is not held in this index.
+      </p>
+
+      <label class="db-search" for="db-search">
+        <span class="db-search-label">Query the index</span>
+        <input id="db-search" type="search" placeholder="Name, place, faction, event…" autocomplete="off">
+      </label>
+      <p class="db-search-status" id="db-search-status" aria-live="polite"></p>
+
+      <dl class="db-stats" id="db-stats"></dl>
+    </div>
+  </section>
+
+  <section class="section db-section" id="db-results-section" hidden>
+    <div class="container">
+      <div class="db-section-head">
+        <div><div class="kicker">Query Result</div><h2 id="db-results-title">Matching records</h2></div>
       </div>
+      <div class="db-ledger-wrap"><table class="db-ledger" id="db-results"></table></div>
+    </div>
+  </section>
 
-      <div class="timeline">
-        <div class="step">
-          <div class="step-index">01</div>
-          <div>
-            <h3>Create your traveler record</h3>
-            <p>
-              Connect this relay to a stable external identity so your application remains secure and available if communication is interrupted.
-            </p>
-          </div>
-          <div class="step-status">Required</div>
-        </div>
+  <section class="section db-section" id="directories">
+    <div class="container">
+      <div class="db-section-head">
+        <div><div class="kicker">Section 01 // Holdings</div><h2>Directories</h2></div>
+        <p>The index is filed under five directories. Open one to read its full holdings.</p>
+      </div>
+      <div class="db-directories" id="db-directories"></div>
+    </div>
+  </section>
 
-        <div class="step">
-          <div class="step-index">02</div>
-          <div>
-            <h3>Tell us about yourself</h3>
-            <p>
-              Share your name, origin, physical form, abilities, medical needs, belongings, and anything else that may help SRX prepare for your arrival.
-            </p>
-          </div>
-          <div class="step-status">Private</div>
-        </div>
+  <section class="section db-section" id="briefings">
+    <div class="container">
+      <div class="db-section-head">
+        <div><div class="kicker">Section 02 // Priority Briefings</div><h2>Read these first</h2></div>
+        <p>Foundational records on the structure of the Realm and the geography of Terra. Individual files assume this background.</p>
+      </div>
+      <div class="db-briefings" id="db-briefings"></div>
+    </div>
+  </section>
 
-        <div class="step">
-          <div class="step-index">03</div>
-          <div>
-            <h3>Explore your destination</h3>
-            <p>
-              Learn about Terra, Midgar, local cultures, available services, recognized abilities, and the laws designed to protect residents and new arrivals.
-            </p>
-          </div>
-          <div class="step-status">Open access</div>
-        </div>
-
-        <div class="step">
-          <div class="step-index">04</div>
-          <div>
-            <h3>Complete your intake review</h3>
-            <p>
-              SRX personnel review your information, ask any necessary follow-up questions, and prepare a transfer plan suited to your safety and circumstances.
-            </p>
-          </div>
-          <div class="step-status">In review</div>
-        </div>
-
-        <div class="step">
-          <div class="step-index">05</div>
-          <div>
-            <h3>Prepare for your journey</h3>
-            <p>
-              Approved travelers receive a protected communication channel for final questions, arrival planning, destination assignment, and Gateway scheduling.
-            </p>
-          </div>
-          <div class="step-status">Secure channel</div>
-        </div>
-
-        <div class="step">
-          <div class="step-index">06</div>
-          <div>
-            <h3>Begin life in Terra</h3>
-            <p>
-              When you are ready, ORACLE opens your assigned Gateway. Arrival personnel welcome you at Gateway Station, assist with stabilization, and guide you through your first steps in Midgar.
-            </p>
-          </div>
-          <div class="step-status">New arrival</div>
-        </div>
+  <section class="section db-section" id="ledger">
+    <div class="container">
+      <div class="db-section-head">
+        <div><div class="kicker">Section 03 // Record Ledger</div><h2>All public records</h2></div>
+        <p>Every file in the public index, by record number. Filter by directory or use the query field above.</p>
+      </div>
+      <div class="db-filters" id="db-filters" role="group" aria-label="Filter records by directory"></div>
+      <div class="db-ledger-wrap"><table class="db-ledger" id="db-ledger"></table></div>
+      <div class="actions db-ledger-actions">
+        <button class="btn ghost" type="button" id="db-ledger-more" hidden>Show all records</button>
+        <a class="btn" href="lore/">Open the full archive</a>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section db-section" id="transfer">
     <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Relay Access</div>
-          <h2>Learn more before you decide.</h2>
-        </div>
+      <div class="db-section-head">
+        <div><div class="kicker">Section 04 // Civil Transfer Authority</div><h2>Transfer services</h2></div>
         <p>
-          You are welcome to explore Terra, review transfer information, and begin your registry at your own pace. SRX will not schedule a Gateway until your application is complete and you have confirmed that you wish to proceed.
+          Shinra Robotics &amp; Xenogenetics offers voluntary dimensional transfer for people seeking safety, stability, or a fresh start beyond their current reality. Registration does not obligate you to transfer.
         </p>
       </div>
 
-      <div class="grid-3">
-        <article class="card">
-          <div class="num">01</div>
-          <h3>Application</h3>
-          <p>
-            Tell us about your identity, home reality, physiology, abilities, belongings, support needs, and any private concerns about transfer.
-          </p>
-          <div class="actions">
-            <a class="btn wide" href="intake/">Open Registry</a>
-          </div>
-        </article>
+      <ol class="db-procedure">
+        <li><span>01</span><div><h3>Create your traveler record</h3><p>Connect this relay to a stable external identity so your application remains secure and available if communication is interrupted.</p></div><em>Required</em></li>
+        <li><span>02</span><div><h3>Tell us about yourself</h3><p>Share your name, origin, physical form, abilities, medical needs, belongings, and anything else that may help SRX prepare for your arrival.</p></div><em>Private</em></li>
+        <li><span>03</span><div><h3>Explore your destination</h3><p>Learn about Terra, Midgar, local cultures, available services, recognized abilities, and the laws designed to protect residents and new arrivals.</p></div><em>Open access</em></li>
+        <li><span>04</span><div><h3>Complete your intake review</h3><p>SRX personnel review your information, ask any necessary follow-up questions, and prepare a transfer plan suited to your safety and circumstances.</p></div><em>In review</em></li>
+        <li><span>05</span><div><h3>Prepare for your journey</h3><p>Approved travelers receive a protected communication channel for final questions, arrival planning, destination assignment, and Gateway scheduling.</p></div><em>Secure channel</em></li>
+        <li><span>06</span><div><h3>Begin life in Terra</h3><p>When you are ready, ORACLE opens your assigned Gateway. Arrival personnel welcome you at Gateway Station, assist with stabilization, and guide you through your first steps in Midgar.</p></div><em>New arrival</em></li>
+      </ol>
 
-        <article class="card">
-          <div class="num">02</div>
-          <h3>SRX Information Archive</h3>
-          <p>
-            Explore Terra, Midgar, local governments, cultures, communities, history, and the people and places that may become part of your new life.
-          </p>
-          <div class="actions">
-            <a class="btn wide ghost" href="lore/">Explore Archive</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="num">03</div>
-          <h3>Traveler Guide</h3>
-          <p>
-            Review consent protections, ability registration, arrival procedures, local expectations, and the services available to help you settle safely.
-          </p>
-          <div class="actions">
-            <a class="btn wide ghost" href="rules/">Read Traveler Guide</a>
-          </div>
-        </article>
+      <div class="actions">
+        <a class="btn" href="intake/">Begin Pre-Registration</a>
+        <a class="btn ghost" href="rules/">Read Traveler Guide</a>
+        <a class="btn ghost" href="waiting/">Application Status</a>
       </div>
+      <p class="portal-note db-notice">
+        SRX NOTICE // You have not crossed dimensions. A Gateway will only be opened after your application has been reviewed, your needs have been discussed, and you have chosen to continue.
+      </p>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div><span>SRX</span> // Safety. Understanding. A New Beginning.</div>
-  <div>External Relay Stable · Gateway Services Available</div>
+  <div><span>SRX</span> // Public Intelligence Database</div>
+  <div>Open access · Restricted holdings excluded</div>
 </footer>
+
+<noscript><p class="db-noscript">The record index needs JavaScript. <a href="lore/">Open the archive directories instead.</a></p></noscript>
+<script src="lore/archive-v2.js"></script>
+<script src="lore/personnel-records.js"></script>
+<script src="lore/archive-expansion.js"></script>
+<script src="home.js"></script>
 </body>
 </html>
