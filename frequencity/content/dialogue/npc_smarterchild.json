@@ -1,0 +1,25 @@
+{
+  "_note": "SmarterChild at The Bar (N6c). Lines are Skye's own (2026-11-20); each visit plays the next one.",
+  "start": "a",
+  "nodes": {
+    "a": {
+      "speaker": "smarter_child",
+      "text": "I answered everyone’s questions on AIM for years. Now I just ask for refills.",
+      "end": true
+    },
+    "again": {
+      "speaker": "smarter_child",
+      "text": "Don’t ask me the weather. … I’m retired.",
+      "end": true
+    },
+    "again2": {
+      "speaker": "smarter_child",
+      "text": "It was nice of them to make a home for me here in retirement.",
+      "end": true
+    }
+  },
+  "entries": [
+    { "when": { "seen": "npc_smarterchild#again" }, "node": "again2" },
+    { "when": { "seen": "npc_smarterchild#a" }, "node": "again" }
+  ]
+}

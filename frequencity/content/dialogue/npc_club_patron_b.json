@@ -1,0 +1,24 @@
+{
+  "_note": "2026-11-21 judge round 5 (N.1): B opened with A's offline joke, so whoever you talked to second repeated the first. The argument stays in A's conversation (B answers there); B's own talk now uses B's two existing lines.",
+  "start": "a",
+  "nodes": {
+    "a": {
+      "speaker": "club_patron_b",
+      "text": "I’m keeping this seat until the band comes on. Then I’m keeping it during.",
+      "end": true
+    },
+    "again": {
+      "speaker": "club_patron_b",
+      "text": "Four players and a pair of twins on one keyboard. Best house band in the city.",
+      "end": true
+    }
+  },
+  "entries": [
+    {
+      "when": {
+        "seen": "npc_club_patron_b#a"
+      },
+      "node": "again"
+    }
+  ]
+}

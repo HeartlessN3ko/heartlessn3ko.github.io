@@ -1,0 +1,127 @@
+{
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "entries": [
+    {
+      "when": {
+        "seen": "npc_dj#play"
+      },
+      "node": "back2"
+    },
+    {
+      "when": {
+        "seen": "npc_dj#a"
+      },
+      "node": "back"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "dj",
+      "text": "A detective at The Suno Club! Welcome in. Band’s on in five. It’s always five. This is where the agents come when their shifts finally end.",
+      "next": "menu"
+    },
+    "back": {
+      "speaker": "dj",
+      "text": "Back already? Band’s still on in five.",
+      "next": "menu"
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "n_dj_skye",
+          "text": "Have you seen Skye?",
+          "next": "skye",
+          "when": {
+            "all": [
+              {
+                "flag": "briefed"
+              },
+              {
+                "not": {
+                  "seen": "npc_dj#skye"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "n_dj_loose",
+          "text": "Where do the agents cut loose?",
+          "next": "loose",
+          "when": {
+            "not": {
+              "seen": "npc_dj#loose"
+            }
+          }
+        },
+        {
+          "id": "n_dj_play",
+          "text": "Can the band go on now?",
+          "next": "play",
+          "when": {
+            "not": {
+              "seen": "npc_dj#play"
+            }
+          }
+        },
+        {
+          "id": "n_dj_encore",
+          "text": "One more song?",
+          "next": "encore",
+          "when": {
+            "seen": "npc_dj#play"
+          }
+        },
+        {
+          "id": "n_dj_bye",
+          "text": "Just here for the music.",
+          "next": "end"
+        }
+      ]
+    },
+    "loose": {
+      "speaker": "dj",
+      "text": "Right here. The reserved booth goes to whoever had the worst week. Last week, a scheduling bot cried into a Soft Reset. The bandstand takes requests, too.",
+      "end": true
+    },
+    "skye": {
+      "speaker": "dj",
+      "text": "She left a request last week. Said she’d be back to hear it.",
+      "end": true
+    },
+    "end": {
+      "speaker": "dj",
+      "text": "Ask the bar for a Sideband Reserve. Trust me.",
+      "end": true
+    },
+    "back2": {
+      "speaker": "dj",
+      "text": "The detective's back. The twins want an encore. The twins always want an encore.",
+      "next": "menu"
+    },
+    "play": {
+      "speaker": "dj",
+      "text": "In five. Fine, for a detective: four. Three. Two. Hit it!",
+      "effects": [
+        {
+          "do": "emit",
+          "event": "concert:start"
+        }
+      ],
+      "end": true
+    },
+    "encore": {
+      "speaker": "dj",
+      "text": "Encore! Same song. It's the only one they've rehearsed.",
+      "effects": [
+        {
+          "do": "emit",
+          "event": "concert:start"
+        }
+      ],
+      "end": true
+    }
+  }
+}

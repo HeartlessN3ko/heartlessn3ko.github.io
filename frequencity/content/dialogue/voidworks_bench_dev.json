@@ -1,0 +1,39 @@
+{
+  "_note": "Fix 9B (2026-11-22, judge 8f: each interior had one voice): a developer at the far dev bench (Who's the Smartest? and GameHub archive cards). Flavour only, no clues.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "voidworks_bench_dev#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "staff_gamedev_b",
+      "text": "This bench runs Who’s the Smartest?, our trivia game. Everyone answers on one shared screen, Jackbox style.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "Thanks.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "staff_gamedev_b",
+      "text": "The near bench keeps the GameHub archive: every online game built here, from Battle Rock to Meow UNO.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

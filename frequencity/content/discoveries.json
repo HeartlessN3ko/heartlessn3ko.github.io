@@ -1,0 +1,412 @@
+{
+  "_note": "Optional finds that count toward 100%. Text uses supplied project facts only; entries marked placeholder wait for Skye-approved source text.",
+  "port_transfer": {
+    "title": "Transfer Terminal",
+    "hint": "USB Port",
+    "description": "Visitor packets download here. Most arrivals are data. Humans are considerably less common."
+  },
+  "port_arrivals": {
+    "title": "Unclaimed Luggage",
+    "hint": "USB Port · Baggage claim",
+    "description": "An arrival was logged four hours before the detective's transfer. This one brought luggage. It's still waiting at baggage claim."
+  },
+  "police_records": {
+    "title": "Department incident records",
+    "hint": "Police Department",
+    "description": "Every case in the department’s history is marked “pending further prompting.” An agent acts when it is given a direction. Skye runs her own workshop the same way: she sets the intent, her agents do the work.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 68 words)"
+  },
+  "apt_workstation": {
+    "title": "Workstation",
+    "hint": "Skye’s apartment",
+    "description": "Claude is open on one monitor and ChatGPT on the other. Skye was working on something—or several things. She usually has more than one project going."
+  },
+  "apt_books": {
+    "title": "The Golden Age of Crappy Ideas",
+    "hint": "Skye’s apartment",
+    "description": "Skye’s argument is that AI has made a mountain of overengineered ideas buildable, and has also let more people make useful, strange, personal things. Her example of the first kind: an agent setup built to check the weather.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 76 words)"
+  },
+  "apt_keepsakes": {
+    "title": "The plush collection",
+    "hint": "Skye’s apartment",
+    "description": "A unicorn-mushroom Squishmallow, a little pink plush and two teddy bears, one blue and one light pink. Skye has always liked cute things, from plush to cute outfits and jewelry, and the same person who designs strategy games keeps a unicorn-mushroom."
+  },
+  "slos_prompt": {
+    "title": "Main Prompt Display",
+    "hint": "SLOS Headquarters",
+    "description": "The latest message is from Skye, bringing the agents a new game idea to work on together. There are no follow-up instructions. That's unusual for her."
+  },
+  "slos_workstations": {
+    "title": "Agent Workstations",
+    "hint": "SLOS Headquarters",
+    "description": "Workstations for Sonnet, Haiku, Sol, Terra, Luna, K2 and K3. Each has a little corner of the SLOS floor."
+  },
+  "slos_planning": {
+    "title": "Production planning display",
+    "hint": "SLOS Headquarters",
+    "description": "Every project is registered once so that, in SLOS’s own words, no project starts from zero. A new project begins by pulling the research, prompts and lessons from the ones before it. The work stays Skye’s to direct.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 60 words); the lanes clause is cut because the screen shows one card, not lanes"
+  },
+  "slos_old_prompts": {
+    "title": "The prompt library",
+    "hint": "SLOS Headquarters",
+    "description": "SLOS keeps versioned prompts, so a good request is reused, not rewritten. Suno songs keep their exact lyrics and style prompts; Taku’s “Never Let Go” inputs were rebuilt from the original conversations. A result Skye likes can be reproduced."
+  },
+  "arcade_megabytes": {
+    "title": "MEGA-BYTES",
+    "hint": "A cabinet at Voidworks",
+    "description": "A virtual-pet game inspired by Tamagotchi, where you care for your own digital pet. Skye began it in 2024, making it one of her first major games developed with AI."
+  },
+  "arcade_generals": {
+    "title": "Great Generals",
+    "hint": "A cabinet at Voidworks",
+    "description": "A grand 4X strategy game where you take control of a kingdom. Its world runs through 24-hour real-time days, tracking the systems that keep the kingdom going."
+  },
+  "arcade_toyplane": {
+    "title": "Toy Plane: Alien Assault",
+    "hint": "The prototype at Voidworks",
+    "description": "You're a toy airplane in a garage when aliens attack. Skye developed the project in about a week with multiple AI agents, creating the assets in Blender and building the game in Godot."
+  },
+  "arcade_smartest": {
+    "title": "Who's the Smartest?",
+    "hint": "A cabinet at Voidworks",
+    "description": "A GameHub trivia game made for Jeopardy-style rounds with the shared-screen, play-together format of Jackbox."
+  },
+  "arcade_squad": {
+    "title": "Squad Dungeon",
+    "hint": "A cabinet at Voidworks",
+    "description": "Squad Dungeon is a Godot 4 top-down dungeon crawler. The playable slice runs 10 floors with 10 classes, a Goblin Shaman Chief on floor 5, a Slime King on floor 10 and original music."
+  },
+  "vw_devdesk": {
+    "_note": "[CANDIDATE] Item 65: Skye banned index menus (2026-11-20), so this desk is one item, the GameHub archive, using the facts the old project index listed. The other projects it named (Shinobi Dash, Realm Knights, mods, Hull Breach and PokeMMO art, Voxel Destruction) are off the card; each can get its own object if Skye wants. Q16.",
+    "title": "GameHub archive",
+    "hint": "A desk at Voidworks",
+    "description": "GameHub is an archive of online games built at Voidworks: Battle Rock, Prism Pop Survival, Street Siren, Unit-0, Marble Mayhem, District Rush, Card Table, Meow UNO, Connect 4, Battleship, Risk and Plotluck."
+  },
+  "boutique_collection": {
+    "_title10": "[CANDIDATE] Fix pass 10 (judge 9e N.4): the title spells out KOMG (Kura Onna Maho Gakuen, the line named on the Kura Garden Crest tote card). Reviewed description unchanged.",
+    "title": "KOMG: Kura Onna Maho Gakuen",
+    "hint": "Stealth & Glitter",
+    "description": "Anime-inspired streetwear for Black people, built around the idea of a Black Girls Magical Academy."
+  },
+  "boutique_racks": {
+    "title": "Racks",
+    "hint": "Stealth & Glitter",
+    "description": "The pieces carry names: the Pastel Prism Star crop hoodie, the Kura Gakuen sigil boyfriend hoodie, Neon Cat Cloud and neon flame-head tees, and the Rendered Emotion and Muse Mode On totes. The names pull anime, space and machines into one vocabulary.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 73 words); the dress and leggings are cut because they are not on the racks"
+  },
+  "boutique_ads": {
+    "title": "Catalog campaign",
+    "hint": "Stealth & Glitter",
+    "description": "The collection was advertised in a varsity ad, a full-drop ad and a behind-the-design film. Skye makes the campaign images with an AI pipeline: images generated with gpt-image, a quality-control pass, then Kling for video, feeding the brand’s social posting.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 52 words); “The framed print” is cut because two prints hang there"
+  },
+  "boutique_design": {
+    "title": "Design Station",
+    "hint": "Stealth & Glitter",
+    "description": "Stealth & Glitter is an online clothing company Skye started in 2024, where she sells her custom clothing designs, including anime-inspired graphics and streetwear."
+  },
+  "studio_albums": {
+    "title": "Adventures in Weirdness",
+    "hint": "Savage Cat Productions",
+    "description": "ChaosDesigned’s 2016 chiptune drum and bass album includes “Mushroom Land.”"
+  },
+  "studio_listening": {
+    "title": "Listening station",
+    "hint": "Savage Cat Productions",
+    "description": "The archive desk plays five of Skye’s songs: “Gotta Get High” from The Old and The New, “Like Father Like Son,” “Tomorrow Never Forgets” from Adventures in Weirdness, “Port oMento (Triplicate ReMix)” with Black Elvis and The Sicks, and “Angelinos (Version 1).”",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 56 words)"
+  },
+  "studio_instruments": {
+    "title": "Custom instruments",
+    "hint": "Savage Cat Productions",
+    "description": "Skye produced for years in Reason, and this is its patch archive: about 189 instruments, among them The Rave Master, Atari Arp, Angel Rhodes and 808 Destruction. A separate folder holds eleven more she was still developing, including Toy Machine.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 66 words)"
+  },
+  "studio_console": {
+    "title": "Petpet Park",
+    "hint": "Savage Cat Productions",
+    "description": "Skye composed two songs and several sound effects for Nickelodeon's Petpet Park. The songs include “Mystimar Glenn” and “Pukapuka Island.”"
+  },
+  "bar_register": {
+    "title": "Pickup register",
+    "hint": "The bar",
+    "description": "Today’s takeaway pickup list has one ticked line: food and snacks, collected by Skye. It matches the slip on her fridge. A tick is only the bartender’s handwriting, though: it says an order left the counter, not where it went afterward.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 49 words)"
+  },
+  "bar_counter": {
+    "title": "Food counter",
+    "hint": "The bar",
+    "description": "Every order leaves in a takeaway box with a handful of ketchup packets, the kind that burst when pressed, and with a real knife, because the plastic ones “lack conviction.” Skye’s order went out the way everyone’s does."
+  },
+  "bar_memorabilia": {
+    "title": "Memorabilia display",
+    "hint": "The bar",
+    "description": "Posters crowd the wall: Karaoke Night, Reboot Ramen, Static Bloom, Null Pointers, Coolant Cola, Sprocket Parcel Co and Antenna Gin. Reboot Ramen, Coolant Cola, Antenna Gin and Sprocket Parcel Co are the city’s own brands, and the rest read as nights out.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 64 words)"
+  },
+  "museum_secondbrain": {
+    "title": "Second Brain",
+    "hint": "Museum",
+    "description": "Second Brain is the reference system Skye built in April 2026. It records where every project’s files live and why she made each decision, so that future-Skye and any new AI session can start from what is on file.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 102 words)"
+  },
+  "museum_oracle": {
+    "title": "Oracle",
+    "hint": "Museum",
+    "description": "Oracle is Skye's custom-designed AI interface for finding her files and working across her projects. It connects her requests with the documents, tools and saved work in SLOS."
+  },
+  "museum_hud": {
+    "title": "SLOS",
+    "hint": "Museum",
+    "description": "Skye's AI workspace: the place where she stores AI data and manages her projects, driven by a locally running language model."
+  },
+  "museum_melinin": {
+    "title": "Melaninated",
+    "hint": "Museum",
+    "description": "Melaninated is a photo-editor project designed for melanin-rich skin. Its color-processing approach aims to smooth skin without lightening the original tone, and add glow without a washed-out result."
+  },
+  "museum_inventions": {
+    "title": "The AI Pages",
+    "hint": "Museum · Rotating case",
+    "description": "The AI Pages is Skye’s concept for a platform where AI creators share how their work was made. Alongside the finished result, they would document prompts, iterations, experiments and failures so other people could learn from the process."
+  },
+  "library_life": {
+    "title": "The Life of Skye",
+    "hint": "Library",
+    "description": "A documentary about Skye's life, told from the perspective of AIs a thousand years in the future. They gather the data she left across the internet and try to reconstruct what she lived through."
+  },
+  "library_blog": {
+    "title": "Building Weird Little Things",
+    "hint": "Library · Blogs",
+    "description": "In her blog post “AI Makes Building Weird Little Things Possible Again,” Skye writes that AI lets her start building ideas without knowing every technical detail: “You can start with an idea instead of a perfect plan.”",
+    "_note": "Skye 2026-11-21: trimmed approved card (was 104 words)"
+  },
+  "library_journals": {
+    "title": "Learning the Ropes",
+    "hint": "Library · Journals",
+    "description": "In a journal entry from February 23, 2004, Skye describes teaching herself to customize her LiveJournal: “I experimented for about 3 hours until I got back to what I liked. I even made my own HTML prototype of my dream layout.”",
+    "_note": "Skye 2026-11-21: trimmed approved card (was 79 words)"
+  },
+  "library_stories": {
+    "title": "The Realm: A World in the Making",
+    "hint": "Library · The Realm",
+    "description": "The Realm is a fantasy and science-fiction world Skye has been developing for twenty years. It began in AIM roleplay. It extends into Realm Knights, a Discord adventure game, and The Realm: Third Age, an AI-driven roleplaying experience.",
+    "_note": "Skye 2026-11-21: trimmed approved card (was 69 words)"
+  },
+  "library_aifacts": {
+    "title": "Skye AI",
+    "hint": "Library",
+    "description": "Skye AI is a chatbot Skye built to introduce people to her. Visitors can ask about her interests, projects and personality through a conversational interface backed by information she has provided about herself."
+  },
+  "club_booth": {
+    "title": "A request for the band",
+    "hint": "The Suno Club",
+    "description": "Someone has requested “Cold Hearted Machine,” one of Skye’s earliest releases. Her method is to keep an old song’s melody and give it new lyrics, which is how “Hold Me Close” became the Taku song “Never Let Go.”",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 51 words)"
+  },
+  "club_floor": {
+    "title": "School House Bangers",
+    "hint": "The Suno Club · Dance floor",
+    "description": "School House Bangers are Skye’s educational songs, each chorus teaching one lesson in the retro style of 1970s educational jazz-funk, with sung exchanges between two characters, Sister Girl and Chatty. They are made with Suno from her own lyrics and style prompts."
+  },
+  "club_posters": {
+    "title": "House drinks",
+    "hint": "The Suno Club",
+    "description": "House Current, Soft Reset and Sideband Reserve were designed as Art Deco robot-coolant cocktail labels for the Sideband Club, the jazz nightclub that became The Suno Club. The room changed, but the Sideband Reserve label stayed on its own shelf.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 48 words)"
+  },
+  "club_patrons": {
+    "title": "Patron chatter",
+    "hint": "The Suno Club",
+    "description": "Regulars at a club named for the AI tool Skye makes songs with argue over whether she is missing or just offline in a cool way. For someone who sleeps from about 5 AM until 1 PM, offline really is a lifestyle.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 48 words)"
+  },
+  "apt_tapestry": {
+    "title": "Psychedelic tapestry",
+    "hint": "Skye’s apartment",
+    "description": "Skye thinks she found this one on Temu. Its loud, saturated psychedelia sits comfortably next to Adventures in Weirdness, her 2016 chiptune drum and bass album, which includes a track called “Mushroom Land.”"
+  },
+  "apt_flag": {
+    "title": "Progress Pride flag",
+    "hint": "Skye’s apartment",
+    "description": "Skye is a Black trans woman, and she hung her flag where she can see it every day. Her own word for this stretch of her life is “glow-up”: a year of coming into herself, with new confidence and new experiences."
+  },
+  "apt_clothes": {
+    "title": "A decade in retail",
+    "hint": "Skye’s apartment",
+    "description": "Skye owns the clothing company Stealth & Glitter, and before that she spent about a decade in retail at Banana Republic, Gap and Victoria’s Secret. She dresses up on ordinary days, and the same eye shows in the boutique across town.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 57 words)"
+  },
+  "apt_clocks": {
+    "title": "A night owl’s bedroom",
+    "hint": "Skye’s apartment",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 51 words)",
+    "description": "Skye keeps a night owl’s hours: she normally sleeps from about 5 AM until 1 PM. Her theory is that the more clocks you own, the better your chances of time travel, which at least explains a bedroom full of them."
+  },
+  "apt_pantry": {
+    "title": "Pantry favorites",
+    "hint": "Skye’s apartment",
+    "description": "Hot chips and salsa, Arizona iced tea, Snickers, chewy bars, granola and yogurt, and juice rather than soda. Her favorite meals are tacos, hamburgers, spaghetti, grilled meat and rice, and Tuesday is Taco Tuesday."
+  },
+  "apt_studio_sign": {
+    "title": "ChaosDesigned",
+    "hint": "Skye’s apartment",
+    "description": "ChaosDesigned is the name Skye has released music under since 2009, and the sign is its wordmark. Further along the wall, the TV plays the opening of Agents of Chaos, her workplace sitcom.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 60 words); “white neon with a glitch edge” is cut because the sign is plain white lettering, and the card now matches this page. Round 7: was “The monitor beside it runs Toy Plane, so the desk has the music and the games she builds from it.”; no screen in the room shows Toy Plane, and the bedroom TV plays the Agents of Chaos opening (apartment.json bedroom-tv)."
+  },
+  "apt_air_conditioner": {
+    "title": "Living room air conditioner",
+    "hint": "Skye’s apartment",
+    "description": "Skye dislikes being cold, so this unit stays quiet until the summer heat comes in."
+  },
+  "apt_maru": {
+    "title": "Maru",
+    "hint": "Skye’s apartment",
+    "description": "Maru is Skye’s black domestic shorthair, her familiar and emotional-support companion. Skye has trained her to follow commands and practices outdoor routines and leash training with her. This part of the apartment belongs to Maru."
+  },
+  "apt_records": {
+    "title": "Record Case",
+    "hint": "Skye’s apartment",
+    "description": "Some of Skye's favorites: Mudvayne, Muse, Polyphia, Lupe Fiasco, Kendrick Lamar and Avenged Sevenfold."
+  },
+  "apt_entry_prints": {
+    "title": "Entryway snapshots",
+    "hint": "Skye’s apartment",
+    "description": "Three of the nine prints Skye chose hang beside the front door. One shows a floral top, straight bangs and glasses. One shows dark glasses and a red lip. One shows a bright green headscarf over a black top. Each look is deliberate.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 81 words)"
+  },
+  "apt_living_prints": {
+    "title": "Photos by the sofa",
+    "hint": "Skye’s apartment",
+    "description": "Three more of Skye’s nine prints hang by the sofa: willow branches over the stone where she sits, a close-up of blue eyeliner, and Skye outdoors, long hair with bangs. Green keeps coming back: the headscarf, the willow.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 52 words). Skye 2026-11-21: the third picture is not a green dress (“I just have long hair with bangs.”); was “Skye outdoors in a green dress … the willow, the dress.”"
+  },
+  "apt_maru_print": {
+    "title": "Maru on window duty",
+    "hint": "Skye’s apartment",
+    "description": "Maru has the window seat, and this print shows her watching the city. Skye calls her both her familiar and her emotional-support companion. Black cats run through Skye’s life: she also wears an Egyptian-style black cat god tattooed on one arm.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 52 words)"
+  },
+  "apt_ai_print": {
+    "title": "AI Is the Future",
+    "hint": "Skye’s apartment",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 77 words)",
+    "description": "Skye hung it beside her workstation, and she has put her time where the print is: she has worked seriously with AI since late 2025. One of her essays is titled “AI did not kill artists, upload and pray did.”"
+  },
+  "apt_ninja_print": {
+    "title": "Akatsuki and Maru",
+    "hint": "Skye’s apartment",
+    "description": "An AI-generated portrait of Skye wearing an Akatsuki cloak from Naruto, alongside her cat Maru. It brings together her love of Naruto and black cats."
+  },
+  "museum_generals": {
+    "title": "Great Generals · People studies",
+    "hint": "Museum",
+    "description": "Great Generals is Skye’s strategy game on real time rather than turns: kingdoms keep running while players are away. This sheet draws seven of its peoples. The humans, elves, dwarves and vampires are drawn with dark brown skin.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 113 words)"
+  },
+  "museum_realm": {
+    "title": "The Realm · Terra",
+    "hint": "Museum",
+    "description": "The wall map shows Terra, the world The Realm is set on, with a violet band labelled “Unstable Region” along the eastern edge. The elven city of Silvermoon keeps Hearth Law, under which water is given before names are asked.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 95 words)"
+  },
+  "studio_audiochaos": {
+    "title": "Audio Chaos",
+    "hint": "Savage Cat Productions",
+    "description": "Skye’s Audio Chaos archive spans three volumes from 2009 to 2011. The first includes “Designing Chaos.”"
+  },
+  "studio_bsides": {
+    "title": "B-Sides",
+    "hint": "Savage Cat Productions",
+    "description": "A collection of unfinished ChaosDesigned tracks."
+  },
+  "studio_taku": {
+    "title": "Taku",
+    "hint": "Savage Cat Productions",
+    "description": "Taku is a fictional J-rock band named for its lead singer, inspired by Skye’s first Japanese childhood friend. Taku sings and plays rhythm guitar, Ren plays lead guitar, Nao plays bass, and Fren drums and sings backing vocals, a band from a commuter town outside Yokohama. Skye reimagines older compositions of hers as anime-opening-style rock with Suno, keeping each song’s melody and chord progression and writing new lyrics and a separate style prompt. “Never Let Go” was her 2017 future-bass song “Hold Me Close,” and “Our Youth Never Dies” began as “Like Father Like Son,” an older Reason melody she turned into drum and bass around 2015. An album, “Tomorrow Was Already Here,” is a concept, not yet a release."
+  },
+  "arcade_toyplane_model": {
+    "title": "Toy Plane airframe",
+    "hint": "The prototype at Voidworks",
+    "description": "The jet is the kind of asset Skye builds in Blender: an F-22 airframe. Toy Plane reads plane models by name and gives every one the same toon finish. That is how a hard-surface jet ends up looking like a toy.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 57 words)"
+  },
+  "vw_mech_match": {
+    "title": "Mech Arena Sim match",
+    "hint": "The prototype lab at Voidworks",
+    "description": "The lab monitor shows a Mech Arena Sim match: a tracked Tank against a Brawler on biped legs. Each robot is built part by part in the garage, then fights on its own while you watch.",
+    "_note": "[CANDIDATE] Fix round 8: replaces the Toy Plane 'Canyon Run' card on the Mech Arena Sim monitor (judge 8f). From the screen capture (Tank vs Brawler) and Mech Arena Prototype README.md / GAME_DESIGN.md."
+  },
+  "library_rift": {
+    "title": "The Great Rift",
+    "hint": "Library · The Realm",
+    "description": "The Great Rift is an event in Skye’s Realm. It tore through the barriers between the world of Terra and other realities. For about seventy-two hours, gravity shifted and fragments of other worlds collided with Terra. Anyone brought through was stranded there.",
+    "_note": "Skye 2026-11-21: trimmed approved card (was 61 words)"
+  },
+  "library_midgar": {
+    "title": "The Realm Locations",
+    "hint": "Library · The Realm",
+    "description": "Midgar is a city on Terra, the world of Skye’s Realm. It is divided into eight sectors around Shinra Tower, with districts for finance, industry, commerce, housing and recreation. Its Wall Market has its own underground economy.",
+    "_note": "Skye 2026-11-21: trimmed approved card (was 51 words)"
+  },
+  "library_knights": {
+    "title": "Adventures in Terra",
+    "hint": "Library · The Realm",
+    "description": "Realm Knights is a Discord RPG Skye made in the world of Terra. Players choose a class, fight turn-based battles, explore biomes and evolve their characters. Between adventures, the town hub offers a blacksmith, alchemist, inn and the Klickalack Tavern.",
+    "_note": "Skye 2026-11-21: trimmed approved card (was 46 words)"
+  },
+  "library_third_age": {
+    "title": "The Realm: Third Age",
+    "hint": "Library · The Realm",
+    "description": "The Realm: Third Age is a fully AI-driven roleplaying experience Skye built for Discord. Players bring original characters into the world, where AI-powered NPCs respond to them and world events develop from the directions she gives as game master."
+  },
+  "library_bedtime": {
+    "title": "Bedtime in the Realm",
+    "hint": "Library · The Realm",
+    "description": "A planned animated story series drawing on the Realm's lore and history. Told by a narrator with a storybook feel, the episodes are intended as long-form bedtime listening."
+  },
+  "library_blog_portland": {
+    "title": "A City Worth Exploring",
+    "hint": "Library · Blogs",
+    "description": "In her blog post “How I Would Fix Portland,” Skye argues the city should help people find its existing businesses and culture, “not by turning every neighborhood into a tourist trap,” and not with “$19 cocktails named after the color beige.”",
+    "_note": "Skye 2026-11-21: trimmed approved card (was 104 words)"
+  },
+  "library_blog_nightlife": {
+    "title": "Designing a Night Out",
+    "hint": "Library · Blogs",
+    "description": "In her blog post on Portland’s nightlife, Skye argues it doesn’t have a people problem; it has a design problem. Many bars and clubs “feel like they were assembled with almost no thought about how people actually experience them.”",
+    "_note": "Skye 2026-11-21: trimmed approved card (was 71 words)"
+  },
+  "museum_codex": {
+    "title": "The Codex of Humanity",
+    "hint": "Museum",
+    "description": "Skye’s Laws of Humanity and their supporting writings form The Codex of Humanity. This open volume reproduces Laws 1 and 4 from Book II, version 0.6. Law 1 begins: “Seek truth, and change your understanding when better knowledge requires it.”",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 70 words)"
+  },
+  "museum_commons": {
+    "title": "The Commons",
+    "hint": "Museum",
+    "description": "The Commons is Skye’s browser-based meeting place for different AI models. She can address one model directly, invite a group conversation, or put a question into debate; the models can answer her and respond to each other. This image shows the actual interface.",
+    "_note": "[CANDIDATE] trimmed for N.4 (was 64 words)"
+  },
+  "arcade_mech": {
+    "_note": "Item 67. Text as Skye put it (2026-11-20): \"a robot fighting game. Period.\"",
+    "title": "Mech Arena Sim",
+    "hint": "A cabinet at Voidworks",
+    "description": "Mech Arena Sim is a robot fighting game."
+  },
+  "arcade_spacegod": {
+    "_note": "[CANDIDATE] Item 67, basics only from the project README. Waits for Skye (Q16).",
+    "title": "Space God Sim",
+    "hint": "A cabinet at Voidworks",
+    "description": "Space God Sim is a pixel-art god game set in a solar system, made to film AI models leading civilizations for YouTube."
+  },
+  "vw_lounge_megabytes": {
+    "_note": "[CANDIDATE] Item 69, basics only from the MEGA-BYTES docs. Waits for Skye (Q16).",
+    "title": "Raising a byte",
+    "hint": "The playtest lounge at Voidworks",
+    "description": "The lounge TV shows MEGA-BYTES: Battle Pets. You raise a byte on your phone from egg to adult, and how you care for it shapes its temperament."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_note": "Ship pass C (2026-11-20): Port Security line, flavour only (no clues).",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "port_security_a#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "staff_portsecurity_a",
+      "text": "Port Security, belt watch. Every case on Claim 01 gets read twice: once by the optical reader, once by me.",
+      "choices": [
+        {
+          "text": "Thanks for keeping watch.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "staff_portsecurity_a",
+      "text": "Still counting cases. The belt has not lost one on my shift.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

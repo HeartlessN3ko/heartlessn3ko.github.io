@@ -1,0 +1,59 @@
+{
+  "_note": "[CANDIDATE] Round 7 (judge 7a, N.5): the Port Manager had one opener; a revisit line (again) now plays once the first has been heard.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "port_outside#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "again": {
+      "speaker": "port_manager",
+      "text": "Still watching the deliveries. Arrivals is just inside if you need it.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        },
+        {
+          "text": "Could you show me the city map?",
+          "when": {
+            "flag": "unlocked:police"
+          },
+          "next": "directory"
+        }
+      ]
+    },
+    "a": {
+      "speaker": "port_manager",
+      "text": "Port Authority, waterfront office. Arrivals is just inside; out here I keep an eye on the deliveries.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        },
+        {
+          "text": "Could you show me the city map?",
+          "when": {
+            "flag": "unlocked:police"
+          },
+          "next": "directory"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    },
+    "directory": {
+      "effects": [
+        {
+          "do": "openMap"
+        }
+      ],
+      "end": true
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_note": "Pre-round-9 (fix 9A): the resident on the ChaosDesigned entrance step. Line moved out of the studio greetings pool (flavour only, no clues).",
+  "_fix10": "Fix 10B (judge 9b N.5: one line only). A revisit now gets a second line, moved out of the studio greetings pool so it is not heard twice.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "studio_street_resident#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "studio_street_pip",
+      "text": "Sometimes you can hear the bass from this pavement.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "studio_street_pip",
+      "text": "This place is older than it looks.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

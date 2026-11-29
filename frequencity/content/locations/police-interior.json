@@ -1,0 +1,1290 @@
+{
+  "name": "Police Department",
+  "castScale": 1.25,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured (Blender session and here): records and operations desks 0.84 to 0.89 (no model change), custody table 0.727, cot cross member 0.43, door casing 2.56, hinge frame 2.09. x1.25: officers 1.6 to 1.69 m, elbows 0.71 to 0.77 m at the desks; the same as the police street so officers keep their height between the two.",
+  "music": "assets/audio/music/police-funky-the-sicks.ogg",
+  "subtitle": "Bullpen",
+  "exterior": "police",
+  "hideOnMap": true,
+  "continuousInterior": true,
+  "models": [
+    {
+      "url": "assets/interiors/police.glb",
+      "lightScale": 0.002,
+      "floorFinish": {
+        "image": "assets/interiors/police-floor.jpg",
+        "bounds": [
+          -10.2,
+          -19.2,
+          20.4
+        ]
+      }
+    },
+    {
+      "url": "assets/interiors/police-furniture.glb"
+    },
+    {
+      "url": "assets/interiors/police-construction.glb"
+    },
+    {
+      "url": "assets/interiors/police-hardware.glb"
+    },
+    {
+      "url": "assets/props/missing-user-folder.glb",
+      "position": [
+        -5.1,
+        0.741,
+        -6.8
+      ],
+      "rotationY": 33,
+      "highlightFor": "casefile"
+    }
+  ],
+  "env": {
+    "sky": "interior",
+    "background": "#0f121a",
+    "fogNear": 14,
+    "fogFar": 40,
+    "hemi": 0.38,
+    "key": 0.35,
+    "ambient": 0.07,
+    "exposure": 1.05,
+    "reflections": 0.26,
+    "fog": false
+  },
+  "startPosition": "entrance",
+  "_measure": "Positions come from the gameplay cameras in Police Department.blend (LOC_PoliceDepartment), converted to game axes (x, z, -y). Front door at x 0, z 0; the room runs toward -z.",
+  "positions": [
+    {
+      "id": "entrance",
+      "label": "Lobby",
+      "camera": {
+        "position": [
+          -1,
+          1.25,
+          -2
+        ],
+        "target": [
+          -3.4,
+          1,
+          -4.9
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -2.86,
+            0.95,
+            -5
+          ],
+          "fov": 80,
+          "_note": "Judge round 5: on phone the rookie was cut by the left edge. Aimed between the chief and the rookie with a slightly wider lens so both are whole."
+        }
+      },
+      "links": [
+        {
+          "to": "desks",
+          "label": "Records desks",
+          "dir": "forward"
+        },
+        {
+          "to": "operations",
+          "label": "Dispatch desk",
+          "dir": "right"
+        },
+        {
+          "to": "notices",
+          "label": "Notice board",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "notices",
+      "label": "Notice board",
+      "camera": {
+        "position": [
+          5.7,
+          1.25,
+          -2.6
+        ],
+        "target": [
+          5.7,
+          2.0,
+          -0.215
+        ],
+        "fov": 60,
+        "_note2": "Fix round 6b check (judge 6f: no one visible at the notice board). From z -3.5 the waiting-area sofa back (z -2.41, top 1.05) hid anyone standing near the board below the chin. The desktop view now stands where the phone view does, just behind the sofa, so the sofa drops out of frame and the visitor reading the right-hand notice shows head to foot under the board (the LOST & FOUND header stays clear of the HUD title box); the three notices are the same size as before.",
+        "yawRange": 60,
+        "portrait": {
+          "position": [
+            5.7,
+            1.25,
+            -2.6
+          ],
+          "target": [
+            5.7,
+            1.9,
+            -0.215
+          ],
+          "fov": 106,
+          "_fix9": "Fix 9B (judge 8f: phone cut Keep a Record at the right edge): the three notices span x 4.25..7.15 at 2.4 m, which needs a 106-degree portrait lens.",
+          "_note": "Judge round 5: on phone the waiting-area sofa back (z -2.41, top 1.05) filled the lower third. Phone stands just behind the sofa and looks over it, so the three notices fill the width with no foreground slab."
+        },
+        "_fix10": "Fix 10A (judges 9a/9f: the board filled only the top 55% and the lower half was bare wainscot): aimed up at the board's centre."
+      },
+      "links": [
+        {
+          "to": "evidence-board",
+          "label": "Evidence board",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "desks",
+      "label": "Records desks",
+      "camera": {
+        "position": [
+          -2.6,
+          1.25,
+          -6
+        ],
+        "target": [
+          -5.4,
+          0.95,
+          -8.3
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -5.4,
+            0.95,
+            -7.75
+          ],
+          "fov": 80,
+          "_fix10": "Fix 10A (judge 9a: on phone the casefile and Shift handover markers sat at the left edge): aimed between the front desk's folder and the Records desk monitor, a little wider, so both markers are inside the 375x812 frame."
+        }
+      },
+      "links": [
+        {
+          "to": "recovery",
+          "label": "Interview room",
+          "dir": "forward"
+        },
+        {
+          "to": "evidence-room",
+          "label": "Evidence room",
+          "dir": "right"
+        },
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "label": "Dispatch desk",
+      "camera": {
+        "position": [
+          3,
+          1.25,
+          -7
+        ],
+        "target": [
+          4.75,
+          1,
+          -9.3
+        ],
+        "fov": 62,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            5.6,
+            1,
+            -9.15
+          ],
+          "fov": 80,
+          "_fix9": "Fix 9B: the dispatcher moved behind the desk's east end; phone aims between him and the Dispatch monitor.",
+          "_round8": "Fix round 8 (judge 8f: phone-operations cut the dispatcher in half). Aimed between the Dispatch monitor and the dispatcher at the desk's right end so both are whole at 375x812."
+        },
+        "_note": "Judge round 5 (C.1): from (3.2, -6.4) the Incident log desk filled the right 40% of the frame 1.5 m away and the phone view cut the Dispatch monitor. The stop stands in the aisle left of the two desk rows: the Dispatch monitor and the dispatcher are centred 2.6 to 3.2 m away, the Incident log desk is out of frame, and the phone view keeps both."
+      },
+      "links": [
+        {
+          "to": "evidence-board",
+          "label": "Evidence board",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "investigations",
+          "label": "Briefing room",
+          "dir": "forward"
+        },
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "evidence-board",
+      "label": "Evidence board",
+      "camera": {
+        "position": [
+          6.65,
+          1.25,
+          -7.95
+        ],
+        "target": [
+          9.53,
+          1.6,
+          -7.95
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "_round8": "Fix round 8: the dispatcher now stands at the Dispatch desk's right end (5.82, -8.08), where this phone camera used to be (5.9, -8), so the phone view filled with his head. The camera steps forward to x 6.4; the board (z -9.4..-6.5) still fits the 375x812 frame.",
+          "position": [
+            6.4,
+            1.25,
+            -7.95
+          ],
+          "target": [
+            9.53,
+            1.9,
+            -8
+          ],
+          "fov": 98
+        }
+      },
+      "links": [
+        {
+          "to": "investigations",
+          "label": "Briefing room",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "notices",
+          "label": "Notice board",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "operations",
+          "label": "Dispatch desk",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "investigations",
+      "label": "Briefing room",
+      "camera": {
+        "_note2": "Camera z -12.2, not -12.0: at -12.0 the floor has a small hole (the down ray falls to -0.08). Fix round 6b (judge 6f: the camera stood 0.89 m from the left wall, which filled the left fifth). Moved 0.8 m right and 0.2 m back: the briefing officer at the duty board, the table and the seated investigator share the frame.",
+        "position": [
+          4.4,
+          1.25,
+          -12.2
+        ],
+        "target": [
+          5.9,
+          1.35,
+          -16.4
+        ],
+        "fov": 58,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            5.68,
+            1.5,
+            -16
+          ],
+          "fov": 104,
+          "_fix9": "Fix 9B (judge 8f: phone cut the investigators at both edges): aimed between the talkable officer at the duty board and the investigator at the table, wider, so both stand whole."
+        },
+        "_note": "Judge round 5 (A.1): the upper-right third was bare wall. Turned left and narrowed so the duty board, the table and the seated investigators fill the frame."
+      },
+      "links": [
+        {
+          "to": "evidence-board",
+          "label": "Evidence board",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "operations",
+          "label": "Dispatch desk",
+          "dir": "back"
+        },
+        {
+          "to": "evidence-room",
+          "label": "Evidence room",
+          "dir": "left"
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "Interview room",
+      "camera": {
+        "_note2": "Fix round 6b (judge 6f: the subject was unclear; officer chest-up behind the table, a chair back bottom right). Aimed at the officer (camera x -6.7: at -7.0 a wooden partition filled the left quarter), who now stands beside the table under the clue poster, so the sight line to him passes left of the table.",
+        "_note3": "Fix round 7b (judge 7f C.2 blocker: the camera stood 0.35 m from the partition by the door and the corner counter filled the left edge). The stop now stands in the open right half of the room (2.5 m from the partition, 1.3 m from the right wall) and looks diagonally across it: the Before you reboot poster, the cot, the officer beside the table's left end and the interview table share one frame.",
+        "position": [
+          -4.5,
+          1.25,
+          -13.2
+        ],
+        "target": [
+          -8.7,
+          1.4,
+          -15.3
+        ],
+        "fov": 54,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -8.4,
+            1.45,
+            -14.2
+          ],
+          "fov": 84
+        },
+        "_note": "Judge round 5 (C.1): the clue poster (Before you reboot) sat at the left frame edge and was off-screen on phone. The view turns left so the poster and the officer share the frame; on phone the poster is the subject.",
+        "_fix10": "Fix 10A (judges 9a/9f: the Before you reboot poster was small at 5.9 m and the right half of the frame was bare upper wall): a narrower lens turned onto the poster, the officer and the table; the bare wall drops out of frame."
+      },
+      "links": [
+        {
+          "to": "desks",
+          "label": "Records desks",
+          "dir": "back"
+        },
+        {
+          "to": "evidence-room",
+          "label": "Evidence room",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "evidence-room",
+      "label": "Evidence room",
+      "camera": {
+        "position": [
+          0.25,
+          1.25,
+          -12.1
+        ],
+        "target": [
+          -0.05,
+          0.75,
+          -16.2
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -0.05,
+            0.75,
+            -16.2
+          ],
+          "fov": 74
+        }
+      },
+      "links": [
+        {
+          "to": "recovery",
+          "label": "Interview room",
+          "dir": "left"
+        },
+        {
+          "to": "investigations",
+          "label": "Briefing room",
+          "dir": "right"
+        },
+        {
+          "to": "desks",
+          "label": "Records desks",
+          "dir": "back"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        0,
+        1.3,
+        -0.15
+      ],
+      "positions": [
+        "entrance"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "police"
+      }
+    },
+    {
+      "id": "casefile",
+      "kind": "inspect",
+      "label": "Missing user folder",
+      "at": [
+        -4.95,
+        0.765,
+        -6.78
+      ],
+      "positions": [
+        "desks"
+      ],
+      "when": {
+        "all": [
+          {
+            "flag": "briefed"
+          },
+          {
+            "not": {
+              "evidence": "missing_report"
+            }
+          }
+        ]
+      },
+      "action": [
+        {
+          "do": "inspect",
+          "evidence": "missing_report"
+        }
+      ],
+      "doneWhen": {
+        "evidence": "missing_report"
+      }
+    },
+    {
+      "id": "board",
+      "kind": "inspect",
+      "label": "Evidence board",
+      "at": [
+        9.8,
+        1.5,
+        -8
+      ],
+      "positions": [
+        "evidence-board"
+      ],
+      "action": [
+        {
+          "do": "narrate",
+          "line": "police_board"
+        },
+        {
+          "do": "inspect",
+          "kicker": "How the board works",
+          "title": "Your evidence board",
+          "text": "Everything you collect goes on your own board (the pinboard button). Connect two clues that agree with red string. When the right clues are connected, the board tells you where to go."
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "kind": "inspect",
+      "label": "Police statement",
+      "at": [
+        5.1,
+        0.78,
+        -14.7
+      ],
+      "positions": [
+        "investigations"
+      ],
+      "when": {
+        "flag": "briefed"
+      },
+      "action": [
+        {
+          "do": "inspect",
+          "evidence": "police_activity"
+        }
+      ],
+      "doneWhen": {
+        "evidence": "police_activity"
+      }
+    },
+    {
+      "id": "records",
+      "kind": "inspect",
+      "label": "Incident records",
+      "at": [
+        -5.3,
+        1.285,
+        -8.81
+      ],
+      "positions": [
+        "desks"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "police_records"
+        },
+        {
+          "do": "inspect",
+          "title": "Department incident records",
+          "text": "Every case in the department’s history is marked “pending further prompting.” An agent acts when it is given a direction. Skye runs her own workshop the same way: she sets the intent, her agents do the work.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "police_records"
+      }
+    },
+    {
+      "id": "dispatch",
+      "kind": "inspect",
+      "label": "Dispatch terminal",
+      "at": [
+        4.85,
+        1.15,
+        -8.85
+      ],
+      "positions": [
+        "operations"
+      ],
+      "when": {
+        "flag": "briefed"
+      },
+      "doneWhen": {
+        "flag": "unlocked:apartment"
+      },
+      "action": [
+        {
+          "do": "inspect",
+          "kicker": "Dispatch",
+          "title": "Dispatch terminal",
+          "text": "Two addresses on file for the missing user. Home: Robot Arms Apartments. Work: SLOS Headquarters. Robot Arms is on your city map now.",
+          "_note": "[CANDIDATE] Fix round 8 (judge 8a nit): cut “The chief said home first, so”; the chief never says it."
+        },
+        {
+          "do": "unlockLocation",
+          "id": "apartment"
+        }
+      ]
+    },
+    {
+      "id": "intake-guide",
+      "kind": "inspect",
+      "label": "Public assistance",
+      "at": [
+        -6,
+        1.23,
+        -3.914
+      ],
+      "positions": [
+        "entrance"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Public assistance",
+        "image": "assets/discoveries/civic/intake.png",
+        "kicker": "Police Department",
+        "text": "The public desk takes missing-user reports and issues one ticket per agent, forks included. In a city of agents, where copies of one assistant can run at the same time, a record has to say which copy was where.",
+        "_note": "[CANDIDATE] trimmed for N.4 (was 63 words)"
+      }
+    },
+    {
+      "id": "found-notice",
+      "kind": "inspect",
+      "label": "Lost and found",
+      "at": [
+        6.38,
+        1.84,
+        -0.25
+      ],
+      "positions": [
+        "notices"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Lost and found",
+        "image": "assets/discoveries/civic/found.png",
+        "kicker": "Police Department",
+        "text": "The property desk matches found hardware to its owner by description and serial number, and the claim stub belongs to whoever found the item. A cable looks like every other cable, which is why the serial number is the proof."
+      },
+      "_fix10": "Fix 10A (judge 9a nit: the magnifier sat on the card's header text): on the card's lower-right corner."
+    },
+    {
+      "id": "service-notice",
+      "kind": "inspect",
+      "label": "File a report",
+      "at": [
+        5.38,
+        1.84,
+        -0.25
+      ],
+      "positions": [
+        "notices"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "File a report",
+        "image": "assets/discoveries/civic/service.png",
+        "kicker": "Police Department",
+        "text": "Reports start at the public assistance desk, and the stamped copy is the one to keep: it carries the intake number dispatch uses to find the file again."
+      },
+      "_fix10": "Fix 10A (judge 9a nit: the magnifier sat on the card's header text): on the card's lower-right corner."
+    },
+    {
+      "id": "records-notice",
+      "kind": "inspect",
+      "label": "Keep the original",
+      "at": [
+        4.38,
+        1.84,
+        -0.25
+      ],
+      "positions": [
+        "notices"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Keep the original",
+        "image": "assets/discoveries/civic/record.png",
+        "kicker": "Police Department",
+        "text": "The records office wants the original, and every handoff logged: a screenshot of a receipt is not the receipt. It is the rule behind Skye’s essay “A Place for Arguments With Receipts” and behind The Life of Skye.",
+        "_note": "[CANDIDATE] trimmed for N.4 (was 64 words)"
+      },
+      "_fix10": "Fix 10A (judge 9a nit: the magnifier sat on the card's header text): on the card's lower-right corner."
+    },
+    {
+      "id": "custody-slip",
+      "kind": "inspect",
+      "label": "Chain of custody",
+      "at": [
+        0.08,
+        0.77,
+        -13.69
+      ],
+      "positions": [
+        "evidence-room"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Chain of custody",
+        "image": "assets/discoveries/civic/seal.png",
+        "kicker": "Police Department",
+        "text": "Chain of custody is the record of who held an item, when, and in what condition. Evidence is only as trustworthy as that record, and my case file arrived the same way, through Port Authority intake, with the next signature to come.",
+        "_note": "[CANDIDATE] trimmed for N.4 (was 70 words)"
+      }
+    },
+    {
+      "id": "intake-terminal",
+      "kind": "inspect",
+      "label": "Shift handover",
+      "at": [
+        -5.3,
+        1.285,
+        -6.81
+      ],
+      "positions": [
+        "desks"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Shift handover",
+        "text": "Intake: Port referral. Next: request the transfer record. The night shift left one open item for the day desk: the missing-user report I am carrying."
+      }
+    },
+    {
+      "id": "recovery-sheet",
+      "kind": "inspect",
+      "label": "Before you reboot",
+      "positions": [
+        "recovery"
+      ],
+      "at": [
+        -9.69,
+        1.62,
+        -16.0
+      ],
+      "reach": 6.5,
+      "_reach": "Fix round 7b: the Interview room stop moved to the room's open right half, 5.9 m from the poster across the open room.",
+      "_at": "Fix round 6b (judge 6f U.6: the ring sat off the poster's right edge). Poster face measured x -9.711, z -15.16..-16.20, y 1.52..2.19; the ring now sits inside its lower-right corner.",
+      "action": [
+        {
+          "do": "inspect",
+          "title": "Before you reboot",
+          "text": "Agents here hold what they know in a working cache, and a reboot clears it. A witness with nothing written down is, in the department’s words, a very confident stranger. Save the statement with the time and your badge number first.",
+          "_note": "[CANDIDATE] trimmed for N.4 (was 97 words)",
+          "image": "assets/discoveries/civic/reboot.png"
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "chief",
+      "character": "chief",
+      "at": [
+        -2.4,
+        0,
+        -5.6
+      ],
+      "facing": 21,
+      "dialogue": "police_chief",
+      "positions": [
+        "entrance"
+      ],
+      "hideAt": [
+        "desks"
+      ],
+      "pose": "explain"
+    },
+    {
+      "id": "rookie",
+      "character": "rookie",
+      "at": [
+        -3.2,
+        0,
+        -4.4
+      ],
+      "facing": 43,
+      "dialogue": "police_rookie",
+      "positions": [
+        "entrance"
+      ],
+      "pose": "drink",
+      "_note": "Judge round 5 (Ch.1): the chief and the rookie stood side by side with the same stance and read as twins. The rookie now stands 1.4 m from the chief at the end of the public desk with a coffee (pose drink) while the chief explains."
+    },
+    {
+      "id": "officer_c",
+      "character": "staff_policeofficer_c",
+      "at": [
+        9.05,
+        0,
+        -6.95
+      ],
+      "facing": -105,
+      "positions": [
+        "evidence-board"
+      ],
+      "pose": "explain",
+      "_note": "Judge round 5: two officers stood under the middle of the evidence board, cropped at the shins, and outweighed the board. Neither speaks, so both are hidden at the Evidence board stop (board_officer and officer_c) and the board has the frame to itself.",
+      "hideAt": [
+        "evidence-board"
+      ]
+    },
+    {
+      "id": "desk_officer",
+      "character": "staff_policeofficer_c",
+      "height": 1.24,
+      "_fix9": "Fix 9B (2026-11-22, judge 8f: police read as cloned from five bodies, 13 bitties and 2 voices): the lobby now shows all three officer uniforms (chief, rookie, this desk officer) instead of two navy twins.",
+      "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
+      "at": [
+        -6.6,
+        0,
+        -5.3
+      ],
+      "facing": -15,
+      "pose": "explain",
+      "positions": [
+        "entrance"
+      ],
+      "hideAt": [
+        "desks"
+      ],
+      "_note2": "Judge round 5 nit: he was cropped at the far left of the Records desks view behind the foreground chair; hidden at that stop only."
+    },
+    {
+      "id": "records_officer",
+      "character": "police_officer_a",
+      "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
+      "at": [
+        -5.78,
+        0,
+        -8.06
+      ],
+      "facing": 180,
+      "pose": "mouse",
+      "_round8": "Fix round 8 (judges 8a/8f A.3 blocker on the seated desk staff): the desk chairs' seat top is 0.50 and a seated Bitty at the station's 1.25 cast size has its thighs 0.30 above its soles, so seated its boots hung 0.2 m off the floor, and seated over the chair centre its boots cut 0.15 m into the seat front. No seat fits, so he stands at the records keyboard (keys x -5.8..-5.5, top 0.78; desk top 0.74, front edge z -8.34) on the free side of the chair (left armrest x -5.51): legs clear of the armrest, standing elbows at keyboard height.",
+      "_seat": "Fix round 7b (judge 7f Ch.6: both records chairs were empty, he stood at the desk end). Seated in the records desk chair (seat top 0.49 at x -5.35..-5.05, z -8.05..-7.75), facing the Records desk monitor, left hand on the keyboard (top 0.77, x -5.8..-5.5) and right hand on the mouse (x -5.28, z -8.57).",
+      "positions": [
+        "desks"
+      ],
+      "_note2": "Fix round 6b (judge 6f: seated behind the intake desk, only his head showed behind its printer). He now stands at the free right end of the records desk (desk x -6.43..-4.02, z -9.25..-8.34), clear of both desks on the sight line from the stop, turned to the desk and the room. Superseded by _seat (fix round 7b)."
+    },
+    {
+      "id": "intake_clerk",
+      "character": "police_records_clerk",
+      "_fix9": "Fix 9B (2026-11-22, judge 8f: police read as cloned from five bodies, 13 bitties and 2 voices): a civilian records clerk (lemo body), so the same white-cap officer no longer repeats at the desks and the dispatch desk.",
+      "_note": "Fix round 7b (judge 7f Ch.6: the second records chair was empty). Ambient officer, no lines, not clickable. Typing at the front records desk (the Shift handover terminal): seated in its chair (seat top 0.49, centre (-5.2, -5.95)), hands on the keyboard (top 0.77, x -5.8..-5.5, z -6.55). Same seat and hand fit as the records officer behind him.",
+      "at": [
+        -5.95,
+        0,
+        -6.0
+      ],
+      "facing": 180,
+      "pose": "idle",
+      "_round8": "Fix round 8 (judges 8a/8f A.3 blocker: hovering over the chair, the left armrest through the thigh, boots in the air). Seated at the 1.25 cast size a Bitty's boots hang 0.2 m above the floor on these 0.50 m chairs, so he now stands and types at the Shift handover keyboard (x -5.8..-5.5, front desk edge z -6.34), beside the chair on its free side (left armrest x -5.51), clear of it.",
+      "positions": [
+        "desks"
+      ],
+      "_fix10": "Fix 10A (judge 9a A.3 blocker: from the Records desks stop the chair at (-5.2, -5.95) stood in front of him, so his legs read through its seat and his typing hands stopped short of the keyboard). Standing clear of the chair (seat x -5.45..-4.95; his body x -6.32..-5.58), no longer typing, and hidden at the Records desks stop: the chair stands between that stop and any spot at this keyboard, and on the chair's other side he filled a third of the frame 1.9 m from the lens. Seen at the desk from the Lobby.",
+      "hideAt": [
+        "desks"
+      ]
+    },
+    {
+      "id": "visitor",
+      "character": "police_visitor",
+      "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
+      "at": [
+        -7.2,
+        0,
+        -3.05
+      ],
+      "facing": 180,
+      "positions": [
+        "entrance"
+      ]
+    },
+    {
+      "id": "waiting_visitor",
+      "character": "police_visitor_b",
+      "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
+      "at": [
+        -6.0,
+        0,
+        -3.3
+      ],
+      "facing": -150,
+      "_fix9": "Fix 9B (judge 8f: 2 m from the Notice board stop she filled the bottom-left quarter of its frame, feet cut; the board stands only 2.4 m from that stop, so anyone there is a foreground figure). She now queues at the public assistance desk behind the first visitor, seen small from the Lobby; the Notice board stop has the notices to itself.",
+      "_round8": "Fix round 8 (judges 8a/8f: 2.5 m away in the bottom-right corner, cut by the edge, a quarter of the frame). She waits under the Lost and found notice at the left of the board instead, between the waiting-area sofa (z -1.79) and the wall, facing the room; her head stays below the notices.",
+      "positions": [
+        "entrance"
+      ],
+      "_note2": "Fix round 6b (judge 6f: nobody was visible at the Notice board stop; she sat on the sofa in front of the notices and was hidden there). She now stands between the sofa back (z -1.78) and the wall, at the right end of the board, reading the Keep a record notice; her head stays below the notices.",
+      "_note3": "Fix round 6b check: at (7.25, -0.85) she stood behind the waiting-area sofa (x 4.64..7.42, z -2.41..-1.79), only her head at the bottom-left edge. Now between the sofa and the wall under the right-hand notice, turned from it toward the player, so the Notice board stop shows a face, not the back of a head. Superseded by _fix9."
+    },
+    {
+      "id": "dispatcher",
+      "character": "police_officer_b",
+      "_note": "Judge round 4 (A.2, Ch.6): the police desks are not refitted to Bitty proportions (keyboard top 0.81 m), so a seated or standing Bitty cannot type at them. He stands at the far side of the dispatch console, beside its monitor, turned to the room and talking it through, so no hand floats over a keyboard.",
+      "at": [
+        6.55,
+        0,
+        -9.7
+      ],
+      "facing": -53,
+      "pose": "explain",
+      "_fix9": "Fix 9B (2026-11-22, judge 8f: police read as cloned from five bodies, 13 bitties and 2 voices); goal: no back-to-camera extra at 2 to 3 m. At (5.82, -8.08) he stood 3 m from the Dispatch desk stop with his back half turned and filled the right quarter. He now stands behind the desk's east end (desk x 4.04..6.45, back edge z -9.25), 4 m out, facing the stop and talking the board through; the Dispatch monitor stays clear on his left.",
+      "_round8": "Fix round 8 (judge 8a: perched on the chair's front lip, boots well off the floor; 8f: check with the records clerk). Same chair as the records desks (seat 0.50, too high for a seated Bitty's boots to reach the floor), so he stands at the right end of the Dispatch desk (desk x 4.04..6.45), on the chair's right (armrest x 5.44..5.51), working the desk beside his monitor. At the keyboard side he stood between the stop and the Dispatch monitor.",
+      "_seat": "Fix round 7b (judge 7f Ch.6: the dispatch chair was empty while he stood beside the desk). Seated in the dispatch chair (seat top 0.49 at x 5.0..5.45, z -8.05..-7.75), facing the Dispatch monitor, left hand on the keyboard (top 0.77, x 4.55..5.0, z -8.5) and right hand on the mouse (x 5.12, z -8.57). Seated at the front of the seat (z -8.05) so the hands reach the keys over the desk edge (z -8.34); authored y 0.28 = seat 0.49 - 0.2 x 1.3 + 0.05 so the fists clear the desk top.",
+      "positions": [
+        "operations"
+      ],
+      "_note2": "Fix round 6b (judge 6f: behind the dispatch desk the desk cut him at the chest). He stands at the desk's free left end (desk x 4.04..6.45, z -9.25..-8.34), whole and in full view, left of the Dispatch monitor and turned between it and the room.",
+      "_note3": "Fix round 6b check: at (3.7, -9.0) the dispatcher stood 2.1 m from the Dispatch desk stop and filled the left third. Now 3 m out beside the desk's west end, half turned between the monitor and the player.",
+      "_fix10": "Fix 10A (judges 9a/9f Ch.1: staff_policeofficer_c was used for four officers). The second officer uniform (police_officer_b)."
+    },
+    {
+      "id": "board_officer",
+      "character": "police_officer_b",
+      "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
+      "at": [
+        9.5,
+        0,
+        -10.5
+      ],
+      "facing": -50,
+      "height": 1.32,
+      "_fix9": "Fix 9B (2026-11-22, judge 8f: police read as cloned from five bodies, 13 bitties and 2 voices): at (9.25, -10.4) he was cut by the left frame edge. 0.3 m along each wall into the corner past the board's left end, he stands whole at the left of the frame; every card stays clear.",
+      "pose": "explain",
+      "_round8": "Fix round 8 (judges 8a/8f: in front of the board his head covered the ROUTE TRACE card). He stands in the corner past the board's left end (cards z -9.4..-6.5; walls x 9.88 and z -10.9), beside the potted plant (at 9.1, -9.8, not in it), turned three-quarters to the stop; every card and label stays clear.",
+      "positions": [
+        "evidence-board"
+      ],
+      "_note2": "Fix round 6b (judge 6f: nobody was visible at the Evidence board stop). Shown again, now at the board's left end below the Lost packets panel, turned to the stop and talking it through; the three case panels above stay clear.",
+      "_note3": "Fix round 6b check: at (8.75, -9.45) the officer stood 2.6 m from the lens in front of the plant, cut at the bottom-left. Now at the board itself under its left card, in profile, reading toward the Missing user card; the head stays below the board.",
+      "hideAt": [
+        "evidence-board"
+      ],
+      "_fix10": "Fix 10A (judges 9a/9f: jammed behind the potted plant at (9.1, -9.8), leaves over his torso; from the Dispatch desk the plant grew out of his legs). Back in the corner 0.81 m from the plant, and hidden at the Evidence board stop so the board has the frame to itself."
+    },
+    {
+      "id": "investigator_a",
+      "character": "police_officer_a",
+      "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
+      "at": [
+        7.1,
+        0,
+        -15.5
+      ],
+      "facing": -70,
+      "pose": "idle",
+      "_round8": "Fix round 8 (judge 8f A.3 blocker: sitting on air between two chairs; at y 0.076 his body was sunk through the chair at (6.5, -15.65), seat top 0.50, so the seat vanished inside him). The briefing chairs are too high for a seated Bitty's boots to reach the floor, so he stands at the table (top 0.74, back edge z -15.2) in the gap between the two right-hand chairs (armrests x 6.74..6.81 and 7.39..7.46), hands on the shift-briefing papers, his head right of the duty board text.",
+      "positions": [
+        "investigations"
+      ],
+      "_fix10": "Fix 10A (judge 9a Ch.6: typing into the air over a bare table). Listening to the briefing instead, turned between the duty board officer and the stop."
+    },
+    {
+      "id": "investigator_b",
+      "character": "staff_policeofficer_c",
+      "dialogue": "police_briefing_officer",
+      "height": 1.27,
+      "_note": "Fix 9B (2026-11-22, judge 8f: police read as cloned from five bodies, 13 bitties and 2 voices): talkable. 4.1 m from the Briefing room stop, facing it, beside the duty board (not in front of it).",
+      "at": [
+        4.25,
+        0,
+        -16.3
+      ],
+      "facing": 35,
+      "pose": "explain",
+      "positions": [
+        "investigations"
+      ],
+      "_note2": "Fix round 6b (judge 6f: both investigators sat side by side behind the table in the same pose, heads only). This one now stands at the duty board, left of the table (table x 4.77..8.36), giving the briefing to the room; investigator_a stays seated."
+    },
+    {
+      "id": "interview_officer",
+      "character": "police_officer_b",
+      "height": 1.22,
+      "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
+      "at": [
+        -7.95,
+        0,
+        -13.6
+      ],
+      "facing": 80,
+      "pose": "explain",
+      "_at": "Fix round 7b: with the stop moved to the room's right-front quarter, he stands beside the table's left end (table top 0.74 at x -7.4..-5.6, z -14.6..-13.8; near chair at (-6.5, -13.2)), whole from head to feet with the sight line clear of the table corner and the chair, right of the poster so it stays clear above him, facing the stop.",
+      "positions": [
+        "recovery"
+      ],
+      "_note2": "Fix round 6b (judge 6f: seated behind the interview table he showed from the chest up, and on phone not at all). He now stands in the gap between the bed (x -9.58..-8.76) and the table's left end (x -7.57), under the Before you reboot poster, facing the stop."
+    },
+    {
+      "id": "evidence_clerk",
+      "character": "police_evidence_clerk",
+      "dialogue": "police_evidence_clerk",
+      "_fix9": "Fix 9B (2026-11-22, judge 8f: police read as cloned from five bodies, 13 bitties and 2 voices): a civilian evidence clerk (moss body), talkable. 4.2 m from the Evidence room stop, facing it, between the shelving units behind the custody table.",
+      "_note": "Judge round 5 (A.3 blocker): at (-1.55, -14.0) he stood inside the custody table's footprint (top 0.727 m at x -1.25..1.25, z -14.33..-13.45) and the tabletop cut his chest. He now stands behind the table as the clerk at the counter, 0.32 m clear of its back edge, in the open floor between the two archive carts (x -1.2..1.4), facing the stop; the tabletop meets him at waist height.",
+      "at": [
+        0,
+        0,
+        -16.3
+      ],
+      "facing": 3,
+      "pose": "idle",
+      "positions": [
+        "evidence-room"
+      ],
+      "_note2": "Fix round 6b (judge 6f: behind the custody table only his head and chest showed). He steps back 1.3 m to the gap between the two shelving units (shelves z -16.7..-17.35), carrying a box: over the table he now shows from the knees up.",
+      "_fix10": "Fix 10A (judge 9a Ch.6: the carry pose with nothing carried). Standing, facing the stop."
+    }
+  ],
+  "lights": "assets/interiors/police.lights.json",
+  "screens": [
+    {
+      "id": "dispatch-display",
+      "style": "desk",
+      "at": [
+        4.85,
+        1.16,
+        -8.824
+      ],
+      "size": [
+        0.579,
+        0.328
+      ],
+      "yaw": 0,
+      "title": "DISPATCH",
+      "rows": [
+        [
+          "Port intake",
+          "Received"
+        ],
+        [
+          "Transfer record",
+          "Requested"
+        ],
+        [
+          "Witness account",
+          "Pending"
+        ]
+      ],
+      "rowsVisible": 3,
+      "highlightFor": "dispatch",
+      "station": {
+        "palette": "police",
+        "service": "FCPD  /  OPERATIONS",
+        "status": "DISPATCH DESK",
+        "keyboard": [
+          4.85,
+          0.77,
+          -8.57
+        ]
+      }
+    },
+    {
+      "id": "police-desk-1",
+      "at": [
+        -6,
+        1.23,
+        -4.251
+      ],
+      "size": [
+        0.576,
+        0.32
+      ],
+      "yaw": 180,
+      "station": {
+        "palette": "police",
+        "service": "FCPD  /  CASE SERVICES",
+        "status": "SHIFT TERMINAL",
+        "keyboard": [
+          -6,
+          0.84,
+          -4.57
+        ]
+      },
+      "title": "Intake queue",
+      "rows": [
+        [
+          "Case",
+          "Missing user"
+        ],
+        [
+          "Source",
+          "Port Authority"
+        ]
+      ]
+    },
+    {
+      "id": "police-desk-2",
+      "at": [
+        -5.55,
+        1.16,
+        -6.824
+      ],
+      "size": [
+        0.579,
+        0.328
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "police",
+        "service": "FCPD  /  CASE SERVICES",
+        "status": "SHIFT TERMINAL",
+        "keyboard": [
+          -5.55,
+          0.77,
+          -6.57
+        ]
+      },
+      "title": "Shift handover",
+      "rows": [
+        [
+          "Intake",
+          "Port referral"
+        ],
+        [
+          "Next",
+          "Request transfer record"
+        ]
+      ],
+      "highlightFor": "intake-terminal"
+    },
+    {
+      "id": "police-desk-3",
+      "at": [
+        -5.55,
+        1.16,
+        -8.824
+      ],
+      "size": [
+        0.579,
+        0.328
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "police",
+        "service": "FCPD  /  CASE SERVICES",
+        "status": "SHIFT TERMINAL",
+        "keyboard": [
+          -5.55,
+          0.77,
+          -8.57
+        ]
+      },
+      "title": "Records desk",
+      "rows": [
+        [
+          "Case",
+          "Missing user"
+        ],
+        [
+          "File",
+          "Witness accounts"
+        ]
+      ],
+      "highlightFor": "records"
+    },
+    {
+      "id": "police-desk-4",
+      "at": [
+        4.85,
+        1.16,
+        -6.824
+      ],
+      "size": [
+        0.579,
+        0.328
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "police",
+        "service": "FCPD  /  CASE SERVICES",
+        "status": "SHIFT TERMINAL",
+        "keyboard": [
+          4.85,
+          0.77,
+          -6.57
+        ]
+      },
+      "title": "Incident log",
+      "rows": [
+        [
+          "Port intake",
+          "Received"
+        ],
+        [
+          "Witness account",
+          "Pending"
+        ]
+      ]
+    },
+    {
+      "id": "public-intake",
+      "at": [
+        -6,
+        1.23,
+        -3.914
+      ],
+      "size": [
+        0.56,
+        0.315
+      ],
+      "yaw": 0,
+      "title": "Public assistance",
+      "rows": [
+        [
+          "Missing person",
+          "File a report"
+        ],
+        [
+          "Existing case",
+          "Ask at intake"
+        ]
+      ],
+      "station": {
+        "palette": "police",
+        "service": "FCPD  /  RECEPTION",
+        "status": "PUBLIC INTAKE"
+      }
+    }
+  ],
+  "lampScale": 0.36,
+  "outlines": "assets/outlines/police-interior.glb",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave building"
+  },
+  "windowView": {
+    "street": "police",
+    "rotation": -82.41,
+    "origin": [
+      72.9,
+      1.98,
+      -305
+    ],
+    "day": "assets/city/views/police-doorway-day.jpg",
+    "late": "assets/city/views/police-doorway-late.jpg"
+  },
+  "onFirstEnter": {
+    "do": "dialogue",
+    "tree": "police_chief",
+    "npc": "chief",
+    "when": {
+      "not": {
+        "flag": "briefed"
+      }
+    },
+    "greeting": true
+  },
+  "photoOccluders": [
+    {
+      "center": [
+        -6,
+        0.435,
+        -4.2
+      ],
+      "size": [
+        4.4,
+        0.65,
+        0.6
+      ]
+    },
+    {
+      "center": [
+        -6,
+        0.785,
+        -4.2
+      ],
+      "size": [
+        4.44,
+        0.05,
+        0.64
+      ]
+    },
+    {
+      "center": [
+        -6,
+        0.79,
+        -3.78
+      ],
+      "size": [
+        4.6,
+        0.065,
+        0.45
+      ]
+    },
+    {
+      "center": [
+        -6,
+        0.055,
+        -4.2
+      ],
+      "size": [
+        4.28,
+        0.11,
+        0.48
+      ]
+    }
+  ]
+}

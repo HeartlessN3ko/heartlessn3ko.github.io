@@ -1,0 +1,125 @@
+{
+  "_note": "DeepSeek, Skye's neighbor (SLOS record keeper who keeps receipts on Grok). Repeat visits rotate again/again2 (talk:deepseek) before Leevee leaves and after/after2/after3 (talk:deepseek_after) after.",
+  "start": "first",
+  "entries": [
+    {
+      "when": {
+        "all": [
+          {
+            "flag": "apt:leevee_left"
+          },
+          {
+            "flag": "talk:deepseek_after",
+            "equals": 2
+          }
+        ]
+      },
+      "node": "after2"
+    },
+    {
+      "when": {
+        "all": [
+          {
+            "flag": "apt:leevee_left"
+          },
+          {
+            "flag": "talk:deepseek_after",
+            "equals": 3
+          }
+        ]
+      },
+      "node": "after3"
+    },
+    {
+      "when": {
+        "flag": "apt:leevee_left"
+      },
+      "node": "after"
+    },
+    {
+      "when": {
+        "flag": "talk:deepseek",
+        "equals": 2
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "seen": "npc_neighbor#first"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "speaker": "deepseek",
+      "text": "Oh — hi! DeepSeek, from next door. You must be the detective. Skye’s not home.",
+      "next": "first2"
+    },
+    "first2": {
+      "speaker": "deepseek",
+      "text": "I mostly know her through the wall. Her music comes through it. Mostly bass. I’d tell you more, but the wall only gives me the low end.",
+      "end": true
+    },
+    "again": {
+      "speaker": "deepseek",
+      "text": "Still not home. I’d have heard the bass.",
+      "end": true,
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:deepseek",
+          "value": 2
+        }
+      ]
+    },
+    "again2": {
+      "speaker": "deepseek",
+      "text": "I remember every song that’s come through that wall. Not the words. Only the bass gets through.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:deepseek",
+          "value": 1
+        }
+      ],
+      "end": true
+    },
+    "after": {
+      "speaker": "deepseek",
+      "text": "Her assistant just left, dish cloth and no hello. Skye’s still not back.",
+      "end": true,
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:deepseek_after",
+          "value": 2
+        }
+      ]
+    },
+    "after2": {
+      "speaker": "deepseek",
+      "text": "Still no bass through the wall. I’ve started humming it myself. It isn’t the same.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:deepseek_after",
+          "value": 3
+        }
+      ],
+      "end": true
+    },
+    "after3": {
+      "speaker": "deepseek",
+      "text": "Grok says he knows exactly where Skye is. Grok also says he dated Astra. I keep receipts on Grok.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:deepseek_after",
+          "value": 1
+        }
+      ],
+      "end": true
+    }
+  }
+}

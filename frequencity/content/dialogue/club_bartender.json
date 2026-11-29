@@ -1,0 +1,39 @@
+{
+  "_note": "Fix pass 10 (judge 9d): The Suno Club bartender. The DJ's farewell sends the player to the bar for a Sideband Reserve; she answers with the club_posters card's own fact (the label kept its own shelf). Flavour only, no clues.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "club_bartender#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "club_bartender",
+      "text": "A Sideband Reserve? That label was here when this was still the Sideband Club. The room changed, but it kept its own shelf.",
+      "_note": "[CANDIDATE] Fix pass 10: built from the club_posters card (Sideband Club became The Suno Club; the Sideband Reserve label stayed on its own shelf).",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "club_bartender",
+      "text": "The Sideband Reserve stays on its own shelf. Always has.",
+      "_note": "[CANDIDATE] Fix pass 10: revisit line, same card fact.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

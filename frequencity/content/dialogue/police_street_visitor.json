@@ -1,0 +1,38 @@
+{
+  "_note": "Pre-round-9 (fix 9A): the visitor at the police station doors. Line moved out of the police street greetings pool (flavour only, no clues). Fix 10A (judge 9a N.5: a single opener, no rotation): an `again` line for a second talk.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "police_street_visitor#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "police_street_visitor",
+      "text": "If you're here about Skye, the agents have been pacing out here all week.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "police_street_visitor",
+      "text": "The help screen out here says to file a report inside. I've read it twice.",
+      "_note": "[CANDIDATE] Fix 10A: built from the station's public assistance screen (“Missing person: File a report”).",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

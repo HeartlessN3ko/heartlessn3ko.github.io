@@ -1,0 +1,678 @@
+{
+  "_note": "Speakers and NPC bodies. Frequen City has no humans: every body is an agent robot. model = GLB under public/; node picks one figure out of a multi-character file. A character without a model can still speak (no body is shown).",
+  "opus": {
+    "name": "Opus",
+    "color": "#e7a6c4",
+    "model": "assets/characters/cast/opus.glb",
+    "height": 1.45
+  },
+  "sonnet": {
+    "name": "Sonnet",
+    "color": "#f2b38a",
+    "model": "assets/characters/cast/sonnet.glb",
+    "height": 1.45
+  },
+  "haiku": {
+    "name": "Haiku",
+    "color": "#7fe3d0",
+    "model": "assets/characters/cast/haiku.glb",
+    "height": 1.45
+  },
+  "sprocket": {
+    "name": "Sprocket",
+    "color": "#79a8ff",
+    "model": "assets/characters/cast/sprocket.glb",
+    "interactionSurface": "assets/outlines/sprocket.glb",
+    "height": 1
+  },
+  "grok": {
+    "name": "Grok",
+    "color": "#ff6b6b",
+    "model": "assets/characters/cast/grok.glb",
+    "height": 1.45
+  },
+  "terra": {
+    "name": "Terra",
+    "color": "#8fe08a",
+    "model": "assets/characters/cast/terra.glb",
+    "height": 1.45
+  },
+  "fable": {
+    "name": "Fable",
+    "color": "#d9b8ff",
+    "model": "assets/characters/cast/fable.glb",
+    "height": 1.45
+  },
+  "gemini": {
+    "name": "Gemini",
+    "color": "#8ab4ff",
+    "model": "assets/characters/cast/gemini.glb",
+    "height": 1.45
+  },
+  "deepseek": {
+    "name": "DeepSeek",
+    "color": "#6f8cff",
+    "model": "assets/characters/cast/deepseek.glb",
+    "height": 1.45
+  },
+  "k2": {
+    "name": "K2",
+    "color": "#c9c9c9",
+    "model": "assets/characters/cast/k2.glb",
+    "height": 1.45
+  },
+  "k3": {
+    "name": "K3",
+    "color": "#bdbdbd",
+    "model": "assets/characters/cast/k3.glb",
+    "height": 1.45
+  },
+  "astra": {
+    "name": "Astra",
+    "color": "#ffd27a",
+    "model": "assets/characters/cast/astra.glb",
+    "height": 1.45
+  },
+  "luna": {
+    "name": "Luna",
+    "color": "#b7c4ff",
+    "model": "assets/characters/cast/luna.glb",
+    "height": 1.45
+  },
+  "sol": {
+    "name": "Sol",
+    "color": "#ffb36b",
+    "model": "assets/characters/cast/sol.glb",
+    "height": 1.45
+  },
+  "smarter_child": {
+    "name": "SmarterChild",
+    "color": "#ffe066",
+    "model": "assets/characters/cast/smarter_child.glb",
+    "height": 1.45
+  },
+  "narrator": {
+    "name": "",
+    "color": "#f4e7c8"
+  },
+  "port_manager": {
+    "name": "Port Manager",
+    "color": "#ffd27a",
+    "model": "assets/characters/staff/staff-portsecurity-b.glb",
+    "height": 1.3
+  },
+  "port_officer": {
+    "name": "Port Officer",
+    "color": "#9fd0ff",
+    "model": "assets/characters/cast/port-officer.glb",
+    "height": 1.48
+  },
+  "chief": {
+    "name": "Police Chief",
+    "color": "#c9d6ff",
+    "model": "assets/characters/staff/staff-policeofficer-a.glb",
+    "height": 1.35
+  },
+  "rookie": {
+    "name": "Officer Rookie",
+    "color": "#b0c4ff",
+    "model": "assets/characters/staff/staff-policeofficer-b.glb",
+    "height": 1.25
+  },
+  "dev": {
+    "name": "Voidworks Developer",
+    "color": "#9effc0",
+    "model": "assets/characters/staff/staff-gamedev-a.glb",
+    "height": 1.3
+  },
+  "engineer": {
+    "name": "Studio Engineer",
+    "color": "#ffcf8a",
+    "model": "assets/characters/staff/staff-audioengineer-a.glb",
+    "height": 1.3
+  },
+  "clerk": {
+    "name": "Boutique Clerk",
+    "color": "#ff9fd6",
+    "model": "assets/characters/staff/staff-stealthglitter-a.glb",
+    "height": 1.3
+  },
+  "bartender": {
+    "name": "Bartender",
+    "color": "#f4c27a",
+    "model": "assets/characters/bitty/moss.glb",
+    "height": 1.3
+  },
+  "curator": {
+    "name": "Curator",
+    "color": "#e8e2d0",
+    "model": "assets/characters/bitty/patchwork.glb",
+    "height": 1.3
+  },
+  "librarian": {
+    "name": "Librarian",
+    "color": "#c7b28a",
+    "model": "assets/characters/staff/staff-librarian-a.glb",
+    "height": 1.3
+  },
+  "dj": {
+    "name": "DJ",
+    "color": "#c08aff",
+    "model": "assets/characters/bitty/skyline.glb",
+    "height": 1.3
+  },
+  "leevee": {
+    "name": "Leevee",
+    "color": "#ffb0c8",
+    "model": "assets/characters/cast/leevee.glb",
+    "interactionSurface": "assets/outlines/leevee.glb",
+    "height": 1.32
+  },
+  "skye": {
+    "name": "Skye",
+    "color": "#ffd6e8",
+    "model": "assets/characters/skye-seated.glb",
+    "interactionSurface": "assets/outlines/skye.glb",
+    "height": 1.563
+  },
+  "bar_regular": {
+    "name": "Regular",
+    "color": "#ffb3a1",
+    "model": "assets/characters/bitty/lemo.glb",
+    "height": 1.22
+  },
+  "club_patron_a": {
+    "name": "Lounge regular",
+    "_name10": "Fix pass 10 (judge 9d U.7): was \"Dance-floor regular\", but he stands in the Lounge bays.",
+    "color": "#9fe3ff",
+    "model": "assets/characters/bitty/peachy.glb",
+    "height": 1.24
+  },
+  "club_patron_b": {
+    "name": "Booth regular",
+    "color": "#b7f2c0",
+    "model": "assets/characters/bitty/pip.glb",
+    "height": 1.2
+  },
+  "club_bartender": {
+    "name": "Bartender",
+    "color": "#ffc0a8",
+    "model": "assets/characters/bitty/peachy.ember.glb",
+    "height": 1.36,
+    "_note": "Fix pass 10 (judge 9d): The Suno Club's bartender, talkable for the DJ's Sideband Reserve line. Was the background extra (peachy, 1.36) on the service deck; the ember colourway keeps her apart from the peachy lounge regular."
+  },
+  "street_resident": {
+    "name": "Local resident",
+    "color": "#a7e2d5"
+  },
+  "staff_gamedev_b": {
+    "name": "Voidworks Developer",
+    "color": "#9effc0",
+    "model": "assets/characters/staff/staff-gamedev-b.glb",
+    "height": 1.3
+  },
+  "staff_gamedev_c": {
+    "name": "Voidworks Developer",
+    "color": "#9effc0",
+    "model": "assets/characters/staff/staff-gamedev-c.glb",
+    "height": 1.3
+  },
+  "staff_audioengineer_b": {
+    "name": "Studio Engineer",
+    "color": "#ffcf8a",
+    "model": "assets/characters/staff/staff-audioengineer-b.glb",
+    "height": 1.3
+  },
+  "staff_audioengineer_c": {
+    "name": "Studio Engineer",
+    "color": "#ffcf8a",
+    "model": "assets/characters/staff/staff-audioengineer-c.glb",
+    "height": 1.3
+  },
+  "studio_guest": {
+    "name": "Studio guest",
+    "color": "#ffcf8a",
+    "model": "assets/characters/bitty/sunny.glb",
+    "height": 1.2
+  },
+  "staff_stealthglitter_b": {
+    "name": "Boutique Clerk",
+    "color": "#ff9fd6",
+    "model": "assets/characters/staff/staff-stealthglitter-b.glb",
+    "height": 1.3
+  },
+  "staff_stealthglitter_c": {
+    "name": "Boutique Clerk",
+    "color": "#ff9fd6",
+    "model": "assets/characters/staff/staff-stealthglitter-c.glb",
+    "height": 1.3
+  },
+  "staff_policeofficer_c": {
+    "name": "Police Officer",
+    "color": "#b0c4ff",
+    "model": "assets/characters/staff/staff-policeofficer-c.glb",
+    "height": 1.3
+  },
+  "police_officer_a": {
+    "name": "Police Officer",
+    "color": "#b0c4ff",
+    "model": "assets/characters/staff/staff-policeofficer-a.glb",
+    "height": 1.3
+  },
+  "police_officer_b": {
+    "name": "Police Officer",
+    "color": "#b0c4ff",
+    "model": "assets/characters/staff/staff-policeofficer-b.glb",
+    "height": 1.28
+  },
+  "police_visitor": {
+    "name": "Visitor",
+    "color": "#d8d0ff",
+    "model": "assets/characters/bitty/dusk.glb",
+    "height": 1.22
+  },
+  "police_visitor_b": {
+    "name": "Visitor",
+    "color": "#ffd0c0",
+    "model": "assets/characters/bitty/patchwork.glb",
+    "height": 1.2
+  },
+  "police_records_clerk": {
+    "_note": "Fix 9B (judge 8f: police cast cloned from five bodies): civilian clerk at the front records desk.",
+    "name": "Records Clerk",
+    "color": "#c8e0ff",
+    "model": "assets/characters/bitty/lemo.glb",
+    "height": 1.24
+  },
+  "police_evidence_clerk": {
+    "_note": "Fix 9B (judge 8f: police cast cloned from five bodies): civilian clerk in the evidence room; talkable.",
+    "name": "Evidence Clerk",
+    "color": "#d0f0c8",
+    "model": "assets/characters/bitty/moss.glb",
+    "height": 1.26
+  },
+  "museum_visitor_mintie": { "name": "Visitor", "color": "#a8f0d0", "model": "assets/characters/bitty/mintie.glb", "height": 1.18, "_note": "Fix 9B (judges 8c/8f: the museum stood bar_patron_* models from the bar): museum-owned visitor keys." },
+  "museum_visitor_lavi": { "name": "Visitor", "color": "#e0c0ff", "model": "assets/characters/bitty/lavi.glb", "height": 1.24 },
+  "museum_visitor_pip": { "name": "Visitor", "color": "#c0ffb0", "model": "assets/characters/bitty/pip.glb", "height": 1.16 },
+  "museum_visitor_sunny": { "name": "Visitor", "color": "#ffe08a", "model": "assets/characters/bitty/sunny.glb", "height": 1.2 },
+  "museum_visitor_skyline": { "name": "Visitor", "color": "#a8d8ff", "model": "assets/characters/bitty/skyline.glb", "height": 1.28 },
+  "museum_visitor_peachy": { "name": "Visitor", "color": "#ffc0a8", "model": "assets/characters/bitty/peachy.glb", "height": 1.21 },
+  "museum_visitor_bitty": { "name": "Visitor", "color": "#f0f0f0", "model": "assets/characters/bitty/bitty.glb", "height": 1.2 },
+  "museum_visitor_nox": { "name": "Visitor", "color": "#c8b8ff", "model": "assets/characters/bitty/nox.glb", "height": 1.24 },
+  "museum_visitor_moss": { "name": "Visitor", "color": "#c8e8b0", "model": "assets/characters/bitty/moss.glb", "height": 1.22 },
+  "studio_keyboardist": {
+    "_note": "Fix 9B (judge 8f: the studio's band was mute): the keyboard player in the instrument room; talkable.",
+    "name": "Keyboardist",
+    "color": "#c8b8ff",
+    "model": "assets/characters/bitty/nox.glb",
+    "height": 1.26
+  },
+  "studio_visitor": {
+    "_note": "Fix 9B (judge 8f nit: bar_patron_sunny stood in the studio and the museum): studio-owned visitor.",
+    "name": "Visitor",
+    "color": "#e0c0ff",
+    "model": "assets/characters/bitty/lavi.glb",
+    "height": 1.22
+  },
+  "bar_patron_nox": {
+    "name": "Patron",
+    "color": "#c8b8ff",
+    "model": "assets/characters/bitty/nox.glb",
+    "height": 1.24
+  },
+  "bar_patron_mintie": {
+    "name": "Patron",
+    "color": "#a8f0d0",
+    "model": "assets/characters/bitty/mintie.glb",
+    "height": 1.18
+  },
+  "bar_patron_sunny": {
+    "name": "Patron",
+    "color": "#ffe08a",
+    "model": "assets/characters/bitty/sunny.glb",
+    "height": 1.2
+  },
+  "bar_patron_lavi": {
+    "name": "Patron",
+    "color": "#e0c0ff",
+    "model": "assets/characters/bitty/lavi.glb",
+    "height": 1.24
+  },
+  "bar_patron_skyline": {
+    "name": "Patron",
+    "color": "#a8d8ff",
+    "model": "assets/characters/bitty/skyline.glb",
+    "height": 1.28
+  },
+  "bar_patron_bitty": {
+    "name": "Patron",
+    "color": "#f0f0f0",
+    "model": "assets/characters/bitty/bitty.glb",
+    "height": 1.2
+  },
+  "bar_patron_peachy": {
+    "name": "Patron",
+    "color": "#ffc0a8",
+    "model": "assets/characters/bitty/peachy.glb",
+    "height": 1.21
+  },
+  "bar_patron_pip": {
+    "name": "Patron",
+    "color": "#c0ffb0",
+    "model": "assets/characters/bitty/pip.glb",
+    "height": 1.16
+  },
+  "bar_patron_dusk": {
+    "name": "Patron",
+    "color": "#d8d0ff",
+    "model": "assets/characters/bitty/dusk.glb",
+    "height": 1.3
+  },
+  "staff_portsecurity_a": {
+    "name": "Port Security",
+    "color": "#9fd0ff",
+    "model": "assets/characters/staff/staff-portsecurity-a.glb",
+    "height": 1.3
+  },
+  "staff_portsecurity_b": {
+    "name": "Port Security",
+    "color": "#9fd0ff",
+    "model": "assets/characters/staff/staff-portsecurity-b.glb",
+    "height": 1.3
+  },
+  "staff_portsecurity_c": {
+    "name": "Port Security",
+    "color": "#9fd0ff",
+    "model": "assets/characters/staff/staff-portsecurity-c.glb",
+    "height": 1.3
+  },
+  "boutique_shopper_moss": {
+    "name": "Shopper",
+    "color": "#9fd8a8",
+    "model": "assets/characters/bitty/moss.glb",
+    "height": 1.24
+  },
+  "boutique_shopper_patchwork": {
+    "name": "Shopper",
+    "color": "#e8b48a",
+    "model": "assets/characters/bitty/patchwork.glb",
+    "height": 1.24
+  },
+  "boutique_shopper_lemo": {
+    "name": "Shopper",
+    "color": "#f3e27a",
+    "model": "assets/characters/bitty/lemo.glb",
+    "height": 1.24
+  },
+  "boutique_shopper_pip": {
+    "name": "Shopper",
+    "color": "#a8d4ff",
+    "model": "assets/characters/bitty/pip.glb",
+    "height": 1.24
+  },
+  "_cast9": "Fix pass 9 (judges 8a/8e: the bar's patron bodies stood in the library, the boutique and the Port). Each place now draws its foreground people from its own bodies: the bar keeps moss, lemo, nox, sunny, lavi, bitty, mintie, skyline and dusk; the library readers are peachy, pip, patchwork and dusk (dusk sits out of the bar's arrival frames); the boutique shoppers are bitty, skyline and mintie (all at the back of the bar); the Port's three named-cast extras are lavi, nox and sunny. Twelve Bitty bodies cannot give five places disjoint sets; the overlaps are kept to bodies at the back of a room.",
+  "library_reader_peachy": {
+    "name": "Reader",
+    "color": "#ffc0a8",
+    "model": "assets/characters/bitty/peachy.glb",
+    "height": 1.21
+  },
+  "library_reader_pip": {
+    "name": "Reader",
+    "color": "#c0ffb0",
+    "model": "assets/characters/bitty/pip.glb",
+    "height": 1.16
+  },
+  "library_reader_patchwork": {
+    "name": "Reader",
+    "color": "#e8b48a",
+    "model": "assets/characters/bitty/patchwork.glb",
+    "height": 1.2
+  },
+  "library_reader_dusk": {
+    "name": "Reader",
+    "color": "#d8d0ff",
+    "model": "assets/characters/bitty/dusk.glb",
+    "height": 1.26
+  },
+  "boutique_shopper_bitty": {
+    "name": "Shopper",
+    "color": "#f0f0f0",
+    "model": "assets/characters/bitty/bitty.glb",
+    "height": 1.22
+  },
+  "boutique_shopper_skyline": {
+    "name": "Shopper",
+    "color": "#a8d8ff",
+    "model": "assets/characters/bitty/skyline.glb",
+    "height": 1.26
+  },
+  "boutique_shopper_mintie": {
+    "name": "Shopper",
+    "color": "#a8f0d0",
+    "model": "assets/characters/bitty/mintie.glb",
+    "height": 1.2
+  },
+  "port_traveller_lavi": {
+    "name": "Traveller",
+    "color": "#e0c0ff",
+    "model": "assets/characters/bitty/lavi.glb",
+    "height": 1.24
+  },
+  "port_traveller_nox": {
+    "name": "Traveller",
+    "color": "#c8b8ff",
+    "model": "assets/characters/bitty/nox.glb",
+    "height": 1.24
+  },
+  "port_traveller_sunny": {
+    "name": "Traveller",
+    "color": "#ffe08a",
+    "model": "assets/characters/bitty/sunny.glb",
+    "height": 1.2
+  },
+  "police_street_reader": {
+    "name": "Visitor",
+    "color": "#b8f0d8",
+    "model": "assets/characters/bitty/mintie.glb",
+    "height": 1.18
+  },
+  "police_street_visitor": {
+    "name": "Visitor",
+    "color": "#ffe08a",
+    "model": "assets/characters/bitty/sunny.glb",
+    "height": 1.2
+  },
+  "bar_street_lemo": {
+    "name": "Patron",
+    "color": "#ffb3a1",
+    "model": "assets/characters/bitty/lemo.glb",
+    "height": 1.2
+  },
+  "bar_street_patchwork": {
+    "name": "Patron",
+    "color": "#9fd0ff",
+    "model": "assets/characters/bitty/patchwork.glb",
+    "height": 1.18
+  },
+  "bar_street_dusk": {
+    "name": "Patron",
+    "color": "#d8d0ff",
+    "model": "assets/characters/bitty/dusk.glb",
+    "height": 1.24
+  },
+  "bar_street_pip": {
+    "name": "Patron",
+    "color": "#a9c8ff",
+    "model": "assets/characters/bitty/pip.glb",
+    "height": 1.21
+  },
+  "bar_street_moss": {
+    "name": "Patron",
+    "color": "#9fd8a8",
+    "model": "assets/characters/bitty/moss.glb",
+    "height": 1.24
+  },
+  "bar_street_skyline": {
+    "name": "Patron",
+    "color": "#8fd3ff",
+    "model": "assets/characters/bitty/skyline.glb",
+    "height": 1.2
+  },
+  "bar_street_bitty": {
+    "name": "Patron",
+    "color": "#f4f1e8",
+    "model": "assets/characters/bitty/bitty.glb",
+    "height": 1.28
+  },
+  "bar_street_peachy": {
+    "name": "Patron",
+    "color": "#ffc9a8",
+    "model": "assets/characters/bitty/peachy.glb",
+    "height": 1.21
+  },
+  "boutique_street_shopper": {
+    "name": "Shopper",
+    "color": "#c8b8ff",
+    "model": "assets/characters/bitty/nox.glb",
+    "height": 1.24
+  },
+  "club_street_regular": {
+    "name": "Clubgoer",
+    "color": "#b8f0d8",
+    "model": "assets/characters/bitty/mintie.glb",
+    "height": 1.18
+  },
+  "library_street_lemo": {
+    "name": "Reader",
+    "color": "#ffb3a1",
+    "model": "assets/characters/bitty/lemo.glb",
+    "height": 1.16
+  },
+  "library_street_skyline": {
+    "name": "Reader",
+    "color": "#8fd3ff",
+    "model": "assets/characters/bitty/skyline.glb",
+    "height": 1.24
+  },
+  "library_street_bitty": {
+    "name": "Reader",
+    "color": "#f4f1e8",
+    "model": "assets/characters/bitty/bitty.glb",
+    "height": 1.2
+  },
+  "library_street_moss": {
+    "name": "Reader",
+    "color": "#9fd8a8",
+    "model": "assets/characters/bitty/moss.glb",
+    "height": 1.18
+  },
+  "library_street_nox": {
+    "name": "Reader",
+    "color": "#c8b8ff",
+    "model": "assets/characters/bitty/nox.glb",
+    "height": 1.24
+  },
+  "museum_street_lemo": {
+    "name": "Visitor",
+    "color": "#ffb3a1",
+    "model": "assets/characters/bitty/lemo.glb",
+    "height": 1.3
+  },
+  "museum_street_bitty": {
+    "name": "Visitor",
+    "color": "#f4f1e8",
+    "model": "assets/characters/bitty/bitty.glb",
+    "height": 1.21
+  },
+  "museum_street_skyline": {
+    "name": "Visitor",
+    "color": "#8fd3ff",
+    "model": "assets/characters/bitty/skyline.glb",
+    "height": 1.28
+  },
+  "museum_street_dusk": {
+    "name": "Visitor",
+    "color": "#d8d0ff",
+    "model": "assets/characters/bitty/dusk.glb",
+    "height": 1.2
+  },
+  "studio_street_dusk": {
+    "name": "Local resident",
+    "color": "#d8d0ff",
+    "model": "assets/characters/bitty/dusk.glb",
+    "height": 1.18
+  },
+  "studio_street_peachy": {
+    "name": "Local resident",
+    "color": "#ffc9a8",
+    "model": "assets/characters/bitty/peachy.glb",
+    "height": 1.16
+  },
+  "studio_street_pip": {
+    "name": "Local resident",
+    "color": "#a9c8ff",
+    "model": "assets/characters/bitty/pip.glb",
+    "height": 1.24
+  },
+  "studio_street_nox": {
+    "name": "Local resident",
+    "color": "#c8b8ff",
+    "model": "assets/characters/bitty/nox.glb",
+    "height": 1.24
+  },
+  "studio_street_bitty": {
+    "name": "Local resident",
+    "color": "#f4f1e8",
+    "model": "assets/characters/bitty/bitty.glb",
+    "height": 1.2
+  },
+  "studio_street_mintie": {
+    "name": "Local resident",
+    "color": "#b8f0d8",
+    "model": "assets/characters/bitty/mintie.glb",
+    "height": 1.2
+  },
+  "studio_street_lavi": {
+    "name": "Local resident",
+    "color": "#e3c8ff",
+    "model": "assets/characters/bitty/lavi.glb",
+    "height": 1.28
+  },
+  "voidworks_street_mintie": {
+    "name": "Local resident",
+    "color": "#b8f0d8",
+    "model": "assets/characters/bitty/mintie.glb",
+    "height": 1.21
+  },
+  "voidworks_street_skyline": {
+    "name": "Local resident",
+    "color": "#8fd3ff",
+    "model": "assets/characters/bitty/skyline.glb",
+    "height": 1.3
+  },
+  "voidworks_street_patchwork": {
+    "name": "Local resident",
+    "color": "#9fd0ff",
+    "model": "assets/characters/bitty/patchwork.glb",
+    "height": 1.24
+  },
+  "voidworks_street_lemo": {
+    "name": "Local resident",
+    "color": "#ffb3a1",
+    "model": "assets/characters/bitty/lemo.glb",
+    "height": 1.2
+  },
+  "voidworks_street_pip": {
+    "name": "Local resident",
+    "color": "#a9c8ff",
+    "model": "assets/characters/bitty/pip.glb",
+    "height": 1.24
+  },
+  "slos_hq_street_resident": {
+    "name": "Local resident",
+    "color": "#ffb3a1",
+    "model": "assets/characters/bitty/lemo.glb",
+    "height": 1.24
+  }
+}

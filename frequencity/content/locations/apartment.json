@@ -1,0 +1,1726 @@
+{
+  "name": "Skye's apartment",
+  "castScale": 1.25,
+  "_castScale": "Skye 2026-11-21: agents sized to the set (characters.js castScaleOf). Measured: kitchen counter 0.82, dining table 0.88, dining chair seat 0.54 (back 1.17), sofa seat 0.4, door heads 2.03 (bathroom) to 2.4 (front). x1.25 as SLOS HQ: Leevee 1.65 m (counter at her waist), DeepSeek 1.81 m, heads 0.2 m or more under the lowest door head; seated extras keep their seat contact.",
+  "music": "assets/audio/music/apartment-fragmented-memories.ogg",
+  "subtitle": "Robot Arms Apartments",
+  "mapName": "Apartment",
+  "mapPin": {
+    "x": 74,
+    "y": 60,
+    "label": "left"
+  },
+  "unlockWhen": {
+    "flag": "unlocked:apartment"
+  },
+  "screens": [
+    {
+      "id": "bedroom-tv",
+      "_note": "2026-11-18: the bedroom television (b1_tv_screen, face x 16.581-18.518, y 0.702-1.787, z 10.488) was a blank black panel. It plays the Agents of Chaos opening already shipped for the museum, muted, 1.5 cm proud of the glass.",
+      "at": [
+        17.55,
+        1.2445,
+        10.503
+      ],
+      "size": [
+        1.92,
+        1.08
+      ],
+      "yaw": 0,
+      "video": "assets/video/agents-of-chaos-opening.mp4",
+      "poster": "assets/video/agents-of-chaos-opening.jpg"
+    },
+    {
+      "id": "workstation-code",
+      "at": [
+        14.303,
+        1.44,
+        10.516
+      ],
+      "size": [
+        0.634,
+        0.35
+      ],
+      "yaw": -23.5,
+      "station": {
+        "palette": "home",
+        "chat": true,
+        "status": "Message ChatGPT"
+      },
+      "title": "ChatGPT",
+      "rows": [
+        "> Can you check this for me?",
+        "Sure. Paste it in and I'll look."
+      ],
+      "_note": "[CANDIDATE] 2026-11-21 judge round 7: the Workstation card says Claude is open on one monitor and ChatGPT on the other, but this monitor showed a script editor. A plain chat window titled ChatGPT (no logo); the two bubbles are neutral placeholder text."
+    },
+    {
+      "id": "unfinished-note",
+      "at": [
+        13.241,
+        1.468,
+        10.354
+      ],
+      "size": [
+        0.721,
+        0.405
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "home",
+        "chat": true,
+        "draft": [
+          "new idea — this one’s exciting,",
+          "tell everyone tomorrow"
+        ]
+      },
+      "title": "Claude",
+      "rows": [
+        "Ready when you are."
+      ],
+      "_note": "[CANDIDATE] 2026-11-21 judge round 7: the Workstation card says Claude is open on one monitor and ChatGPT on the other, but this monitor showed a notes app. A plain chat window titled Claude (no logo). Skye's unfinished note stays word for word as the unsent prompt in its message box (Opus: the unfinished game-idea prompt); the greeting bubble is neutral placeholder text."
+    },
+    {
+      "id": "entry-tv",
+      "_note": "Entry television (pale blue glass in the model). Plays the Agents of Chaos opening, muted, just proud of the glass.",
+      "at": [
+        21.335,
+        1.484,
+        13.59
+      ],
+      "size": [
+        2.2,
+        1.24
+      ],
+      "yaw": 90,
+      "video": "assets/video/agents-of-chaos-opening.mp4",
+      "poster": "assets/video/agents-of-chaos-opening.jpg"
+    },
+    {
+      "id": "sofa-tv",
+      "_note": "The black panel above the sofa (part of the merged AOC_PLUM_Door_01 mesh, face x 29.852, z 14.50-15.70, y 1.30-2.10). Plays Clockwork Dance at 16:9, muted.",
+      "at": [
+        29.835,
+        1.7,
+        15.1
+      ],
+      "size": [
+        1.2,
+        0.675
+      ],
+      "yaw": -90,
+      "video": "assets/video/clockwork-dance.mp4#t=9",
+      "poster": "assets/video/clockwork-dance.jpg"
+    },
+    {
+      "id": "sitting-monitor-left",
+      "_note": "[CANDIDATE] judge round 3: the two sitting-room monitors were flat blue. Skye's own Space God Sim capture (already shipped for the museum). Panel face measured in game: x 1.531,z 14.324 to x 1.395,z 13.579, y 1.14-1.56; 1.5 cm proud.",
+      "at": [
+        1.478,
+        1.35,
+        13.947
+      ],
+      "size": [
+        0.75,
+        0.42
+      ],
+      "yaw": 100.4,
+      "style": "picture",
+      "image": "assets/posters/space-god-sim-live-world.webp",
+      "highlightFor": "sitting-space-god"
+    },
+    {
+      "id": "sitting-monitor-right",
+      "_note": "[CANDIDATE] as above, Mech Arena Sim capture. Panel face x 1.395,z 13.478 to x 1.530,z 12.731.",
+      "at": [
+        1.477,
+        1.35,
+        13.108
+      ],
+      "size": [
+        0.75,
+        0.42
+      ],
+      "yaw": 79.7,
+      "style": "picture",
+      "image": "assets/posters/mech-arena-v03-arena.webp",
+      "highlightFor": "sitting-mech-arena"
+    }
+  ],
+  "models": [
+    {
+      "url": "assets/interiors/apartment.glb",
+      "tint": [
+        {
+          "material": "Mat_Floor_(01|02|05|06|07|08|09|10)_",
+          "color": [
+            0.36,
+            0.43,
+            0.52
+          ]
+        }
+      ],
+      "lightScale": 0.002,
+      "stageFinish": true,
+      "hide": [
+        "AOC_PLUM_Furn_Armchair-Upholstered001",
+        "AOC_PLUM_Furn_Armchair-Upholstered001_1",
+        "AOC_PLUM_Furn_Armchair-Upholstered001_2",
+        "AOC_PLUM_Furn_Armchair-Upholstered001_3",
+        "AOC_PLUM_Furn_Armchair-Upholstered001_4",
+        "AOC_PLUM_Furn_Armchair-Upholstered001_5",
+        "AOC_PLUM_Furn_Armchair-Upholstered001_6",
+        "AOC_PLUM_Furn_Sofa-East-Throw001",
+        "AOC_PLUM_Furn_Sofa-East-Throw001_1",
+        "BAKEGROUP_AOC_PLUM_Furn_fab_knit_cream001",
+        "AOC_PLUM_Furn_Sideboard-Box001",
+        "AOC_PLUM_Furn_Sideboard-Box001_1",
+        "AOC_PLUM_Furn_Picture-Ledge001",
+        "AOC_PLUM_Furn_Picture-Ledge001_1"
+      ],
+      "_hide10": "Fix pass 10 (judge 9e A.1, A.3): the four frames on the picture ledge by Maru's bed showed blank white canvases (seen from Maru's spot and the Sofa stop); the canvases are hidden so the coloured panels behind them read as colour-block prints in their frames (photographs would need Skye's choice; listed for Blender). The bedroom's black sheer-curtain rod (A.3) stays: the pink panel under it is the sheer curtain itself (merged into BAKEGROUP_AOC_PLUM_Furn_b1_brass_dark001), and hiding the rod left its rings floating; a flat sheer with no window behind it is listed for Blender.",
+      "nudge": {
+        "AOC_PLUM_Furn_Range001*": [
+          -0.2,
+          0,
+          0
+        ],
+        "AOC_PLUM_Furn_Kitchen-Range-Pot001*": [
+          -0.2,
+          0,
+          0
+        ],
+        "BAKEGROUP_AOC_PLUM_Furn_RA_RA_black002": [
+          -0.2,
+          0,
+          0
+        ],
+        "BAKEGROUP_AOC_PLUM_Furn_towel_cream": [
+          -0.2,
+          0,
+          0
+        ],
+        "AOC_PLUM_Furn_Guitar-Acoustic001*": [
+          0,
+          -0.1,
+          -0.18
+        ],
+        "AOC_PLUM_Furn_B1-Beanbag001*": [
+          0.8,
+          0,
+          -2.3
+        ],
+        "AOC_PLUM_Furn_B1-Gamer-Chair*": [
+          -0.55,
+          0,
+          0
+        ],
+        "AOC_PLUM_Furn_B1-Plant001*": [
+          0.3,
+          0,
+          -2.4
+        ],
+        "AOC_PLUM_Furn_Dining-Chair-Black-Ladder001*": [
+          0,
+          0,
+          0.22
+        ]
+      },
+      "_hideBox": "Fix round 8 (judge 8e): the cardboard box on the sideboard (z 9.55..10.68, 0.41 high) covered the lower half of the large sunset print at the Maru and Sofa stops."
+    },
+    {
+      "url": "assets/interiors/apartment-walls.glb",
+      "stageFinish": true,
+      "stripes": [
+        {
+          "material": "Wallpaper_Open",
+          "base": [
+            0.8434,
+            0.7667,
+            0.6187
+          ],
+          "stripe": [
+            0.3112,
+            0.122,
+            0.2508
+          ],
+          "period": 0.3,
+          "share": 0.1167
+        },
+        {
+          "material": "Wallpaper_Master",
+          "base": [
+            0.1975,
+            0.0546,
+            0.1511
+          ],
+          "stripe": [
+            0.2508,
+            0.0824,
+            0.1975
+          ],
+          "period": 0.3,
+          "share": 0.2
+        },
+        {
+          "material": "Wallpaper_Bedroom2",
+          "base": [
+            0.8122,
+            0.7227,
+            0.7519
+          ],
+          "stripe": [
+            0.5605,
+            0.3787,
+            0.4762
+          ],
+          "period": 0.24,
+          "share": 0.125
+        }
+      ]
+    },
+    {
+      "url": "assets/interiors/kitchen-joinery.glb"
+    },
+    {
+      "url": "assets/props/apartment-ceiling.glb"
+    },
+    {
+      "url": "assets/props/counter-residue.glb",
+      "position": [
+        -0.29,
+        0,
+        0.44
+      ],
+      "highlightFor": "spill"
+    },
+    {
+      "url": "assets/interiors/apartment-playback.glb"
+    },
+    {
+      "url": "assets/props/apartment-living-details.glb"
+    },
+    {
+      "url": "assets/props/apartment-photo-frames.glb"
+    }
+  ],
+  "env": {
+    "sky": "interior",
+    "background": "#14121a",
+    "fogNear": 16,
+    "fogFar": 46,
+    "hemi": 0.8,
+    "key": 0.85,
+    "ambient": 0.3,
+    "exposure": 1.05
+  },
+  "startPosition": "door",
+  "_measure": "Skye's apartment set (AOC_PLUM_*), exported read-only. Game axes (x, z, -y) of the blend: the front door is on the south wall at x 22.5, z 17.5; the kitchen runs along z 0–4.",
+  "positions": [
+    {
+      "id": "door",
+      "label": "Entryway",
+      "camera": {
+        "_fix8": "Fix round 8 (judge 8e): the TV filled the left third, cut by the frame edge, its title under the HUD panel. The stop steps 0.9 m back toward the front door so the whole TV sits inside the left of the frame and DeepSeek stays centred.",
+        "position": [
+          23.3,
+          1.25,
+          16.85
+        ],
+        "target": [
+          22.9,
+          0.85,
+          12.1
+        ],
+        "fov": 60,
+        "yawRange": 70,
+        "portrait": {
+          "target": [
+            22.9,
+            0.85,
+            12.1
+          ],
+          "fov": 70
+        }
+      },
+      "links": [
+        {
+          "to": "hall",
+          "label": "Sofa",
+          "dir": "forward"
+        },
+        {
+          "to": "records",
+          "label": "Record case",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "entry-photos",
+          "label": "Entry photos",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "flag",
+      "label": "Bookcase",
+      "camera": {
+        "position": [
+          16.3,
+          1.27,
+          13.0
+        ],
+        "target": [
+          15.0,
+          1.15,
+          16.95
+        ],
+        "fov": 64,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            15.0,
+            1.15,
+            16.95
+          ],
+          "fov": 74
+        },
+        "_note": "2026-11-21 judge round 5: framed on the bookcase (it was framed mostly on the bed, and looked like Clocks)."
+      },
+      "_links": "2026-11-21 judge round 6 (Skye's clock-arrow note): arrows follow the way the view turns. The clocks lie 30 degrees to the left of this view, so Clocks is left.",
+      "links": [
+        {
+          "to": "shelf",
+          "label": "Clocks",
+          "dir": "left"
+        },
+        {
+          "to": "bedroom",
+          "label": "Workstation",
+          "dir": "forward"
+        }
+      ]
+    },
+    {
+      "id": "bedroom",
+      "label": "Workstation",
+      "camera": {
+        "position": [
+          15.2,
+          1.31,
+          15.1
+        ],
+        "target": [
+          15.6,
+          1.25,
+          10.3
+        ],
+        "fov": 58,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            15.4,
+            1.3,
+            10.3
+          ],
+          "fov": 90
+        },
+        "_note": "2026-11-21 judge round 5: stepped back onto the rug so the whole desk, the CHAOS DESIGNED sign and the TV fit, instead of standing over the pouf and coffee table with the desk cut; portrait widened so the desk and the TV both show on phone."
+      },
+      "_links": "2026-11-21 judge round 6: the bookcase is directly behind this view (179 degrees), so Bookcase is back, not right.",
+      "links": [
+        {
+          "to": "flag",
+          "label": "Bookcase",
+          "dir": "back"
+        },
+        {
+          "to": "desk-prints",
+          "label": "Tapestry wall",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "hallway",
+          "label": "Hallway",
+          "dir": "left",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "label": "Clocks",
+      "camera": {
+        "position": [
+          15.3,
+          1.27,
+          14.35
+        ],
+        "target": [
+          17.0,
+          1.3,
+          17.3
+        ],
+        "_fix10": "Fix pass 10 (judge 9e C.2): the leaf blades of the floor plant at (17.9, 14.1) crossed the left fifth of the frame from 1.6 m. The lens steps 0.55 m forward and 0.3 m right, so the plant is behind the left edge and the flag, clocks and bookcase stay in frame.",
+        "fov": 64,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            16.33,
+            1.44,
+            17.33
+          ],
+          "fov": 74
+        },
+        "_note": "2026-11-21 judge round 5: a metre to the left of the old spot and turned toward the flag and the clocks, so the plant at (17.9, 14.1) is out of frame and Clocks no longer repeats the Bookcase view."
+      },
+      "_links": "2026-11-21 judge round 6 (Skye's clock-arrow note): the bookcase lies 36 degrees to the right of this view and the move turns you right, so Bookcase is right.",
+      "links": [
+        {
+          "to": "flag",
+          "label": "Bookcase",
+          "dir": "right"
+        },
+        {
+          "to": "desk-prints",
+          "label": "Tapestry wall",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "label": "Record case",
+      "camera": {
+        "position": [
+          27.2,
+          1.25,
+          4.9
+        ],
+        "target": [
+          29.5,
+          1,
+          4.3
+        ],
+        "fov": 62,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            29.5,
+            0.95,
+            4.3
+          ],
+          "fov": 74
+        },
+        "_fix10": "Fix pass 10 (judge 9e C.1/U.6): the record case filled only the right half with the dining table centred. The stop now faces the case from 2.3 m, turned slightly left so the Maru print marker on the window wall stays on screen; the case fills the centre with Pip at the table on the left; on phone the case sits below the Lead chip."
+      },
+      "links": [
+        {
+          "to": "kitchen",
+          "label": "Kitchen",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "maru",
+          "label": "Maru’s spot",
+          "dir": "back"
+        },
+        {
+          "to": "door",
+          "label": "Entryway",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "maru",
+      "label": "Maru’s spot",
+      "camera": {
+        "position": [
+          27.2,
+          1.25,
+          8.5
+        ],
+        "target": [
+          29.4,
+          1.0,
+          8.65
+        ],
+        "fov": 62,
+        "yawRange": 70,
+        "portrait": {
+          "target": [
+            29.4,
+            1.0,
+            8.65
+          ],
+          "fov": 70
+        },
+        "_fix10": "Fix pass 10 (judge 9e A.1): the cat bed was small with about 40% of the frame bare floor. The stop steps 0.6 m closer and lifts the look so the bed sits at bottom centre between the plant and the dresser, with the picture ledge (now coloured prints only) and the air conditioner (its marker stays on screen) above."
+      },
+      "links": [
+        {
+          "to": "records",
+          "label": "Record case",
+          "dir": "left"
+        },
+        {
+          "to": "hall",
+          "label": "Sofa",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "desk-prints",
+      "label": "Tapestry wall",
+      "camera": {
+        "position": [
+          13.4,
+          1.25,
+          12.6
+        ],
+        "target": [
+          10.13,
+          1.45,
+          14.12
+        ],
+        "fov": 60,
+        "yawRange": 70,
+        "portrait": {
+          "target": [
+            10.13,
+            1.45,
+            14.12
+          ],
+          "fov": 70
+        }
+      },
+      "links": [
+        {
+          "to": "living-room",
+          "label": "Sitting room",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "shelf",
+          "label": "Clocks",
+          "dir": "left"
+        },
+        {
+          "to": "bedroom",
+          "label": "Workstation",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "hall",
+      "label": "Sofa",
+      "camera": {
+        "position": [
+          25.1,
+          1.27,
+          13.35
+        ],
+        "target": [
+          28.751,
+          1.06,
+          12.774
+        ],
+        "fov": 60,
+        "yawRange": 70,
+        "portrait": {
+          "target": [
+            29.07,
+            1.1,
+            13.8
+          ],
+          "fov": 72
+        },
+        "_portrait": "2026-11-21 judge round 5: turned so the sofa TV is inside the phone frame with the prints."
+      },
+      "links": [
+        {
+          "to": "door",
+          "label": "Entryway",
+          "dir": "back"
+        },
+        {
+          "to": "maru",
+          "label": "Maru’s spot",
+          "dir": "left"
+        },
+        {
+          "to": "hallway",
+          "label": "Hallway",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "pantry-view",
+      "label": "Pantry",
+      "camera": {
+        "position": [
+          20.95,
+          1.28,
+          3.95
+        ],
+        "target": [
+          19.6,
+          1.0,
+          4.2
+        ],
+        "fov": 80,
+        "_fix10": "Fix pass 10 (judge 9e C.1): at fov 62 the shelves filled the frame edge to edge with the upper shelf across the top. Widened to 80 so the pantry reads as a room: shelving on three sides, the floor and the top shelf all inside the frame.",
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            19.6,
+            1.1,
+            4.15
+          ],
+          "fov": 88
+        },
+        "_fix9": "Fix pass 9 (judge 8e C.6: from 0.45 m out the open leaf still showed at the left edge and the right door panel (AOC_PLUM_Door_01, x 21.1) filled the right fifth). The lens steps 0.6 m in, 0.1 m inside the door plane (x 21.05), so the leaf and the door panel are behind it; the west shelves fill the frame at 1.3 m, 0.56 m clear of the north shelving, turned a little left down the pantry. Eye 1.25 above the pantry floor (0.03).",
+        "_note": "2026-11-21 judge round 5: stepped back 0.75 m through the doorway; the camera stood 0.40 m from the side shelving. Fix round 8 (judge 8e, C.6): the open door leaf (hinged at the left jamb, x 21.1..22.0 at z 4.4) filled the left quarter from any kitchen-side spot; the stop now stands on the threshold, 0.45 m out from the door plane and centred in the opening, so the leaf is beside the lens and the jambs frame the shelves."
+      },
+      "links": [
+        {
+          "to": "kitchen",
+          "label": "Kitchen",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "bathroom",
+          "label": "Bathroom",
+          "dir": "forward",
+          "transition": "cut"
+        }
+      ],
+      "_links10": "Fix pass 10 (judge 9e C.3): the Pantry was a dead end with Kitchen as its only button; the bathroom beside it is now reachable from here too."
+    },
+    {
+      "id": "entry-photos",
+      "label": "Entry photos",
+      "camera": {
+        "position": [
+          24,
+          1.25,
+          15.5
+        ],
+        "target": [
+          23.62,
+          1.55,
+          17.4
+        ],
+        "fov": 54,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            23.62,
+            1.55,
+            17.4
+          ],
+          "fov": 70
+        }
+      },
+      "links": [
+        {
+          "to": "hall",
+          "label": "Sofa",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "door",
+          "label": "Entryway",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "label": "Kitchen",
+      "camera": {
+        "position": [
+          25.4,
+          1.26,
+          1.65
+        ],
+        "_eye10": "Fix pass 10: the kitchen tiles sit 1 cm above the base floor, so the audit read eye 1.24; the lens rises 1 cm to a true 1.25.",
+        "target": [
+          21.8,
+          1.1,
+          2.95
+        ],
+        "_target": "2026-11-21 judge round 5: centred on Leevee at her new spot; the PICKUP note and the spill stay in frame. Judge round 6: the PICKUP slip sat under the HUD panel and Lead chip; the stop steps 0.5 m back toward the window and turns right so the whole fridge door, slip included, sits clear of the HUD, and on phone the slip and Leevee are both in frame. Fix round 8 (judge 8e): the lens stood 0.35 m from the right counter with the upper cabinet in the top-right corner; it steps 0.35 m left (z 1.65).",
+        "fov": 62,
+        "yawRange": 70,
+        "portrait": {
+          "target": [
+            22.6,
+            1.15,
+            3.3
+          ],
+          "fov": 95
+        }
+      },
+      "onArrive": {
+        "do": "dialogue",
+        "tree": "leevee_apartment",
+        "npc": "leevee",
+        "when": {
+          "not": {
+            "flag": "apt:leevee_left"
+          }
+        }
+      },
+      "links": [
+        {
+          "to": "records",
+          "label": "Record case",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "pantry-view",
+          "label": "Pantry",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "bathroom",
+          "label": "Bathroom",
+          "dir": "forward",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "bathroom",
+      "label": "Bathroom",
+      "camera": {
+        "position": [
+          13.5,
+          1.26,
+          5
+        ],
+        "_eye10": "Fix pass 10: the bathroom tiles sit 1 cm above the base floor, so the audit read eye 1.24; the lens rises 1 cm to a true 1.25.",
+        "target": [
+          18.5,
+          1.3,
+          4.3
+        ],
+        "_fix10": "Fix pass 10 (judge 9e A.3 nit): a floor scale sat cut off at the bottom centre under the nav buttons. The look levels by 3 degrees so it drops out of the frame.",
+        "fov": 62,
+        "yawRange": 80,
+        "portrait": {
+          "target": [
+            18.5,
+            1.2,
+            4.3
+          ],
+          "fov": 72
+        }
+      },
+      "links": [
+        {
+          "to": "kitchen",
+          "label": "Kitchen",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "hallway",
+          "label": "Hallway",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "hallway",
+      "label": "Hallway",
+      "camera": {
+        "position": [
+          17.5,
+          1.25,
+          7.7
+        ],
+        "target": [
+          8,
+          0.85,
+          7.9
+        ],
+        "fov": 60,
+        "yawRange": 80,
+        "portrait": {
+          "target": [
+            8,
+            0.85,
+            7.9
+          ],
+          "fov": 70
+        }
+      },
+      "links": [
+        {
+          "to": "bathroom",
+          "label": "Bathroom",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "hall",
+          "label": "Sofa",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "living-room",
+          "label": "Sitting room",
+          "dir": "forward",
+          "transition": "cut"
+        }
+      ],
+      "_links": "2026-11-21 judge round 5: the Bedroom button led to a stop titled Workstation; the sitting room was a dead end four hops from the door, so the hallway that faces it now links to it. Fix round 8 (judge 8e, C.3): four choices; the Workstation button is dropped (the Workstation is reached from the Sitting room by the Tapestry wall, and its own Hallway button stays)."
+    },
+    {
+      "id": "living-room",
+      "label": "Sitting room",
+      "camera": {
+        "position": [
+          7.2,
+          1.25,
+          12.6
+        ],
+        "target": [
+          3.0,
+          1.1,
+          14.8
+        ],
+        "_fix10": "Fix pass 10 (judge 9e A.1: a bare floor patch over 2 m square filled the foreground). The lens steps 1 m in toward the sofa and looks a little higher, so the sofa, the desk and its two game screens (now inspectable) fill the frame.",
+        "fov": 64,
+        "yawRange": 80,
+        "portrait": {
+          "target": [
+            5.0,
+            0.8,
+            16.2
+          ],
+          "fov": 76,
+          "_note": "Fix round 8 (judge 8e: on phone the only bitty, on the sofa, was out of frame): the phone frame turns left to the sofa and its sitter with the desk at the right edge."
+        }
+      },
+      "links": [
+        {
+          "to": "desk-prints",
+          "label": "Tapestry wall",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "hallway",
+          "label": "Hallway",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave apartment",
+      "at": [
+        22.5,
+        1.85,
+        17.35
+      ],
+      "positions": [
+        "door",
+        "entry-photos"
+      ],
+      "action": {
+        "do": "openMap"
+      }
+    },
+    {
+      "id": "entry-tv",
+      "kind": "inspect",
+      "label": "Agents of Chaos · Opening",
+      "at": [
+        21.335,
+        1.484,
+        13.59
+      ],
+      "positions": [
+        "door"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Agents of Chaos · Opening",
+        "text": "Agents of Chaos is Skye’s workplace sitcom set in Frequen City, starring the agents you have been meeting. This is its opening. Watch the full video with sound. It loops quietly while you explore.",
+        "video": "assets/video/agents-of-chaos-opening.mp4",
+        "poster": "assets/video/agents-of-chaos-opening.jpg",
+        "kicker": "Television"
+      }
+    },
+    {
+      "id": "pickup",
+      "kind": "inspect",
+      "label": "Note on the fridge",
+      "at": [
+        23.51,
+        1.53,
+        3.529
+      ],
+      "positions": [
+        "kitchen"
+      ],
+      "action": [
+        {
+          "do": "inspect",
+          "evidence": "e1_pickup"
+        }
+      ],
+      "doneWhen": {
+        "evidence": "e1_pickup"
+      }
+    },
+    {
+      "id": "spill",
+      "kind": "inspect",
+      "label": "Kitchen counter",
+      "at": [
+        21.23,
+        0.943,
+        1.2
+      ],
+      "positions": [
+        "kitchen"
+      ],
+      "when": {
+        "flag": "apt:leevee_left"
+      },
+      "action": [
+        {
+          "do": "narrate",
+          "line": "apt_spill"
+        },
+        {
+          "do": "inspect",
+          "evidence": "apt_spill"
+        }
+      ],
+      "doneWhen": {
+        "evidence": "apt_spill"
+      }
+    },
+    {
+      "id": "workstation",
+      "kind": "inspect",
+      "label": "Workstation",
+      "at": [
+        13.24,
+        1.35,
+        10.32
+      ],
+      "positions": [
+        "bedroom"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_workstation"
+        },
+        {
+          "do": "inspect",
+          "title": "Workstation",
+          "text": "Claude is open on one monitor and ChatGPT on the other. Skye was working on something—or several things. She usually has more than one project going.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_workstation"
+      }
+    },
+    {
+      "id": "books",
+      "kind": "inspect",
+      "label": "Books and writing",
+      "at": [
+        15.007,
+        1.445,
+        17.02
+      ],
+      "positions": [
+        "flag"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_books"
+        },
+        {
+          "do": "inspect",
+          "title": "The Golden Age of Crappy Ideas",
+          "text": "Skye’s argument is that AI has made a mountain of overengineered ideas buildable, and has also let more people make useful, strange, personal things. Her example of the first kind: an agent setup built to check the weather.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_books"
+      }
+    },
+    {
+      "id": "keepsakes",
+      "kind": "inspect",
+      "label": "The plush collection",
+      "at": [
+        13.959,
+        0.82,
+        16.43
+      ],
+      "positions": [
+        "flag"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_keepsakes"
+        },
+        {
+          "do": "inspect",
+          "title": "The plush collection",
+          "text": "A unicorn-mushroom Squishmallow, a little pink plush and two teddy bears, one blue and one light pink. Skye has always liked cute things, from plush to cute outfits and jewelry, and the same person who designs strategy games keeps a unicorn-mushroom.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_keepsakes"
+      }
+    },
+    {
+      "id": "record-covers",
+      "kind": "inspect",
+      "label": "Beautiful Now - Lophiile Remix",
+      "at": [
+        29.431,
+        0.664,
+        4.68
+      ],
+      "positions": [
+        "records"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Beautiful Now - Lophiile Remix",
+        "text": "Zedd, Jon Bellion and lophiile. A song Skye likes and plays a lot on Spotify.",
+        "kicker": "My Favorite Things",
+        "image": "assets/discoveries/collection/record-1.jpg"
+      }
+    },
+    {
+      "id": "record-2",
+      "kind": "inspect",
+      "label": "Waiting For Love",
+      "at": [
+        29.431,
+        0.664,
+        5.08
+      ],
+      "positions": [
+        "records"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Waiting For Love",
+        "text": "Avicii. Another one Skye plays a lot on Spotify.",
+        "kicker": "My Favorite Things",
+        "image": "assets/discoveries/collection/record-2.jpg"
+      }
+    },
+    {
+      "id": "record-3",
+      "kind": "inspect",
+      "label": "I Am The Greatest",
+      "at": [
+        29.431,
+        0.664,
+        5.4799999999999995
+      ],
+      "positions": [
+        "records"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "I Am The Greatest",
+        "text": "Logic. Skye likes this one and plays it a lot on Spotify.",
+        "kicker": "My Favorite Things",
+        "image": "assets/discoveries/collection/record-3.jpg"
+      }
+    },
+    {
+      "id": "record-case",
+      "kind": "inspect",
+      "label": "Record case",
+      "at": [
+        29.5,
+        0.22,
+        4.62
+      ],
+      "positions": [
+        "records"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_records"
+        },
+        {
+          "do": "inspect",
+          "kicker": "Discovery",
+          "title": "Record Case",
+          "text": "Some of Skye's favorites: Mudvayne, Muse, Polyphia, Lupe Fiasco, Kendrick Lamar and Avenged Sevenfold."
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_records"
+      }
+    },
+    {
+      "id": "tapestry",
+      "kind": "inspect",
+      "label": "Psychedelic tapestry",
+      "at": [
+        10.23,
+        1.92,
+        15.28
+      ],
+      "positions": [
+        "desk-prints"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_tapestry"
+        },
+        {
+          "do": "inspect",
+          "title": "Psychedelic tapestry",
+          "text": "Skye thinks she found this one on Temu. Its loud, saturated psychedelia sits comfortably next to Adventures in Weirdness, her 2016 chiptune drum and bass album, which includes a track called “Mushroom Land.”",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_tapestry"
+      }
+    },
+    {
+      "id": "flag",
+      "kind": "inspect",
+      "label": "Progress Pride flag",
+      "_label10": "Fix pass 10 (judge 9e U.7/N.6): the flag on the wall is the Progress Pride flag (chevron with the trans stripes, over the rainbow), not the plain trans flag the label named. The card text ('her flag') is unchanged.",
+      "at": [
+        19.32,
+        1.68,
+        15.93
+      ],
+      "positions": [
+        "shelf"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_flag"
+        },
+        {
+          "do": "inspect",
+          "title": "Progress Pride flag",
+          "text": "Skye is a Black trans woman, and she hung her flag where she can see it every day. Her own word for this stretch of her life is “glow-up”: a year of coming into herself, with new confidence and new experiences.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_flag"
+      }
+    },
+    {
+      "id": "clothes",
+      "kind": "inspect",
+      "label": "Clothes pile",
+      "at": [
+        15.27,
+        0.17,
+        15.89
+      ],
+      "positions": [
+        "flag"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_clothes"
+        },
+        {
+          "do": "inspect",
+          "title": "A decade in retail",
+          "text": "Skye owns the clothing company Stealth & Glitter, and before that she spent about a decade in retail at Banana Republic, Gap and Victoria’s Secret. She dresses up on ordinary days, and the same eye shows in the boutique across town.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_clothes"
+      }
+    },
+    {
+      "id": "clocks",
+      "kind": "inspect",
+      "label": "Bedroom clocks",
+      "at": [
+        16.33,
+        1.44,
+        17.33
+      ],
+      "positions": [
+        "shelf"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_clocks"
+        },
+        {
+          "do": "inspect",
+          "title": "A night owl’s bedroom",
+          "text": "Skye keeps a night owl’s hours: she normally sleeps from about 5 AM until 1 PM. Her theory is that the more clocks you own, the better your chances of time travel, which at least explains a bedroom full of them.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_clocks"
+      }
+    },
+    {
+      "id": "pantry",
+      "kind": "inspect",
+      "label": "Pantry favorites",
+      "at": [
+        19.98,
+        1.14,
+        4.08
+      ],
+      "positions": [
+        "pantry-view"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_pantry"
+        },
+        {
+          "do": "inspect",
+          "title": "Pantry favorites",
+          "text": "Hot chips and salsa, Arizona iced tea, Snickers, chewy bars, granola and yogurt, and juice rather than soda. Her favorite meals are tacos, hamburgers, spaghetti, grilled meat and rice, and Tuesday is Taco Tuesday.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_pantry"
+      },
+      "_reach": "2026-11-21: 5.6 m from the Kitchen lens, which now centres on Leevee; the Pantry stop is the close look. Fix round 8 (judge 8e): 6.1 m from the Kitchen, over the 5.5 m reach; offered only at the Pantry stop."
+    },
+    {
+      "id": "studio-sign",
+      "kind": "inspect",
+      "label": "ChaosDesigned sign",
+      "at": [
+        12.44,
+        1.97,
+        10.17
+      ],
+      "positions": [
+        "bedroom"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_studio_sign"
+        },
+        {
+          "do": "inspect",
+          "title": "ChaosDesigned",
+          "text": "ChaosDesigned is the name Skye has released music under since 2009, and the sign is its wordmark. Further along the wall, the TV plays the opening of Agents of Chaos, her workplace sitcom.",
+          "kicker": "Discovery",
+          "image": "assets/brand/chaosdesigned-shattered.webp"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_studio_sign"
+      },
+      "reach": 8
+    },
+    {
+      "id": "air-conditioner",
+      "kind": "inspect",
+      "label": "Living room air conditioner",
+      "at": [
+        29.675,
+        2.02,
+        8.78
+      ],
+      "positions": [
+        "maru"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_air_conditioner"
+        },
+        {
+          "do": "inspect",
+          "kicker": "Discovery",
+          "title": "Living room air conditioner",
+          "text": "Skye dislikes being cold, so this unit stays quiet until the summer heat comes in."
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_air_conditioner"
+      }
+    },
+    {
+      "id": "maru",
+      "kind": "inspect",
+      "label": "Maru’s spot",
+      "at": [
+        29.4,
+        0.13,
+        8.78
+      ],
+      "positions": [
+        "maru"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_maru"
+        },
+        {
+          "do": "inspect",
+          "kicker": "Discovery",
+          "title": "Maru",
+          "text": "Maru is Skye’s black domestic shorthair, her familiar and emotional-support companion. Skye has trained her to follow commands and practices outdoor routines and leash training with her. This part of the apartment belongs to Maru."
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_maru"
+      }
+    },
+    {
+      "id": "entry-prints",
+      "kind": "inspect",
+      "label": "Entryway snapshots",
+      "at": [
+        23.4,
+        1.7,
+        17.37
+      ],
+      "positions": [
+        "entry-photos"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_entry_prints"
+        },
+        {
+          "do": "inspect",
+          "title": "Entryway snapshots",
+          "text": "Three of the nine prints Skye chose hang beside the front door. One shows a floral top, straight bangs and glasses. One shows dark glasses and a red lip. One shows a bright green headscarf over a black top. Each look is deliberate.",
+          "kicker": "Photo wall",
+          "image": "assets/apartment-prints/entryway-snapshots.webp"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_entry_prints"
+      }
+    },
+    {
+      "id": "living-prints",
+      "kind": "inspect",
+      "label": "Photos by the sofa",
+      "at": [
+        29.87,
+        1.72,
+        12.57
+      ],
+      "positions": [
+        "hall"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_living_prints"
+        },
+        {
+          "do": "inspect",
+          "title": "Photos by the sofa",
+          "text": "Three more of Skye’s nine prints hang by the sofa: willow branches over the stone where she sits, a close-up of blue eyeliner, and Skye outdoors, long hair with bangs. Green keeps coming back: the headscarf, the willow.",
+          "kicker": "Photo wall",
+          "image": "assets/apartment-prints/sofa-snapshots.webp"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_living_prints"
+      }
+    },
+    {
+      "id": "sofa-tv",
+      "kind": "inspect",
+      "label": "Clockwork Dance",
+      "at": [
+        29.835,
+        1.7,
+        15.1
+      ],
+      "positions": [
+        "hall"
+      ],
+      "_note": "[CANDIDATE] card text adapted from the bar television card; only the room name changes.",
+      "action": {
+        "do": "inspect",
+        "title": "Clockwork Dance",
+        "text": "One of Skye’s videos, playing on the living room television. Watch the full video with sound. It loops quietly while you explore.",
+        "video": "assets/video/clockwork-dance.mp4#t=9",
+        "poster": "assets/video/clockwork-dance.jpg",
+        "kicker": "Television"
+      }
+    },
+    {
+      "id": "maru-print",
+      "kind": "inspect",
+      "label": "Maru on window duty",
+      "at": [
+        29.87,
+        1.61,
+        1.09
+      ],
+      "positions": [
+        "records"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_maru_print"
+        },
+        {
+          "do": "inspect",
+          "title": "Maru on window duty",
+          "text": "Maru has the window seat, and this print shows her watching the city. Skye calls her both her familiar and her emotional-support companion. Black cats run through Skye’s life: she also wears an Egyptian-style black cat god tattooed on one arm.",
+          "kicker": "Photo wall",
+          "image": "assets/apartment-prints/maru-window.webp"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_maru_print"
+      },
+      "reach": 6.5
+    },
+    {
+      "id": "ai-print",
+      "kind": "inspect",
+      "label": "AI Is the Future",
+      "at": [
+        14.9,
+        2.04,
+        10.13
+      ],
+      "positions": [
+        "bedroom"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_ai_print"
+        },
+        {
+          "do": "inspect",
+          "title": "AI Is the Future",
+          "text": "Skye hung it beside her workstation, and she has put her time where the print is: she has worked seriously with AI since late 2025. One of her essays is titled “AI did not kill artists, upload and pray did.”",
+          "kicker": "Photo wall",
+          "image": "assets/apartment-prints/ai-is-the-future.webp"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_ai_print"
+      }
+    },
+    {
+      "id": "bedroom-tv",
+      "kind": "inspect",
+      "label": "Agents of Chaos · Opening",
+      "at": [
+        17.55,
+        1.2445,
+        10.52
+      ],
+      "positions": [
+        "bedroom"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Agents of Chaos · Opening",
+        "text": "Agents of Chaos is Skye’s workplace sitcom set in Frequen City, starring the agents you have been meeting. This is its opening. Watch the full video with sound. It loops quietly while you explore.",
+        "video": "assets/video/agents-of-chaos-opening.mp4",
+        "poster": "assets/video/agents-of-chaos-opening.jpg",
+        "kicker": "Television"
+      }
+    },
+    {
+      "id": "sitting-space-god",
+      "kind": "inspect",
+      "label": "Space God Sim",
+      "_note": "Fix pass 10 (judge 9e A.1: the Sitting room had no hotspot). The left desk screen shows Skye's Space God Sim capture; the card reuses the existing Space God Sim text (arcade_spacegod, itself [CANDIDATE] waiting for Skye) word for word, with no discovery of its own.",
+      "at": [
+        1.478,
+        1.35,
+        13.947
+      ],
+      "positions": [
+        "living-room"
+      ],
+      "reach": 6.5,
+      "action": {
+        "do": "inspect",
+        "title": "Space God Sim",
+        "text": "Space God Sim is a pixel-art god game set in a solar system, made to film AI models leading civilizations for YouTube.",
+        "kicker": "Screen",
+        "image": "assets/posters/space-god-sim-live-world.webp"
+      }
+    },
+    {
+      "id": "sitting-mech-arena",
+      "kind": "inspect",
+      "label": "Mech Arena Sim",
+      "_note": "Fix pass 10 (judge 9e A.1). The right desk screen shows Mech Arena Sim; the card is Skye's own sentence for it (arcade_mech), with no discovery of its own.",
+      "at": [
+        1.477,
+        1.35,
+        13.108
+      ],
+      "positions": [
+        "living-room"
+      ],
+      "reach": 6.5,
+      "action": {
+        "do": "inspect",
+        "title": "Mech Arena Sim",
+        "text": "Mech Arena Sim is a robot fighting game.",
+        "kicker": "Screen",
+        "image": "assets/posters/mech-arena-v03-arena.webp"
+      }
+    },
+    {
+      "id": "ninja-print",
+      "kind": "inspect",
+      "label": "Akatsuki and Maru",
+      "at": [
+        10.13,
+        1.88,
+        14.115
+      ],
+      "positions": [
+        "desk-prints"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "apt_ninja_print"
+        },
+        {
+          "do": "inspect",
+          "title": "Akatsuki and Maru",
+          "text": "An AI-generated portrait of Skye wearing an Akatsuki cloak from Naruto, alongside her cat Maru. It brings together her love of Naruto and black cats.",
+          "kicker": "Photo wall",
+          "image": "assets/apartment-prints/moonlit-ninja.webp"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "apt_ninja_print"
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "id": "leevee",
+      "_at": "2026-11-21 judge round 5 (blocker): from the Kitchen lens she stood 2.8 m off with the black fridge filling the frame behind her, and her walk-out passes behind it. Now 3.8 m off by the dining counter, square to the lens; her exit still starts toward (22.6, 3).",
+      "character": "leevee",
+      "at": [
+        21.35,
+        0,
+        2.6
+      ],
+      "facing": 105.3,
+      "dialogue": "leevee_apartment",
+      "when": {
+        "not": {
+          "flag": "apt:leevee_left"
+        }
+      },
+      "positions": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "neighbor",
+      "character": "deepseek",
+      "at": [
+        22.9,
+        0,
+        12.1
+      ],
+      "facing": -4.9,
+      "dialogue": "npc_neighbor",
+      "positions": [
+        "door"
+      ]
+    }
+  ],
+  "onFirstEnter": [
+    {
+      "do": "dialogue",
+      "tree": "npc_neighbor",
+      "npc": "neighbor",
+      "greeting": true
+    },
+    {
+      "do": "narrate",
+      "line": "apt_arrive"
+    }
+  ],
+  "outlines": "assets/outlines/apartment.glb",
+  "windowView": {
+    "panes": "assets/props/apartment-window-panes.glb",
+    "rotation": 180,
+    "day": "assets/city/views/residential-windows.jpg",
+    "late": "assets/city/views/residential-windows-late.jpg"
+  },
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave apartment"
+  }
+}

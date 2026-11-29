@@ -1,0 +1,37 @@
+{
+  "_note": "Pre-round-9 (fix 9A): the visitor right of the museum doors. Both lines moved out of the museum greetings pool (flavour only, no clues).",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "museum_street_visitor#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "museum_street_dusk",
+      "text": "I came for one exhibit. I’ve been saying that since lunch.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "museum_street_dusk",
+      "text": "They gave the whole place a D. The curator framed the grade.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

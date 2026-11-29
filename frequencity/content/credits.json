@@ -1,0 +1,83 @@
+{
+  "title": "Frequen City: Missing User",
+  "seconds": 61,
+  "sections": [
+    {
+      "title": "Created by",
+      "names": [
+        "Skye — ChaosDesigned"
+      ]
+    },
+    {
+      "title": "Featuring",
+      "names": [
+        "The SLOS agents",
+        "The citizens of Frequen City"
+      ]
+    },
+    {
+      "title": "Music in the city",
+      "_note": "[CANDIDATE] Every song now heard in the game (public/assets/audio/music/MANIFEST.json plus src/core/music-catalog.js). All source files are in Skye's folder 'FCMU - ChaosDesigned Songs'; 'The Sicks' is read from the file name 'FCMU - Police -Funky- The Sicks', like 'Taku' in the rooftop file. 'Never Let Go' no longer plays anywhere, so it is off the list.",
+      "names": [
+        "“Our Youth Never Dies” — Taku",
+        "“Funky” — The Sicks",
+        "“Opening Theme” · “1000 Clues” · “Fragmented Memories” · “Hold Me Close 3” · “Automation” · “Sleepless Night” — ChaosDesigned",
+        "“The Future of Automation (Open Seas Mix)” · “Like Father Like Son” · “Something Fun” · “Omaha” · “Super Pop” · “Angelinos” — ChaosDesigned",
+        "“Eat. Sleep. Play. Destroy” · “Cold Hearted Machine” · “Mushroom Land” — ChaosDesigned",
+        "“Gotta Get High” · “Tomorrow Never Forgets” — ChaosDesigned",
+        "“Port oMento (Triplicate ReMix)” — Black Elvis, The Sicks and ChaosDesigned",
+        "“Paper Fields — Tactical Victory Mix” — Toy Plane: Alien Assault",
+        "Savage Cat Productions"
+      ]
+    },
+    {
+      "title": "On the televisions",
+      "names": [
+        "Agents of Chaos",
+        "Clockwork Dance"
+      ]
+    },
+    {
+      "title": "Game systems",
+      "names": [
+        "Opus (Claude)"
+      ]
+    },
+    {
+      "title": "Sound",
+      "names": [
+        "Ambience and effects from public-domain (CC0) recordings"
+      ]
+    },
+    {
+      "title": "Built with",
+      "names": [
+        "three.js · Vite · Blender",
+        "Bebas Neue, Caveat and IBM Plex typefaces (SIL Open Font License)"
+      ]
+    },
+    {
+      "title": "Thank you for playing",
+      "names": [
+        "Come say hi."
+      ]
+    }
+  ],
+  "closing": "Missing for: a few hours.",
+  "music": {
+    "_note": "Skye 2026-11-19: the rooftop song plays on; talking to Skye drops its volume; the credits come up at about 1:11 and the roll ends about 2:10. Beat grid measured from the kick drum: 163.6 BPM, beat 96 = 35.624 s, beat 160 = 59.095 s (16-bar verse loop while reading), build from beat 184 = 67.897 s, drop at beat 192 = 70.831 s, beat 352 = 129.51 s. `seconds` = 129.51 - 67.897 - 0.6.",
+    "title": "Our Youth Never Dies",
+    "artist": "Taku",
+    "src": "assets/audio/music/rooftop-our-youth-never-dies-taku.ogg",
+    "verseStart": 35.624,
+    "verseEnd": 59.095,
+    "verseGain": 0.16,
+    "chorusDownbeat": 70.831,
+    "pickupSeconds": 2.934
+  },
+  "sunset": {
+    "video": "assets/city/roof-credits.mp4",
+    "poster": "assets/city/roof-credits.jpg",
+    "still": "assets/city/roof-credits-still.jpg"
+  }
+}

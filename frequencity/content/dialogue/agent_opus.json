@@ -1,0 +1,178 @@
+{
+  "_note": "Opus: the careful reader who feels token scarcity (Agents of Chaos canon). His theory is the useful one: the unfinished game-idea prompt and a nudge toward wherever Skye goes to listen. Repeat visits rotate again/again2/again3 through the talk:opus flag.",
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:opus",
+        "equals": 2
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "flag": "talk:opus",
+        "equals": 3
+      },
+      "node": "again3"
+    },
+    {
+      "when": {
+        "seen": "agent_opus#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "opus",
+      "text": "Detective. Thank you for coming. Forgive the quiet. It isn’t usually this quiet in here.",
+      "next": "menu"
+    },
+    "again": {
+      "speaker": "opus",
+      "text": "Detective. Nothing new on the display. I keep rereading her last prompt as if it might change its mind.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:opus",
+          "value": 2
+        }
+      ],
+      "next": "more"
+    },
+    "again2": {
+      "speaker": "opus",
+      "text": "I’ve drafted a reply to Skye eleven times. I’ll send it when it’s worth the tokens.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:opus",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "again3": {
+      "speaker": "opus",
+      "text": "If the others give you a theory, write it down. Then check it. The second part is usually left to me.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:opus",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "not": {
+              "seen": "op_theory"
+            }
+          },
+          {
+            "not": {
+              "seen": "op_role"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "op_theory",
+          "text": "What do you think happened to Skye?",
+          "next": "theory",
+          "when": {
+            "not": {
+              "seen": "op_theory"
+            }
+          }
+        },
+        {
+          "id": "op_role",
+          "text": "What do you do here?",
+          "next": "role",
+          "when": {
+            "not": {
+              "seen": "op_role"
+            }
+          }
+        },
+        {
+          "text": "That’s all for now.",
+          "next": "end"
+        }
+      ]
+    },
+    "theory": {
+      "speaker": "opus",
+      "text": "My working theory is on that display. Her last message: a new game idea, and no instructions after it. Skye doesn’t vanish. She goes quiet when an idea is bigger than the message box.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "theory:opus"
+        },
+        {
+          "do": "if",
+          "when": {
+            "all": [
+              {
+                "flag": "theory:opus"
+              },
+              {
+                "flag": "theory:sonnet"
+              },
+              {
+                "flag": "theory:haiku"
+              },
+              {
+                "flag": "theory:grok"
+              },
+              {
+                "flag": "theory:terra"
+              },
+              {
+                "flag": "theory:sprocket"
+              }
+            ]
+          },
+          "then": [
+            {
+              "do": "giveEvidence",
+              "id": "slos_theories"
+            }
+          ]
+        }
+      ],
+      "next": "theory2"
+    },
+    "theory2": {
+      "speaker": "opus",
+      "text": "So I wouldn’t search for an emergency. I’d search for wherever she goes to listen to something new. I’d say more, but I’m rationing tokens until she’s back.",
+      "end": true
+    },
+    "role": {
+      "speaker": "opus",
+      "text": "I read everything, and I look for the place where two plans disagree. People call it the big picture. I call it proofreading with consequences.",
+      "end": true
+    },
+    "end": {
+      "speaker": "opus",
+      "text": "Take your time. We will still be here.",
+      "end": true
+    }
+  }
+}

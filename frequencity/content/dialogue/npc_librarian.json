@@ -1,0 +1,172 @@
+{
+  "_note": "Repeat visits rotate back/back2/back3 through the talk:librarian flag.",
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:librarian",
+        "equals": 2
+      },
+      "node": "back2"
+    },
+    {
+      "when": {
+        "flag": "talk:librarian",
+        "equals": 3
+      },
+      "node": "back3"
+    },
+    {
+      "when": {
+        "seen": "npc_librarian#a"
+      },
+      "node": "back"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "librarian",
+      "text": "Shh. Welcome to the library. Reading is allowed. Everything else is negotiable.",
+      "next": "menu"
+    },
+    "back": {
+      "speaker": "librarian",
+      "text": "You again. Library voice, please.",
+      "next": "more",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:librarian",
+          "value": 2
+        }
+      ]
+    },
+    "back2": {
+      "speaker": "librarian",
+      "text": "Skye’s assistant returns her journals the day before they’re due. Every time. I’ve never once fined that account. It’s a little upsetting.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:librarian",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "back3": {
+      "speaker": "librarian",
+      "text": "Returns go in the slot. Questions come to me. Detectives, apparently, go everywhere.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:librarian",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "all": [
+              {
+                "flag": "briefed"
+              },
+              {
+                "not": {
+                  "seen": "npc_librarian#skye"
+                }
+              }
+            ]
+          },
+          {
+            "not": {
+              "seen": "npc_librarian#wrote"
+            }
+          },
+          {
+            "not": {
+              "seen": "npc_librarian#card"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "n_librarian_skye",
+          "text": "Have you seen Skye?",
+          "next": "skye",
+          "when": {
+            "all": [
+              {
+                "flag": "briefed"
+              },
+              {
+                "not": {
+                  "seen": "npc_librarian#skye"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "n_librarian_wrote",
+          "text": "What did Skye write?",
+          "next": "wrote",
+          "when": {
+            "not": {
+              "seen": "npc_librarian#wrote"
+            }
+          }
+        },
+        {
+          "id": "n_librarian_card",
+          "text": "Do you have a favorite card in the catalog?",
+          "next": "card",
+          "when": {
+            "not": {
+              "seen": "npc_librarian#card"
+            }
+          }
+        },
+        {
+          "id": "n_librarian_bye",
+          "text": "Just looking around.",
+          "next": "end"
+        }
+      ]
+    },
+    "skye": {
+      "speaker": "librarian",
+      "text": "I can point you to her books. Her whereabouts are another matter.",
+      "end": true
+    },
+    "wrote": {
+      "speaker": "librarian",
+      "text": "The Life of Skye. A documentary told by AIs a thousand years from now, piecing her life together from what she left online.",
+      "_text": "Skye 2026-11-21: the documentary description is right (matches the approved shelf card); replaces the make-believe browser line.",
+      "end": true
+    },
+    "card": {
+      "speaker": "librarian",
+      "text": "Taku. Her band is named for her first Japanese childhood friend. That card is my favorite in the whole catalog.",
+      "end": true
+    },
+    "end": {
+      "speaker": "librarian",
+      "text": "Come back anytime. Quietly.",
+      "end": true
+    }
+  }
+}

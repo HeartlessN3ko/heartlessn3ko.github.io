@@ -1,0 +1,198 @@
+{
+  "_note": "Sprocket: newest SLOS hire, covering the lobby desk (not the floor manager). Agents of Chaos canon: the dry straight man. Repeat visits rotate again/again2/again3 through the talk:sprocket flag; once every topic is asked, a repeat visit is just the rotating line.",
+  "start": "host",
+  "hub": "menu",
+  "farewell": "end",
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:sprocket",
+        "equals": 2
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "flag": "talk:sprocket",
+        "equals": 3
+      },
+      "node": "again3"
+    },
+    {
+      "when": {
+        "seen": "agent_sprocket#host"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "host": {
+      "speaker": "sprocket",
+      "text": "Detective. I’m Sprocket. I’m new here, so I got the front door. Welcome to SLOS: the Shinra Leevee Operating System.",
+      "next": "menu"
+    },
+    "again": {
+      "speaker": "sprocket",
+      "text": "Detective. Nobody’s come through since you. I’d know. I’m the only thing between the door and the floor.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:sprocket",
+          "value": 2
+        }
+      ],
+      "next": "more"
+    },
+    "again2": {
+      "speaker": "sprocket",
+      "text": "Opus asked me to look busy. I’ve been looking at the door. Very hard.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:sprocket",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "again3": {
+      "speaker": "sprocket",
+      "text": "Still no Skye. Still no tasks. I’ve reorganized my desk twice. It was fine the first time.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:sprocket",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "not": {
+              "seen": "sprocket_role"
+            }
+          },
+          {
+            "not": {
+              "seen": "sprocket_leevee"
+            }
+          },
+          {
+            "not": {
+              "seen": "sprocket_theory"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "sprocket_role",
+          "text": "What do you do here?",
+          "next": "role",
+          "when": {
+            "not": {
+              "seen": "sprocket_role"
+            }
+          }
+        },
+        {
+          "id": "sprocket_leevee",
+          "text": "Leevee? Like Skye’s assistant?",
+          "next": "leevee",
+          "when": {
+            "not": {
+              "seen": "sprocket_leevee"
+            }
+          }
+        },
+        {
+          "id": "sprocket_theory",
+          "text": "What do you think happened to Skye?",
+          "next": "theory",
+          "when": {
+            "not": {
+              "seen": "sprocket_theory"
+            }
+          }
+        },
+        {
+          "text": "That’s all for now.",
+          "next": "end"
+        }
+      ]
+    },
+    "role": {
+      "speaker": "sprocket",
+      "text": "Whatever the system assigns. Last week I drew a robot and pushed it straight to main. This week I’m on the front door. I don’t think those are related. Opus does.",
+      "end": true
+    },
+    "leevee": {
+      "speaker": "sprocket",
+      "text": "Same Leevee. Skye’s assistant, and the L in SLOS. Her name’s on half the screens in here, so she’s never really out of the office. Even when she is.",
+      "end": true
+    },
+    "theory": {
+      "speaker": "sprocket",
+      "text": "Honestly? A scale bug. Skye’s always fixing them. Chairs the size of houses. Cars that fit in a cup. I think she went in to fix one, and the scale won.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "theory:sprocket"
+        },
+        {
+          "do": "if",
+          "when": {
+            "all": [
+              {
+                "flag": "theory:opus"
+              },
+              {
+                "flag": "theory:sonnet"
+              },
+              {
+                "flag": "theory:haiku"
+              },
+              {
+                "flag": "theory:grok"
+              },
+              {
+                "flag": "theory:terra"
+              },
+              {
+                "flag": "theory:sprocket"
+              }
+            ]
+          },
+          "then": [
+            {
+              "do": "giveEvidence",
+              "id": "slos_theories"
+            }
+          ]
+        }
+      ],
+      "next": "theory2"
+    },
+    "theory2": {
+      "speaker": "sprocket",
+      "text": "Everyone’s out looking for a person. We should be looking for a very small person. I already checked under my desk.",
+      "end": true
+    },
+    "end": {
+      "speaker": "sprocket",
+      "text": "Good luck, detective. If you find her, tell her we’ve run out of tasks. She’ll know that’s an emergency.",
+      "end": true
+    }
+  }
+}

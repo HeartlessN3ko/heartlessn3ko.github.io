@@ -1,0 +1,285 @@
+{
+  "name": "SLOS Headquarters",
+  "castScale": 1.15,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: landing top 5.43, glazed door leaves to 7.95 (2.52 above the landing), handrail 6.41 (0.98 above), landing 3.7 m wide between rail and door wall, plaza 0.381. x1.15 (bitties 1.38 to 1.47 m), heads about 1 m under the door leaves: at x1.25 the five landing bitties overlapped each other in the Front doors view from 3 m.",
+  "music": "assets/audio/music/overworld-opening-theme.ogg",
+  "subtitle": "Where the agents work",
+  "mapName": "SLOS HQ",
+  "mapPin": {
+    "x": 28,
+    "y": 30
+  },
+  "unlockWhen": {
+    "flag": "unlocked:apartment"
+  },
+  "interior": "slos-hq-interior",
+  "models": [
+    {
+      "url": "assets/city/slos.glb"
+    },
+    {
+      "url": "assets/city/backdrop-port.glb",
+      "outside": [
+        -206,
+        -286,
+        46,
+        -104
+      ]
+    },
+    {
+      "url": "assets/city/port-waterfront.glb",
+      "outside": [
+        -206,
+        -286,
+        46,
+        -104
+      ]
+    },
+    {
+      "url": "assets/props/hq-lobby-doors.glb"
+    },
+    {
+      "url": "assets/props/slos-hq-entrance.glb"
+    },
+    {
+      "url": "assets/city/sidewalks/slos-hq.glb",
+      "showInPhotograph": true,
+      "hide": [
+        "geometry_0",
+        "geometry_1",
+        "geometry_2",
+        "geometry_3"
+      ]
+    },
+    {
+      "url": "assets/city/frontage-construction/slos-hq.glb"
+    }
+  ],
+  "env": {
+    "fogNear": 300,
+    "fogFar": 2400
+  },
+  "ambient": {
+    "pedestrians": 8,
+    "paths": [
+      [
+        [
+          -76,
+          0.37,
+          -159
+        ],
+        [
+          -36,
+          0.37,
+          -159
+        ]
+      ],
+      [
+        [
+          -36,
+          0.37,
+          -160.15
+        ],
+        [
+          -55.3,
+          0.37,
+          -160.15
+        ]
+      ],
+      [
+        [
+          -60.8,
+          0.38,
+          -172
+        ],
+        [
+          -59.5,
+          0.4,
+          -164.1
+        ],
+        [
+          -57.7,
+          0.4,
+          -164.1
+        ],
+        [
+          -48.1,
+          5.43,
+          -164.1
+        ],
+        [
+          -45.64,
+          5.43,
+          -167.45
+        ]
+      ]
+    ],
+    "talkPositions": [
+      "approach"
+    ],
+    "_greetings": "[CANDIDATE] Round 7 (judge 7a): cut “Shift change. Half the floor is debating whose turn it is to make coffee.”, the fourth coffee joke in a row after the police street.",
+    "_greetings9": "Pre-round-9: “Those doors go to the agent floor. I’m taking the scenic route home.” and “The new guy’s on the front door this week. Say hi. He’s very good at saying hi back.” moved to the talkable resident on the landing (dialogue/slos_hq_street_resident.json).",
+    "greetings": [
+      "Shinra Leevee Operating System. Say it fast three times, I dare you.",
+      "Someone up there spent a week’s tokens arguing about a semicolon.",
+      "The prompt wall changes every day. Today’s is a good one."
+    ],
+    "lanes": [
+      [
+        -0.01
+      ],
+      [
+        -0.01
+      ],
+      [
+        -0.01
+      ]
+    ],
+    "_pedestrians": "Judge round 4 (Ch.1): 12 walkers drew on an 8-body pool, so repeated bodies walked the podium pavement in step and read as a line-up; 8 walkers are all different."
+  },
+  "startPosition": "approach",
+  "positions": [
+    {
+      "id": "approach",
+      "label": "Front doors",
+      "camera": {
+        "position": [
+          -45.64,
+          6.68,
+          -163.9
+        ],
+        "target": [
+          -45.64,
+          6.45,
+          -168.05
+        ],
+        "fov": 64,
+        "yawRange": 70,
+        "portrait": {
+          "target": [
+            -46.05,
+            6.3,
+            -168.05
+          ],
+          "fov": 110,
+          "_fix9": "Pre-round-9: 6 degrees tighter now the talkable resident stands right of the doors, so the doors, the resident and the talking pair fill the phone frame (all three still whole)."
+        }
+      },
+      "links": [
+        {
+          "to": "tower",
+          "transition": "cut",
+          "label": "The tower",
+          "dir": "back"
+        }
+      ],
+      "_note": "Judge round 3: doors centred at 4.15 m with the look lowered to the door middle (less bare soffit); three agents on the landing (two left of the doors, one at the rail), none closer than 2.8 m or crossing another; walkers climb the stair to the doors."
+    },
+    {
+      "id": "tower",
+      "label": "The tower",
+      "camera": {
+        "position": [
+          -125,
+          1.631,
+          -185
+        ],
+        "target": [
+          -46,
+          46,
+          -183
+        ],
+        "fov": 78,
+        "yawRange": 60,
+        "_round7": "Judge round 7 (C.1): the stop stood in the carriageway and the crown was cut. It now stands on the plaza paving (0.381) at the far end of the tree avenue west of the tower, 79 m from its axis, eye 1.25: the whole tower, crown to plinth, is centred between the avenue's trees. The Front doors link stays a cut.",
+        "_round5": "Judge round 5 (C.1): the tower top was out of frame. The tower is about 218 m tall and the street is narrow, so its crown cannot fit from street level without looking almost straight up; the lens widens 4 degrees and lifts to about 18 degrees of pitch so more of the drum rises above the canopy while the verticals stay near upright.",
+        "portrait": {
+          "target": [
+            -46,
+            70,
+            -183
+          ],
+          "fov": 96
+        },
+        "_fix10": "Fix 10A (judge 9a Ch.5: no bitty in frame): aimed 5 degrees lower with a 6 degree wider lens, so the crown stays whole and the plaza paving in front shows the two pairs of residents up the avenue."
+      },
+      "links": [
+        {
+          "to": "approach",
+          "transition": "cut",
+          "label": "Front doors",
+          "dir": "forward"
+        }
+      ],
+      "_note": "Judge round 3 (C.1): pitch cut from about 30 to 14 degrees, so verticals stay upright; the plinth, stair, entrance canopy and lower tower fill the frame and the tower rises out of the top, no grazing facade in the corner."
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "enter",
+      "kind": "door",
+      "label": "Enter",
+      "at": [
+        -45.64,
+        6.7,
+        -167.95
+      ],
+      "positions": [
+        "approach"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "slos-hq-interior"
+      },
+      "_positions": "Judge round 4 (C.5): offered only at the Front doors stop; from the tower stop (25 m across the street) its chip sat on an agent on the landing."
+    }
+  ],
+  "onFirstEnter": [
+    {
+      "do": "narrate",
+      "line": "slos_arrive"
+    },
+    {
+      "do": "residentHello",
+      "text": "Don’t mind the pacing. Everybody’s worried.",
+      "_note": "[CANDIDATE] Round 7 (judge 7a): was “SLOS Headquarters. Don’t mind the pacing…”; the arrival narration already opens with “SLOS Headquarters.”"
+    }
+  ],
+  "crossing": {
+    "hotspot": "enter",
+    "label": "Enter SLOS HQ"
+  },
+  "horizon": {
+    "day": "assets/city/views/slos-hq-day.jpg",
+    "late": "assets/city/views/slos-hq-late.jpg",
+    "lateHour": 15,
+    "radius": 39,
+    "origin": [
+      -52.5,
+      2,
+      -150.95
+    ],
+    "shadowFill": 0.19,
+    "surfaceDepth": "assets/city/street-depth/slos-hq-approach.png"
+  },
+  "npcs": [
+    {
+      "id": "landing_resident",
+      "character": "slos_hq_street_resident",
+      "at": [
+        -44.75,
+        5.43,
+        -167.2
+      ],
+      "facing": -15,
+      "floorContact": true,
+      "dialogue": "slos_hq_street_resident",
+      "positions": [
+        "approach"
+      ],
+      "_fix9": "Pre-round-9 (judge 8a: nothing to talk to at the exterior; the right-hand agent faced the planter): the lavi extra right of the doors (tunables-crowd.js) is now this talkable resident, on the same landing spot, 2.8 m from the Front doors stop (the landing allows no more), turned to you. Speaks two greetings-pool lines (moved out of the pool).",
+      "_fix10": "Fix 10A (judge 9a nit: 2.8 m from the stop; rule 3 to 5 m): 0.6 m deeper along the landing, 3.4 m out, in front of the right door frame, facing you."
+    }
+  ],
+  "_npcs": "Judge round 6 (N.1, Ch.1, C.5): the six bystanders were bar-patron characters, all named Patron, and rail_chat stood directly behind rail_drink on the Front doors view line. They are now unnamed extras in src/data/tunables-crowd.js ('slos-hq') with different bodies and poses: one reads the SLOS HEADQUARTERS plaque, a pair talks left of the doors, one looks out over the rail and one waits at the doors, each on its own bearing from the stop."
+}

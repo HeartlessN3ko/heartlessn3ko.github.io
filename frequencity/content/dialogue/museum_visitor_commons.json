@@ -1,0 +1,39 @@
+{
+  "_note": "Fix 9B (2026-11-22, judge 8f: each interior had one voice): a visitor beside The Commons screen (The Commons card). Flavour only, no clues.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "museum_visitor_commons#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "museum_visitor_nox",
+      "text": "That screen is The Commons. Skye can ask one AI model a question, or put a few of them in a room and let them debate.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "Thanks.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "museum_visitor_nox",
+      "text": "Different models answering each other. Sounds like this museum on a busy day.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

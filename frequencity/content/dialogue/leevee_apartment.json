@@ -1,0 +1,49 @@
+{
+  "start": "a",
+  "nodes": {
+    "a": {
+      "speaker": "leevee",
+      "text": "Oh! I — didn't hear you come in.",
+      "next": "b"
+    },
+    "b": {
+      "speaker": "leevee",
+      "text": "I didn't find anything useful here. I'll get out of your way.",
+      "_end10": "Fix pass 10 (judge 9e N.1/N.2): node c, the past-tense narration 'She folded the cloth and was gone before I could ask her anything.', sat in the player's dialogue box (and named a cloth she never holds). The talk now ends on her line while she walks out.",
+      "end": true,
+      "effects": [
+        {
+          "do": "npcLeave",
+          "npc": "leevee",
+          "path": [
+            [
+              22.6,
+              3
+            ],
+            [
+              22.1,
+              4.5
+            ],
+            [
+              22.1,
+              6.3
+            ],
+            [
+              23.6,
+              9
+            ],
+            [
+              23.9,
+              13.2
+            ],
+            [
+              22.6,
+              16.7
+            ]
+          ],
+          "flag": "apt:leevee_left"
+        }
+      ]
+    }
+  }
+}

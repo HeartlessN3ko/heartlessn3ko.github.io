@@ -32,6 +32,16 @@
     file_server
   }
 
+  # Frequen City: Missing User, the browser game (built dist of the private
+  # frequen-city-missing-user repo). Relative asset paths, so it runs here.
+  @frequencityPath path /frequencity
+  redir @frequencityPath /frequencity/
+  handle_path /frequencity/* {
+    root * /srv/frequencity
+    encode gzip
+    file_server
+  }
+
   # Discovery files live at the site root, where search crawlers expect them.
   @searchDiscovery path /robots.txt /sitemap.xml
   handle @searchDiscovery {

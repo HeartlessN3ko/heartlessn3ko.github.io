@@ -1,0 +1,30 @@
+{
+  "_note": "Item 118 (Skye, 2026-11-19): the end-of-game climb up the Frequency Tower stairwell. rooftop.json plays it once, from the landing's onArrive, the first time the player goes up. It starts on the foot-of-the-stairs view, climbs the first flight, tilts up the ladder on the half landing, turns onto the second flight and settles on the roof-door view, so the cut that follows is invisible. Every stop keeps the eye 1.25 m over the floor below it. Phones and reduced motion see each beat's end frame as a cut (camera-rig). No lines: the climb is wordless.",
+  "beats": [
+    {
+      "scene3d": {
+        "camera": { "position": [63.77, 53.96, -6.45], "target": [63.77, 53.7, -3.5], "fov": 55 },
+        "to": { "position": [63.77, 55.0, -3.6], "target": [63.85, 56.0, -0.7], "fov": 55 }
+      },
+      "dur": 2.8
+    },
+    {
+      "scene3d": { "to": { "position": [63.77, 55.56, -2.05], "target": [63.9, 57.4, -0.7], "fov": 55 } },
+      "dur": 2.6
+    },
+    {
+      "scene3d": { "to": { "position": [64.95, 55.56, -1.75], "target": [65.55, 57.0, -5.4], "fov": 55 } },
+      "dur": 2.6
+    },
+    {
+      "scene3d": { "to": { "position": [65.2, 57.16, -4.95], "target": [65.95, 57.2, -5.5], "fov": 55 } },
+      "dur": 2.6
+    },
+    {
+      "scene3d": {
+        "to": { "position": [63.6, 57.16, -5.55], "target": [65.95, 57.02, -5.0], "fov": 55, "portrait": { "target": [65.95, 57.1, -4.95], "fov": 66 } }
+      },
+      "dur": 1.8
+    }
+  ]
+}

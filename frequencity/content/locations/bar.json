@@ -1,0 +1,609 @@
+{
+  "name": "The Bar",
+  "castScale": 1.25,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: bar top 0.84 (bartender floor 0.0, patron side stools on 0.37), stool seat 0.57, booth tables 0.60 to 0.67, front door leaf 2.2, service door 2.15 to 2.48. x1.25: bartender 1.63 m with the bar top at 0.52 of her height (hands on it), SmarterChild 1.81 m under the 2.2 door; booth sitters keep their seat contact.",
+  "music": "assets/audio/music/bar-omaha.ogg",
+  "subtitle": "Frequency Bar",
+  "exterior": "bar-street",
+  "hideOnMap": true,
+  "screens": [
+    {
+      "id": "jukebox",
+      "at": [
+        3.25,
+        1.2,
+        -6.342
+      ],
+      "size": [
+        0.48,
+        0.307
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "music",
+        "service": "FREQUENCY BAR  /  JUKEBOX",
+        "status": "PLAYBACK"
+      },
+      "title": "Request queue",
+      "rows": [
+        [
+          "Side A",
+          "House selection"
+        ],
+        [
+          "Next request",
+          "Open"
+        ]
+      ]
+    },
+    {
+      "id": "dance-tv",
+      "at": [
+        7.674,
+        2.2,
+        1.6
+      ],
+      "size": [
+        2,
+        1.125
+      ],
+      "yaw": -90,
+      "video": "assets/video/clockwork-dance.mp4#t=11",
+      "poster": "assets/video/clockwork-dance.jpg",
+      "_video": "2026-11-21: Skye asked for about 11 s in."
+    }
+  ],
+  "models": [
+    {
+      "url": "assets/interiors/bar.glb",
+      "lightScale": 0.002,
+      "hide": [
+        "FB_Prop_hurricane_empty"
+      ],
+      "_hide": "2026-11-21 judge round 5: the empty hurricane glass by the parcel rendered as a grey blurry smear (Skye: glasses look blurry)."
+    },
+    {
+      "url": "assets/props/bar-pickup-register.glb"
+    },
+    {
+      "url": "assets/props/bar-television.glb"
+    }
+  ],
+  "env": {
+    "sky": "interior",
+    "background": "#0e0a08",
+    "fogNear": 14,
+    "fogFar": 40,
+    "hemi": 0.9,
+    "key": 1.1,
+    "ambient": 0.35,
+    "exposure": 1.05
+  },
+  "startPosition": "entrance",
+  "_measure": "Positions come from the cameras and marks in Bar.blend (LOC_Bar), converted to game axes (x, z, -y). Door on the south wall at x 4.75; bartender mark (1.3, 1.55); stools along z -0.6 to -1.1.",
+  "positions": [
+    {
+      "id": "entrance",
+      "label": "Doorway",
+      "camera": {
+        "position": [
+          5.2,
+          1.25,
+          -2
+        ],
+        "target": [
+          1.7,
+          1.05,
+          1.2
+        ],
+        "_note": "2026-11-21 judge round 6: the bottom 40% of the frame was bare floor; the stop steps 0.8 m in from the door and looks a little higher, onto the bartender.",
+        "fov": 62,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            1.7,
+            1.05,
+            1.2
+          ],
+          "fov": 74
+        },
+        "_position8": "2026-11-22 judge round 8: from x 3.7 SmarterChild sat on the sight line to the bartender with his back to the lens. The stop moves 1.5 m east toward the door side, so the bartender is centred and SmarterChild sits clear to the right."
+      },
+      "links": [
+        {
+          "to": "television",
+          "label": "Bar TV",
+          "dir": "left"
+        },
+        {
+          "to": "counter",
+          "label": "Bar counter",
+          "dir": "right"
+        },
+        {
+          "to": "booths",
+          "label": "Booths",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "counter",
+      "label": "Bar counter",
+      "camera": {
+        "position": [
+          -1.6,
+          1.25,
+          -2.9
+        ],
+        "target": [
+          1.5,
+          1.15,
+          0.9
+        ],
+        "_fix10": "Fix pass 10 (judge 9e C.1): SmarterChild's head filled the left third from 3 m and two stool tops crowded the corner. The lens steps 0.7 m back along the aisle, so he sits 3.6 m off at the left, turned to the lens, the stools shrink, and the bartender, register and back bar stay central.",
+        "fov": 56,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            1,
+            1.05,
+            1.25
+          ],
+          "fov": 74
+        },
+        "_note": "2026-11-21 judge round 5: half a metre back and centred on the bartender, so the nearest stool drops to the corner instead of filling the bottom-right quarter."
+      },
+      "links": [
+        {
+          "to": "television",
+          "label": "Bar TV",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "entrance",
+          "label": "Doorway",
+          "dir": "left"
+        },
+        {
+          "to": "booths",
+          "label": "Booths",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "booths",
+      "label": "Booths",
+      "camera": {
+        "position": [
+          -2.2,
+          1.25,
+          -1.6
+        ],
+        "target": [
+          -7.2,
+          1.1,
+          -2.6
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -7.2,
+            1.1,
+            -2.6
+          ],
+          "fov": 74
+        }
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Doorway",
+          "dir": "back"
+        },
+        {
+          "to": "counter",
+          "label": "Bar counter",
+          "dir": "back"
+        },
+        {
+          "to": "television",
+          "label": "Bar TV",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "television",
+      "label": "Bar TV",
+      "camera": {
+        "position": [
+          4.3,
+          1.25,
+          1.6
+        ],
+        "target": [
+          7.674,
+          2.15,
+          1.6
+        ],
+        "fov": 40,
+        "yawRange": 25,
+        "portrait": {
+          "position": [
+            3.6,
+            1.25,
+            1.6
+          ],
+          "target": [
+            7.674,
+            2,
+            1.6
+          ],
+          "fov": 72
+        },
+        "_note": "2026-11-21 judge round 5: half a metre closer and turned onto the screen, so the wall column leaves the right third and the ledges drop out of the bottom."
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Doorway",
+          "dir": "left"
+        },
+        {
+          "to": "booths",
+          "label": "Booths",
+          "dir": "back"
+        },
+        {
+          "to": "counter",
+          "label": "Bar counter",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        4.75,
+        1.3,
+        -6.75
+      ],
+      "positions": [
+        "entrance"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "bar-street"
+      },
+      "reach": 6.5
+    },
+    {
+      "id": "register",
+      "kind": "inspect",
+      "label": "Pickup register",
+      "at": [
+        0.55,
+        0.88,
+        -0.53
+      ],
+      "positions": [
+        "counter"
+      ],
+      "when": {
+        "evidence": "e1_pickup"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "bar_register"
+        },
+        {
+          "do": "inspect",
+          "title": "Pickup register",
+          "text": "Today’s takeaway pickup list has one ticked line: food and snacks, collected by Skye. It matches the slip on her fridge. A tick is only the bartender’s handwriting, though: it says an order left the counter, not where it went afterward.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "bar_register"
+      }
+    },
+    {
+      "id": "counter",
+      "kind": "inspect",
+      "label": "Food counter",
+      "at": [
+        -0.35,
+        0.949,
+        -0.53
+      ],
+      "positions": [
+        "counter"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "bar_counter"
+        },
+        {
+          "do": "inspect",
+          "title": "Food counter",
+          "text": "Every order leaves in a takeaway box with a handful of ketchup packets, the kind that burst when pressed, and with a real knife, because the plastic ones “lack conviction.” Skye’s order went out the way everyone’s does.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "bar_counter"
+      }
+    },
+    {
+      "id": "memorabilia",
+      "kind": "inspect",
+      "label": "Memorabilia",
+      "at": [
+        -7.85,
+        2.2,
+        0
+      ],
+      "positions": [
+        "booths"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "bar_memorabilia"
+        },
+        {
+          "do": "inspect",
+          "title": "Memorabilia display",
+          "text": "Posters crowd the wall: Karaoke Night, Reboot Ramen, Static Bloom, Null Pointers, Coolant Cola, Sprocket Parcel Co and Antenna Gin. Reboot Ramen, Coolant Cola, Antenna Gin and Sprocket Parcel Co are the city’s own brands, and the rest read as nights out.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "bar_memorabilia"
+      },
+      "reach": 7.5
+    },
+    {
+      "id": "dance-tv",
+      "kind": "inspect",
+      "label": "Clockwork Dance",
+      "at": [
+        7.674,
+        2.2,
+        1.6
+      ],
+      "positions": [
+        "television"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Clockwork Dance",
+        "text": "One of Skye’s videos, playing on the bar television. Watch the full video with sound. It loops quietly while you explore.",
+        "video": "assets/video/clockwork-dance.mp4#t=11",
+        "poster": "assets/video/clockwork-dance.jpg",
+        "kicker": "Television",
+        "then": [
+          {
+            "do": "if",
+            "when": {
+              "not": {
+                "flag": "bar:tv-comment"
+              }
+            },
+            "then": [
+              {
+                "do": "greet",
+                "speaker": "bar_patron_bitty",
+                "_speaker": "Fix pass 10 (judge 9e N.1): the Regular sits at the booths, not at this stop. The line now comes from the patron on the TV-wall ledge stool beside this stop, turned toward the screen.",
+                "text": "They blocked traffic for two whole days to film this."
+              },
+              {
+                "do": "setFlag",
+                "flag": "bar:tv-comment"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "id": "bartender",
+      "character": "bartender",
+      "at": [
+        1.7,
+        0,
+        1.2
+      ],
+      "facing": 136,
+      "_facing10": "Fix pass 10 (judge 9e C.4): authored 4 degrees off the Doorway lens (was 22), so he faces the arriving player before the arrival turn runs.",
+      "dialogue": "npc_bartender",
+      "positions": [
+        "entrance",
+        "counter"
+      ],
+      "_note": "Round 2: 0.6 m along the back bar from his old mark, so SmarterChild and he read as two people from the door and he stands within 4.5 m of the counter stop."
+    },
+    {
+      "id": "regular",
+      "character": "bar_regular",
+      "_note": "2026-11-21 judge round 6: he says he has been in this booth since lunch but stood in the aisle. Seated on the empty bench of the centre booth (seat x -5.84..-7.0), across the table from patron_nox and patron_mintie.",
+      "at": [
+        -5.2,
+        0,
+        -2.3
+      ],
+      "facing": 77,
+      "dialogue": "npc_bar_regular",
+      "positions": [
+        "booths"
+      ],
+      "_at8": "2026-11-22 judge round 8: in profile at the Booths stop (face 102 degrees). He sits at the aisle end of the bench, turned toward the room and the Booths stop.",
+      "_at10": "Fix pass 10 (judge 9e blocker): seated turned toward the room, his thighs passed through the booth's wooden end panel (x -5.7). The benches face along z, so a properly seated body is always in profile from the Booths stop; he now stands in the aisle at the open end of his booth, 0.25 m clear of the end panel, and turns to the player on arrival."
+    },
+    {
+      "id": "smarter_child",
+      "character": "smarter_child",
+      "dialogue": "npc_smarterchild",
+      "_note": "[N6c] Lines are Skye's (dialogue/npc_smarterchild.json). 2026-11-21 judge round 6: a retired patron who asks for refills stood behind the bar on the staff side. He now sits on the customer side, on the bar stool measured at (1.53, -1.03), seat top 0.57; a sitting Bitty's thighs are 0.20 m above its origin, so y 0.37. Half turned from the counter toward the room.",
+      "at": [
+        1.53,
+        0.37,
+        -1.03
+      ],
+      "facing": 205,
+      "_facing10": "Fix pass 10 (judge 9e C.4: side-on at the Bar counter stop, where he is talked to). Turned on the stool 34 degrees off the Bar counter lens; from the Doorway he is now in profile at the right, so he no longer competes with the bartender.",
+      "_facing9": "Fix pass 9 (judge 8e C.1: from the Doorway his back filled the centre-right of the arrival frame). He turns on the stool to face the room, three-quarter to both the Doorway (70 degrees) and the Bar counter (65 degrees), where he is talked to.",
+      "pose": "sit",
+      "talkMarkerHeight": 0.8,
+      "positions": [
+        "counter"
+      ]
+    },
+    {
+      "id": "patron_nox",
+      "character": "bar_patron_nox",
+      "_note": "[N6e] Ambient patron (existing Bitty civilian body). No lines, not clickable. Round 2: spread along the back booth bench, 0.95 m from patron_mintie.",
+      "at": [
+        -7.35,
+        0.05,
+        -4
+      ],
+      "facing": 0,
+      "pose": "sit",
+      "positions": [
+        "booths"
+      ]
+    },
+    {
+      "id": "patron_mintie",
+      "character": "bar_patron_mintie",
+      "_note": "[N6e] Ambient patron (existing Bitty civilian body). No lines, not clickable. Judge round 3: at the aisle end of the back booth bench (seat measured from x -5.84 to -7.0), 1.3 m from patron_nox, so their heads no longer overlap from the Booths stop.",
+      "at": [
+        -6.05,
+        0.069,
+        -4
+      ],
+      "facing": 0,
+      "pose": "sit",
+      "positions": [
+        "booths"
+      ]
+    },
+    {
+      "id": "patron_sunny",
+      "character": "bar_patron_sunny",
+      "_note": "[N6e] Ambient patron (existing Bitty civilian body). No lines, not clickable. Round 2: alone on this bench (patron_pip moved to a bar stool).",
+      "at": [
+        -7,
+        0.063,
+        -1.45
+      ],
+      "facing": 0,
+      "pose": "sit",
+      "positions": [
+        "booths"
+      ]
+    },
+    {
+      "id": "patron_lavi",
+      "character": "bar_patron_lavi",
+      "_note": "[N6e] Ambient patron (existing Bitty civilian body). No lines, not clickable. Round 2: alone on the front booth bench (patron_dusk moved to the floor table), no longer merged.",
+      "at": [
+        -7.4,
+        0.05,
+        0.15
+      ],
+      "facing": 180,
+      "pose": "sit",
+      "positions": [
+        "booths"
+      ]
+    },
+    {
+      "id": "patron_skyline",
+      "character": "bar_patron_skyline",
+      "_note": "[N6e] Ambient patron (existing Bitty civilian body). No lines, not clickable.",
+      "at": [
+        -4.6,
+        0.05,
+        -6.5
+      ],
+      "facing": 0,
+      "pose": "sit",
+      "positions": [
+        "booths"
+      ]
+    },
+    {
+      "id": "patron_bitty",
+      "character": "bar_patron_bitty",
+      "_note": "[N6e] Ambient patron (existing Bitty civilian body). No lines, not clickable. 2026-11-21 judge round 6 (blocker): sunk into its bar stool in the middle of the Doorway view, 0.19 m forward of the seat with its thighs 0.16 m below the seat top. Moved to the TV-wall ledge stool measured at (6.89, -0.55), seat top 0.57, y 0.37 so the thighs rest on the seat, turned toward the bar TV.",
+      "at": [
+        6.89,
+        0.37,
+        -0.55
+      ],
+      "facing": 35,
+      "pose": "sit",
+      "positions": [
+        "entrance",
+        "counter"
+      ]
+    },
+    {
+      "id": "patron_dusk",
+      "character": "bar_patron_dusk",
+      "_note": "[N6e] Ambient patron (existing Bitty civilian body). No lines, not clickable. Round 2: in the empty chair across the floor table from patron_skyline.",
+      "at": [
+        -2.5,
+        0.031,
+        -4.1
+      ],
+      "facing": -90,
+      "pose": "sit",
+      "positions": [
+        "booths"
+      ]
+    }
+  ],
+  "onFirstEnter": [
+    {
+      "do": "narrate",
+      "line": "bar_arrive",
+      "when": {
+        "not": {
+          "visited": "bar-street"
+        }
+      }
+    },
+    {
+      "do": "dialogue",
+      "tree": "npc_bartender",
+      "npc": "bartender",
+      "greeting": true
+    }
+  ],
+  "outlines": "assets/outlines/bar.glb",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave building"
+  },
+  "windowView": {
+    "street": "bar-street",
+    "rotation": 169.56,
+    "panes": "assets/props/bar-window-panes.glb"
+  }
+}

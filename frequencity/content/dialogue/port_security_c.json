@@ -1,0 +1,39 @@
+{
+  "_note": "Ship pass C (2026-11-20): Port Security line, flavour only (no clues).",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "port_security_c#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "staff_portsecurity_c",
+      "text": "Quay patrol. The deliveries come in across the far quay, and I check every seal before it rolls inside.",
+      "_note": "[CANDIDATE] Round 7 (judge 7a): was “Waterfront patrol. The deliveries come in by water…”; no water is in view at this stop, only the rail, paving and the far quay.",
+      "choices": [
+        {
+          "text": "Thanks.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "staff_portsecurity_c",
+      "text": "Quiet on the quay today. Quiet is how I like it.",
+      "_note": "[CANDIDATE] Round 7 (judge 7a): was “Quiet tide today.”; no water is in view at this stop.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "_note": "Repeat visits rotate again/again2/again3 through the talk:dev flag. The renders topic (item 49) makes Voidworks the stop between the activity log and the tower's access log. The rival-publisher theory is a joke only; since round 7 it files no evidence (judge N.7).",
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "nodes": {
+    "a": {
+      "speaker": "dev",
+      "text": "Careful, half these cabinets are prototypes. The other half are older prototypes.",
+      "next": "menu"
+    },
+    "again": {
+      "speaker": "dev",
+      "text": "Back? Cabinet three still doesn’t do anything. I checked. Twice.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:dev",
+          "value": 2
+        }
+      ],
+      "next": "more"
+    },
+    "again2": {
+      "speaker": "dev",
+      "text": "If you beat my score on anything, don’t tell me. I’ll have to patch it.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:dev",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "again3": {
+      "speaker": "dev",
+      "text": "Without Skye, nobody’s playtesting. We’re just... playing. It feels illegal.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:dev",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "n_dev_skye",
+          "text": "Have you seen Skye?",
+          "next": "skye",
+          "when": {
+            "all": [
+              {
+                "flag": "briefed"
+              },
+              {
+                "not": {
+                  "seen": "npc_dev#skye"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "n_dev_renders",
+          "text": "Skye’s latest song renders went to Savage Cat Productions, not here. Any idea why?",
+          "_note": "[CANDIDATE] Items 85, 86: was “…went to Frequency Tower, not here.” (E2 now names Savage Cat Productions). Round 7: “latest renders” became “latest song renders” to match E2.",
+          "next": "renders",
+          "when": {
+            "all": [
+              {
+                "evidence": "e2_transfer"
+              },
+              {
+                "not": {
+                  "seen": "npc_dev#renders"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "n_dev_build",
+          "text": "What’s she building here?",
+          "next": "build",
+          "when": {
+            "not": {
+              "seen": "npc_dev#build"
+            }
+          }
+        },
+        {
+          "id": "n_dev_play",
+          "text": "What do you play around here?",
+          "next": "play",
+          "when": {
+            "not": {
+              "seen": "npc_dev#play"
+            }
+          }
+        },
+        {
+          "id": "n_dev_bye",
+          "text": "Just looking.",
+          "next": "end"
+        }
+      ]
+    },
+    "skye": {
+      "speaker": "dev",
+      "text": "A rival publisher poached her. Classic industry move. One day you’re here, the next you’re “pursuing new opportunities.”",
+      "next": "proof"
+    },
+    "proof": {
+      "speaker": "dev",
+      "text": "Proof? Their logo changed last week. Nobody changes a logo unless they’re hiding something. Or rebranding. Which is hiding something.",
+      "_note": "[CANDIDATE] Round 7 (judge N.7): the rival-publisher joke no longer files vw_rival; a joke is not evidence. The vw_rival card stays in evidence.json, unused.",
+      "end": true
+    },
+    "renders": {
+      "speaker": "dev",
+      "text": "Every batch of her song renders has landed here. Every single one. Then this one goes to Savage Cat Productions instead.",
+      "_note": "[CANDIDATE] Items 85, 86: was “Then this one goes to Frequency Tower instead.” Round 7 (judge 7f): cut “She’s never sent anything there.”, which contradicted the studio (her discography is there and the engineer says she was in this week).",
+      "next": "renders2"
+    },
+    "renders2": {
+      "speaker": "dev",
+      "text": "Somebody in that tower must have signed for it. The tower logs everyone who comes and goes. It’s how they catch people stealing snacks.",
+      "end": true
+    },
+    "build": {
+      "speaker": "dev",
+      "text": "Games. Lots of them. Take Great Generals: a whole kingdom on a 24-hour real-time clock. Give your orders, go to bed, and your officers carry them out overnight.",
+      "end": true
+    },
+    "play": {
+      "speaker": "dev",
+      "text": "Who’s the Smartest?, if you like trivia. Or Squad Dungeon, if you have an hour and opinions about ten classes.",
+      "end": true
+    },
+    "end": {
+      "speaker": "dev",
+      "text": "Don’t press the big red button on cabinet three. It doesn’t do anything. That’s the problem.",
+      "end": true
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "all": [
+              {
+                "flag": "briefed"
+              },
+              {
+                "not": {
+                  "seen": "npc_dev#skye"
+                }
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "evidence": "e2_transfer"
+              },
+              {
+                "not": {
+                  "seen": "npc_dev#renders"
+                }
+              }
+            ]
+          },
+          {
+            "not": {
+              "seen": "npc_dev#build"
+            }
+          },
+          {
+            "not": {
+              "seen": "npc_dev#play"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    }
+  },
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:dev",
+        "equals": 2
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "flag": "talk:dev",
+        "equals": 3
+      },
+      "node": "again3"
+    },
+    {
+      "when": {
+        "seen": "npc_dev#a"
+      },
+      "node": "again"
+    }
+  ]
+}

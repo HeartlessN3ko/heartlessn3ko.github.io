@@ -1,0 +1,178 @@
+{
+  "_note": "Terra: checks in on people. Her MEGA-BYTES theory is kept word for word (Skye likes it). The old 'taking a break / why is everyone looking at me' line is removed (item 45). Repeat visits rotate back/back2/back3 through the talk:terra flag.",
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:terra",
+        "equals": 2
+      },
+      "node": "back2"
+    },
+    {
+      "when": {
+        "flag": "talk:terra",
+        "equals": 3
+      },
+      "node": "back3"
+    },
+    {
+      "when": {
+        "seen": "agent_terra#a"
+      },
+      "node": "back"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "terra",
+      "text": "Detective. Before everyone else weighs in: is she okay? ...Sorry. You just got here. Of course you don’t know.",
+      "next": "menu"
+    },
+    "back": {
+      "speaker": "terra",
+      "text": "Oh, you’re back. Did anyone say anything useful?",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:terra",
+          "value": 2
+        }
+      ],
+      "next": "more"
+    },
+    "back2": {
+      "speaker": "terra",
+      "text": "Have you eaten? Rested? Sorry. Checking in is a habit. It’s most of my job.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:terra",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "back3": {
+      "speaker": "terra",
+      "text": "When you find her, don’t lead with the reports. Lead with “are you okay?” It works better.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:terra",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "not": {
+              "seen": "terra_theory"
+            }
+          },
+          {
+            "not": {
+              "seen": "terra_role"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "terra_theory",
+          "text": "What do you think happened to Skye?",
+          "next": "theory",
+          "when": {
+            "not": {
+              "seen": "terra_theory"
+            }
+          }
+        },
+        {
+          "id": "terra_role",
+          "text": "What do you do here?",
+          "next": "role",
+          "when": {
+            "not": {
+              "seen": "terra_role"
+            }
+          }
+        },
+        {
+          "text": "That’s all for now.",
+          "next": "end"
+        }
+      ]
+    },
+    "theory": {
+      "speaker": "terra",
+      "text": "I don’t want to say it out loud. ...Okay. What if one of her bytes hatched?",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "theory:terra"
+        },
+        {
+          "do": "if",
+          "when": {
+            "all": [
+              {
+                "flag": "theory:opus"
+              },
+              {
+                "flag": "theory:sonnet"
+              },
+              {
+                "flag": "theory:haiku"
+              },
+              {
+                "flag": "theory:grok"
+              },
+              {
+                "flag": "theory:terra"
+              },
+              {
+                "flag": "theory:sprocket"
+              }
+            ]
+          },
+          "then": [
+            {
+              "do": "giveEvidence",
+              "id": "slos_theories"
+            }
+          ]
+        }
+      ],
+      "next": "theory2"
+    },
+    "theory2": {
+      "speaker": "terra",
+      "text": "In MEGA-BYTES, a byte hatches on your phone. It needs feeding, and rest, and the lights turned down. She’d never leave one alone. She’d stay up all night keeping it warm.",
+      "end": true
+    },
+    "role": {
+      "speaker": "terra",
+      "text": "I check in on people. Somebody should. Mostly it’s asking whether they’re okay and then waiting for the real answer.",
+      "end": true
+    },
+    "end": {
+      "speaker": "terra",
+      "text": "Thank you. Please tell me if you hear anything. Anything at all.",
+      "end": true
+    }
+  }
+}

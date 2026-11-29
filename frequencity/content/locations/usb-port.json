@@ -1,0 +1,1127 @@
+{
+  "name": "USB Port Authority",
+  "castScale": 1.3,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: arrivals floor 1.96 (officer platform 1.984), passport counter top 3.24 (1.28 above the hall floor), lost-property shelf 3.24, baggage claim 1.91, kerb bench seat 2.315 (0.63 above the court), promenade rail 0.89 above the boardwalk. The counter came to the officer's chin; x1.3 brings the officer to 1.92 m and passengers to 1.5 to 1.69 m, the counter at 0.66 of their height.",
+  "subtitle": "Arrivals · Frequen City",
+  "mapName": "USB Port",
+  "mapPin": {
+    "x": 80,
+    "y": 66
+  },
+  "unlocked": true,
+  "models": [
+    {
+      "url": "assets/city/port-passenger.glb"
+    },
+    {
+      "url": "assets/props/port-pickup-doors.glb",
+      "slidingDoor": {
+        "left": "PickupLeft",
+        "right": "PickupRight",
+        "center": [
+          222,
+          2.9,
+          128.25
+        ],
+        "travel": 1.29
+      }
+    },
+    {
+      "url": "assets/city/port-station-fittings.glb"
+    },
+    {
+      "url": "assets/city/port-hall-kerb.glb",
+      "_note": "2026-11-18: stone kerb and column footings along the hall's street edge (tools/build-port-hall-kerb.py). The floor slab's edge is black in the floor light bake and showed as a strip under the door sill once the threshold stop went live."
+    },
+    {
+      "url": "assets/city/port-skyline.glb",
+      "_note": "Port sightlines include the source tower facades, window bands and opposite quay.",
+      "haze": {
+        "match": "range|mountain|landscape|hill|coping_far",
+        "_match": "2026-11-18: the packed skyline tiles carry the name of their first joined mesh (FC_Waterfront_North_coping_far_x,y), so the ranges inside them never matched and one stood pure black behind the terminal.",
+        "amount": 0.75,
+        "near": 150,
+        "far": 1400
+      }
+    },
+    {
+      "url": "assets/props/holo-cube.glb",
+      "_round8": "Fix round 8 (judge 8a: the cube sat beside the officer's head and he partly hid it). Moved 0.5 m further along the counter (screen right of him) so the tutorial's glowing cube stands clear.",
+      "position": [
+        207.15,
+        2.843,
+        177.95
+      ],
+      "scale": 1,
+      "highlightFor": "cube"
+    },
+    {
+      "url": "assets/props/port-entry-document.glb",
+      "position": [
+        209.72,
+        2.844,
+        177.82
+      ],
+      "rotationY": 9,
+      "when": {
+        "not": {
+          "any": [
+            {
+              "flag": "met_officer"
+            },
+            {
+              "flag": "port:paper"
+            }
+          ]
+        }
+      },
+      "highlightFor": "lostfound"
+    },
+    {
+      "url": "assets/city/port-waterfront.glb"
+    },
+    {
+      "url": "assets/city/port-lettering.glb"
+    },
+    {
+      "url": "assets/interiors/port-docket-rack.glb"
+    }
+  ],
+  "env": {
+    "fogNear": 560,
+    "fogFar": 3400,
+    "fill": 0.08,
+    "reflections": 0.28
+  },
+  "lamps": "assets/city/port.lamps.json",
+  "ambient": {
+    "pedestrians": 10,
+    "paths": [
+      [
+        [
+          182,
+          1.67,
+          123.5
+        ],
+        [
+          200,
+          1.67,
+          121
+        ],
+        [
+          207,
+          1.67,
+          121.5
+        ]
+      ],
+      [
+        [
+          186,
+          2.03,
+          160
+        ],
+        [
+          204,
+          2.03,
+          156
+        ]
+      ],
+      [
+        [
+          190,
+          1.67,
+          117
+        ],
+        [
+          205,
+          1.67,
+          116.5
+        ]
+      ],
+      [
+        [
+          188,
+          0.4,
+          75.6
+        ],
+        [
+          146,
+          0.4,
+          75.6
+        ]
+      ]
+    ],
+    "_paths": "Street paths stop ~7 m short of the threshold camera (214,3,118) so walkers never park in front of the doors.",
+    "lanes": [
+      [
+        -1.2,
+        0
+      ],
+      [
+        -1.2,
+        0.4
+      ],
+      [
+        0.4
+      ],
+      [
+        -0.4,
+        0.8
+      ]
+    ],
+    "_lanes": "Side offsets per path, raycast-checked every 0.5 m (three samples 0.3 m apart across each lane) against the loaded port. At least 1.2 m apart so two robots never overlap; lanes left of the line walk one way, the rest the other. Path 4 (ship pass 2026-11-20) is the waterfront promenade at the curb: lanes -0.4 and 0.8 (z 76.0 and 74.8) keep 0.5 m off the canal edge and 3.9 m from the Port Authority agents.",
+    "talkPositions": [
+      "curb",
+      "threshold"
+    ],
+    "greetings": [
+      "I’m early for the ferry. Watching the quay makes the wait easier.",
+      "Lost & Found is through there. They found my patience in a box once."
+    ],
+    "_greetings": "[CANDIDATE] Round 7 (judge 7a): was “The waterfront makes the wait easier.”; no water is in view at the curb stop.",
+    "_greetings10": "Fix 10A: “Keep your claim tag handy. I once followed the wrong case around the belt.” moved to the talkable passenger at the Drop-off stop (dialogue/port_pickup_passenger.json)."
+  },
+  "startPosition": "officer",
+  "music": "assets/audio/music/overworld-opening-theme.ogg",
+  "ambience": "assets/audio/music/port-airport-ambience-loop.ogg",
+  "positions": [
+    {
+      "id": "officer",
+      "label": "Arrivals · passport control",
+      "camera": {
+        "position": [
+          208.7,
+          3.16,
+          173.7
+        ],
+        "target": [
+          209.0,
+          3.03,
+          176.95
+        ],
+        "fov": 49,
+        "trackFrontage": true,
+        "portrait": {
+          "fov": 59
+        },
+        "_note": "2026-11-20 judge round 3: eye 1.07 and the officer at 2.8 m; the stop now stands 3.2 m back, clear of the rope stanchion, at 1.15 m. Judge round 7: with the per-location cast size the eye returns to the standard 1.25 (this stop and Lost & Found), the look lifted with it.",
+        "_fix10": "Fix 10A: aimed between the officer (7 degrees left) and the TRANSFER LOG board (right of him), now that he stands clear of the board."
+      },
+      "links": [
+        {
+          "to": "desk",
+          "label": "Lost & Found",
+          "dir": "left"
+        },
+        {
+          "to": "claim",
+          "label": "Baggage claim",
+          "dir": "back"
+        },
+        {
+          "to": "curb",
+          "label": "Quay overlook",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "desk",
+      "label": "Lost & Found",
+      "camera": {
+        "position": [
+          211.8,
+          3.16,
+          175.3
+        ],
+        "target": [
+          209.8,
+          2.93,
+          177.6
+        ],
+        "fov": 54,
+        "portrait": {
+          "target": [
+            209.37,
+            2.85,
+            177.06
+          ],
+          "fov": 74,
+          "_fix9": "Fix pass 9 (judge 8a: on phone the Port Officer was cut in half at the right edge). The phone look turns 3 degrees further toward him and widens 2 degrees, so he stands whole right of centre with the Bag services plaque and TRANSFER LOG still in frame.",
+          "_round6": "Judge round 6 (C.4, UX): on phone the talkable officer was 23 degrees off the 18.5-degree half view, so the stop showed no bitty. The look turns 12 degrees toward him: your entry document stays in frame left of centre and he stands whole at the right."
+        },
+        "_round5": "Judge round 5 (C.1): the stop now stands 1.6 m further east (the TRANSFER LOG hotspot stays inside 5.4 m) and looks along the lost-property end of the counter, so the printer and the Bag services / LOST PROPERTY plaques are centred and the TRANSFER LOG board is whole instead of cut at the right edge.",
+        "trackFrontage": true,
+        "_note": "Judge round 4 (C.1, U.7): Lost & Found looked at the same counter and officer as Arrivals. It now stands 2.2 m east, square to the lost-property end of the counter (the Bag services / LOST PROPERTY plaque, the docket rack and your entry document); the officer is just out of frame to the right (the tutorial turns you to him). Turned 6 degrees further from the officer (desktop: his body was half in at the right edge) and on phone toward him so the queueing passenger at the left edge drops out of frame instead of being cut."
+      },
+      "links": [
+        {
+          "to": "officer",
+          "label": "Arrivals",
+          "dir": "forward"
+        },
+        {
+          "to": "claim",
+          "label": "Baggage claim",
+          "dir": "back"
+        },
+        {
+          "to": "threshold",
+          "label": "Drop-off",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "claim",
+      "label": "Baggage claim",
+      "camera": {
+        "position": [
+          221.5,
+          3.16,
+          144.1
+        ],
+        "target": [
+          230.2,
+          3.0,
+          139.6
+        ],
+        "fov": 43,
+        "_round7": "Judge round 7 (A.8, U.7): at the agents' new size the near guard's head covered CLAIM on the 01 / BAGGAGE CLAIM board. The stop steps 1 m toward the carousel (eye 1.25 above the claim floor) so the board reads whole above the guards and the sign behind it is hidden.",
+        "portrait": {
+          "target": [
+            226.8,
+            3.3,
+            142.2
+          ],
+          "fov": 70,
+          "_round5": "Judge round 5: on phone the sign read GAGE CLAIM with its inspect icon on the edge; the portrait view turns onto the sign so 01 / BAGGAGE CLAIM reads whole."
+        }
+      },
+      "links": [
+        {
+          "to": "threshold",
+          "label": "Drop-off",
+          "dir": "left"
+        },
+        {
+          "to": "officer",
+          "label": "Arrivals",
+          "dir": "back"
+        },
+        {
+          "to": "desk",
+          "label": "Lost & Found",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "curb",
+      "label": "Quay overlook",
+      "_label": "[CANDIDATE] Round 7 (judge 7a): was “Waterfront overlook”; the view holds the rail, the paving and the far quay, but no water.",
+      "camera": {
+        "position": [
+          174.4,
+          1.65,
+          71.1
+        ],
+        "target": [
+          160.1,
+          0.6,
+          66.4
+        ],
+        "fov": 55,
+        "yawRange": 84,
+        "_note": "2026-11-20 judge round 3: eye 1.38; now 1.15 above the boardwalk (0.40).",
+        "_round7": "Judge round 7 (U.7, C.1): from 3.8 m back the quay edge hid the canal (its water is 2 m below the boardwalk). The stop now stands 1.4 m from the river guard, eye 1.25 above the boardwalk, and looks west along it: the canal and the far quay fill the right half, the manager and guard stand at the rail on the left.",
+        "portrait": {
+          "_round8": "Fix round 8 (judge 8a: on phone the talkable security_c was outside the frame). The phone look turns between the manager and security_c so both stand whole; the canal stays at the right edge.",
+          "target": [
+            166.4,
+            0.9,
+            71.2
+          ],
+          "fov": 75
+        }
+      },
+      "links": [
+        {
+          "to": "officer",
+          "label": "Arrivals",
+          "dir": "back"
+        },
+        {
+          "to": "threshold",
+          "label": "Drop-off",
+          "dir": "back"
+        }
+      ],
+      "_scenery": {
+        "day": "assets/city/port-river-day.jpg",
+        "late": "assets/city/port-river-late.jpg",
+        "lateHour": 15,
+        "surfaceDepth": "assets/city/street-depth/usb-port-curb.png"
+      },
+      "_scenery_note": "2026-11-20: photo stops are banned (AGENTS.md); the stop renders the live waterfront. Kept for reference only."
+    },
+    {
+      "id": "threshold",
+      "label": "Drop-off",
+      "camera": {
+        "position": [
+          222.5,
+          2.93,
+          123.5
+        ],
+        "target": [
+          214.0,
+          2.75,
+          114.0
+        ],
+        "_round6": "Judge round 6 (A.3, C.1): the hall's end column (x 217.3, part of one joined colonnade mesh, so it cannot be hidden alone) stood at the left edge with nothing attached, and the middle of the frame was empty paving. The look turns 11 degrees right: the column leaves the frame and the pickup under the ARRIVALS / DROP OFF canopy (a passenger hailing her ride, one waiting beside her) is centred, with the talking pair in the left third.",
+        "fov": 55,
+        "yawRange": 30,
+        "_round5": "Judge round 5 (C.1, A.1): the stop looked at the closed doors with nothing being picked up. It now stands outside the doors and looks out over the kerb lane: the ARRIVALS / DROP OFF canopy, the shelters and the road, with the waiting passengers in front.",
+        "_note": "2026-11-20 judge round 3: eye 1.35 and the Passenger point totem stood in front of the doors; the stop moves 1.6 m along the kerb so the totem stands clear to the right, eye 1.15 above the court paving (1.68). Waiting passengers are extras in src/data/tunables-crowd.js.",
+        "portrait": {
+          "target": [
+            214.0,
+            2.7,
+            118.2
+          ],
+          "fov": 80,
+          "_fix9": "Fix pass 9: on phone the talking passenger in front of the stop was cut by the left edge. The phone look turns 8 degrees left so the talking pair stands whole on the left and the ARRIVALS / DROP OFF canopy stays centred."
+        }
+      },
+      "links": [
+        {
+          "to": "claim",
+          "label": "Baggage claim",
+          "dir": "back"
+        },
+        {
+          "to": "officer",
+          "label": "Arrivals",
+          "dir": "left"
+        },
+        {
+          "to": "curb",
+          "label": "Quay overlook",
+          "dir": "forward"
+        }
+      ],
+      "_scenery_note": "2026-11-18: this stop (and the title backdrop) shows the live terminal. The 4096 px photograph was magnified about three times at this 33.9 degree lens and the PICKUP COURT sign was unreadable. Look range is 10 degrees so the dark far range to the left stays out of frame. Rename _scenery back to scenery to restore the photograph.",
+      "_scenery": {
+        "day": "assets/city/port-threshold-day.jpg",
+        "late": "assets/city/port-threshold-late.jpg",
+        "lateHour": 15,
+        "surfaceDepth": "assets/city/street-depth/usb-port-threshold.png"
+      },
+      "_label10": "Fix 10A (judge 9a U.7: the stop was called Pickup court but the only sign in frame reads ARRIVALS / DROP OFF): named for the sign you see."
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "cube",
+      "kind": "inspect",
+      "label": "Arrival cube",
+      "at": [
+        207.15,
+        3.09,
+        177.95
+      ],
+      "positions": [
+        "officer"
+      ],
+      "when": {
+        "flag": "pm:intro"
+      },
+      "action": {
+        "do": "dialogue",
+        "tree": "port_manager_cube"
+      }
+    },
+    {
+      "id": "board",
+      "kind": "inspect",
+      "label": "Claim 01 · arrivals record",
+      "at": [
+        228,
+        3.6,
+        140.25
+      ],
+      "positions": [
+        "claim"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "port_arrivals"
+        },
+        {
+          "do": "inspect",
+          "title": "Unclaimed Luggage",
+          "text": "An arrival was logged four hours before the detective's transfer. This one brought luggage. It's still waiting at baggage claim.",
+          "kicker": "Optional discovery",
+          "print": {
+            "style": "claim",
+            "lines": [
+              "PORT EXCHANGE — CLAIM 01",
+              "Four hours before your arrival",
+              "Luggage uncollected",
+              "Name withheld"
+            ]
+          }
+        }
+      ],
+      "doneWhen": {
+        "discovered": "port_arrivals"
+      },
+      "reach": 8,
+      "_reach": "2026-11-20 judge round 3: the claim sign is read from the claim stop (7.6 m), deliberately beyond the 5.5 m indoor reach.",
+      "_at": "2026-11-20 judge round 3: the marker sat on the A of BAGGAGE; it now hangs just under the sign board (bottom edge y 3.65), clear of the lettering."
+    },
+    {
+      "id": "lostfound",
+      "kind": "inspect",
+      "label": "Your entry document",
+      "at": [
+        209.72,
+        2.88,
+        177.82
+      ],
+      "positions": [
+        "desk"
+      ],
+      "action": [
+        {
+          "do": "inspect",
+          "kicker": "Passport control",
+          "title": "Your entry document",
+          "text": "Your copy of the missing-user report is clipped to the stamped entry form. Skye’s last message mentioned a new game.",
+          "confirm": "Collect document",
+          "evidence": "missing_report"
+        },
+        {
+          "do": "setFlag",
+          "flag": "port:paper"
+        }
+      ],
+      "when": {
+        "not": {
+          "any": [
+            {
+              "flag": "met_officer"
+            },
+            {
+              "flag": "port:paper"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "transfer",
+      "kind": "inspect",
+      "label": "Transfer record · desk terminal",
+      "at": [
+        205.4,
+        3.43,
+        178.36
+      ],
+      "positions": [
+        "officer",
+        "desk"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "port_transfer"
+        },
+        {
+          "do": "inspect",
+          "title": "Transfer Terminal",
+          "text": "Visitor packets download here. Most arrivals are data. Humans are considerably less common.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "port_transfer"
+      },
+      "_positions": "Judge round 4: the TRANSFER LOG board is the Arrivals stop's subject, so its record is offered there too (the new Lost & Found view leaves most of it out of frame).",
+      "_at": "Judge round 4: on the empty bottom band of the board under the title (the marker sat on the G of LOG).",
+      "_fix10": "Fix 10A (judge 9a U.6: from Lost & Found the magnifier sat on the officer's visor, on phone on his face): on the board's lower-right corner, clear of the officer from both stops."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "manager",
+      "character": "port_manager",
+      "at": [
+        170.7,
+        0.4,
+        70.55
+      ],
+      "facing": 38,
+      "dialogue": "port_outside",
+      "positions": [
+        "curb"
+      ],
+      "floorContact": true
+    },
+    {
+      "id": "officer",
+      "character": "port_officer",
+      "at": [
+        209.5,
+        1.984,
+        176.92
+      ],
+      "facing": 170,
+      "dialogue": "port_officer",
+      "positions": [
+        "officer",
+        "desk"
+      ],
+      "floorContact": true,
+      "talkMarkerHeight": 0.6,
+      "_fix10": "Fix 10A (judge 9a C.1: from Arrivals his head hid TRANSFER, the title of the TRANSFER LOG board (x 205.14..208.94), the transfer hotspot's subject). 0.9 m along the counter, so the whole board stands clear right of him; from Lost & Found the board's right end, where its marker now sits, stays clear too."
+    },
+    {
+      "id": "arr_queue_a",
+      "character": "port_traveller_lavi",
+      "_cast9": "Judge round 8: was the bar's mintie patron; now a Port-only traveller body so the Port extras are not the bar and boutique cast.",
+      "at": [
+        211,
+        1.96,
+        178.75
+      ],
+      "facing": 46,
+      "pose": "explain",
+      "floorContact": true,
+      "_note": "Judge round 4 (Ch.5, A.1): an arrival past the end of passport control talking with the waiting pip extra (the left third of the Arrivals frame was bare floor). No lines, no marker."
+    },
+    {
+      "id": "security_a",
+      "character": "staff_portsecurity_a",
+      "at": [
+        225.91,
+        1.91,
+        142.77
+      ],
+      "facing": -60.6,
+      "positions": [
+        "claim"
+      ],
+      "floorContact": true,
+      "dialogue": "port_security_a",
+      "pose": "explain"
+    },
+    {
+      "id": "security_b",
+      "character": "staff_portsecurity_b",
+      "at": [
+        227.6,
+        1.91,
+        143.2
+      ],
+      "facing": -66,
+      "positions": [
+        "claim"
+      ],
+      "floorContact": true,
+      "dialogue": "port_security_b",
+      "pose": "talk",
+      "_round5": "Judge round 5 (Ch.1): turned to the passenger asking about a bag (claim_pass_a) and talking, three-quarter to the stop, so the two guards no longer share one pose and facing.",
+      "_round6": "Judge round 6 (C.4): a talkable has to face the player at the stop; turned from -21 (51 degrees off the stop) to -66, 6 degrees off the stop with the passenger at his shoulder.",
+      "_note": "Judge round 4 (Ch.1): security_a and security_b stood shoulder to shoulder at 4.5 m like twins; b now stands 1.5 m further back by the carousel (5.9 m), a different distance and pose from a."
+    },
+    {
+      "id": "claim_pass_a",
+      "character": "port_traveller_nox",
+      "_cast9": "Judge round 8: was the boutique's moss shopper; now a Port-only traveller.",
+      "at": [
+        227.88,
+        1.91,
+        144.4
+      ],
+      "facing": -167,
+      "pose": "explain",
+      "floorContact": true,
+      "_note": "Judge round 4 (A.1): a passenger asking security_b about a bag, filling the bare right of the Baggage claim frame at 5.4 m (a pair at 4 m filled the frame and hid the trolleys). No lines, no marker."
+    },
+    {
+      "id": "pickup_pass",
+      "character": "port_traveller_sunny",
+      "_cast9": "Judge round 8: was the boutique's pip shopper; now a Port-only traveller.",
+      "at": [
+        219.1,
+        1.68,
+        121.5
+      ],
+      "facing": -54,
+      "pose": "talk",
+      "floorContact": true,
+      "_round5": "Judge round 5: Pickup court now looks out over the kerb lane, so this passenger and lavi (tunables-crowd.js) talk face to face in front of the stop, and mintie hails a ride at the kerb with peachy waiting beside her.",
+      "_note": "Judge round 4 (C.1, A.1): Pickup court had nobody being picked up. With the court extras (src/data/tunables-crowd.js) one passenger hails a ride toward the street, one waits beside her and a pair talks outside the doors. No lines, no marker.",
+      "dialogue": "port_pickup_passenger",
+      "positions": [
+        "threshold"
+      ],
+      "_fix10": "Fix 10A (judge 9a: the stop had no talkable and no hotspot): talkable from the Drop-off stop (3.9 m) with a greetings-pool line, moved out of the pool."
+    },
+    {
+      "id": "security_c",
+      "character": "staff_portsecurity_c",
+      "at": [
+        170.0,
+        0.4,
+        71.9
+      ],
+      "facing": 120,
+      "_round7": "Judge round 7: from the new Quay overlook stop (east of the pair, looking west) the guard stood straight behind the manager; he now stands inland of him, three-quarters between the manager and you.",
+      "positions": [
+        "curb"
+      ],
+      "floorContact": true,
+      "dialogue": "port_security_c",
+      "pose": "talk",
+      "_round5": "Judge round 5 (Ch.1): the manager and this guard stood side by side in the same pose like twins. The guard now stands a step back and to the manager's left, turned three-quarters to him and talking; the manager (no pose) still turns to greet you."
+    }
+  ],
+  "onEnter": [
+    {
+      "do": "dialogue",
+      "tree": "port_manager",
+      "npc": "officer",
+      "when": {
+        "not": {
+          "flag": "pm:intro"
+        }
+      }
+    }
+  ],
+  "tutorial": [
+    {
+      "id": "look",
+      "text": "Turn toward the glowing cube on the officer’s counter. Drag or use the arrow keys.",
+      "textTouch": "Drag to look along the counter for the glowing cube.",
+      "done": "tutorial:looked",
+      "when": {
+        "flag": "pm:intro"
+      },
+      "route": [],
+      "focusMarker": "cube"
+    },
+    {
+      "id": "zoom",
+      "text": "Zoom in on the arrival cube at the counter. Pinch or use the scroll wheel.",
+      "done": "tutorial:zoomed",
+      "when": {
+        "flag": "pm:intro"
+      },
+      "route": [],
+      "textTouch": "Pinch to zoom in on the arrival cube.",
+      "allow": [
+        "tutorial:looked"
+      ],
+      "focusMarker": "cube"
+    },
+    {
+      "id": "inspect",
+      "text": "Tap the cube when you’re ready to read your assignment.",
+      "done": "interact",
+      "when": {
+        "flag": "pm:intro"
+      },
+      "route": [],
+      "marker": "cube",
+      "allow": [
+        "tutorial:looked",
+        "tutorial:zoomed"
+      ],
+      "focusMarker": "cube"
+    },
+    {
+      "id": "move",
+      "text": "The buttons at the bottom move you around this location. Choose Lost & Found to collect your papers.",
+      "done": "position:changed",
+      "when": {
+        "flag": "pm:checked"
+      },
+      "route": [
+        "desk"
+      ],
+      "doneTo": "desk"
+    },
+    {
+      "id": "talk",
+      "text": "An outline and a magnifying glass mark things you can inspect. Select the entry document on the counter to see what it tells you.",
+      "done": "interact",
+      "when": {
+        "all": [
+          {
+            "flag": "pm:checked"
+          },
+          {
+            "not": {
+              "flag": "met_officer"
+            }
+          }
+        ]
+      },
+      "route": [],
+      "marker": "lostfound"
+    },
+    {
+      "id": "report-back",
+      "text": "The speech bubble marks someone you can talk to. Turn to the officer beside the counter and select him to show your papers.",
+      "done": "interact",
+      "marker": "npc:officer",
+      "when": {
+        "flag": "port:paper"
+      },
+      "allow": [
+        "tutorial:looked"
+      ],
+      "focusSpeaker": "officer"
+    },
+    {
+      "id": "file",
+      "text": "Open the highlighted Case file. It keeps your report and your next lead together.",
+      "done": "casefile:opened",
+      "when": {
+        "flag": "unlocked:police"
+      }
+    },
+    {
+      "id": "case-board",
+      "text": "Open the highlighted Board to see your first evidence card. Later you’ll join related clues with red string.",
+      "done": "board:opened",
+      "when": {
+        "flag": "unlocked:police"
+      }
+    },
+    {
+      "id": "map",
+      "text": "Open Map to see your next lead: Police. You can go now, or close the map and explore. At Baggage, inspect the record for an optional discovery.",
+      "done": "map:opened",
+      "when": {
+        "flag": "unlocked:police"
+      }
+    }
+  ],
+  "_measure": "Ground heights measured by raycast in the browser: street/curb y 1.67, arrivals hall floor y 2.03.",
+  "lights": "assets/city/port.lights.json",
+  "_lights": "The port's own Blender lights (export_city_region.py). Terminal lighting and hall pendants stay on; lanterns come on at dusk.",
+  "_eye": "Cameras sit at Bitty eye height: ground + 1.15 m (robots are ~1.3 m tall). Ground by raycast: street y 1.67, hall floor y 1.88-1.95.",
+  "_tutorial": "The officer checks the download before look, zoom, cube inspection, the counter and the map. Optional waterfront and baggage visits open afterward.",
+  "screens": [
+    {
+      "id": "arrivals",
+      "_note": "Live body transfer log on the passport-control terminal. The carousel keeps the passenger arrival record.",
+      "style": "board",
+      "at": [
+        207.035,
+        3.68,
+        178.38
+      ],
+      "yaw": 180,
+      "size": [
+        3.8,
+        0.6
+      ],
+      "title": "TRANSFER LOG",
+      "subtitle": "Arrivals desk",
+      "columns": [
+        1,
+        2.65,
+        1.8
+      ],
+      "rowsVisible": 2,
+      "pageSeconds": 6,
+      "rows": [
+        [
+          "10:02",
+          "Human arrival",
+          "VERIFIED"
+        ],
+        [
+          "CASE",
+          "Missing user",
+          "ASSIGNED"
+        ]
+      ],
+      "highlightFor": "transfer",
+      "station": {
+        "palette": "port",
+        "service": "USB PORT AUTHORITY  /  PASSPORT CONTROL",
+        "status": "",
+        "wide": true
+      },
+      "_station": "Judge round 4 (A.3, A.8): the PASSPORT CONTROL footer sat under the officer's head and showed as 'NTROL' / 'PAS SP'; it moves into the header above him and the footer is empty."
+    },
+    {
+      "id": "checkin-1",
+      "at": [
+        193,
+        3.68,
+        178.439
+      ],
+      "size": [
+        3.8,
+        0.6
+      ],
+      "yaw": 180,
+      "station": {
+        "palette": "port",
+        "service": "USB PORT AUTHORITY",
+        "status": "PASSENGER SERVICES",
+        "wide": true
+      },
+      "title": "Passenger check-in",
+      "rows": [
+        [
+          "Documents",
+          "Identity packet"
+        ],
+        [
+          "Next stop",
+          "Passport control"
+        ]
+      ]
+    },
+    {
+      "id": "checkin-2",
+      "at": [
+        200,
+        3.68,
+        178.439
+      ],
+      "size": [
+        3.8,
+        0.6
+      ],
+      "yaw": 180,
+      "station": {
+        "palette": "port",
+        "service": "USB PORT AUTHORITY",
+        "status": "PASSENGER SERVICES",
+        "wide": true
+      },
+      "title": "Transfer desk",
+      "rows": [
+        [
+          "Arrivals",
+          "Body transfers"
+        ],
+        [
+          "Baggage",
+          "Claim carousel"
+        ]
+      ]
+    },
+    {
+      "id": "dispatch-1",
+      "at": [
+        287.15,
+        3.62,
+        101.321
+      ],
+      "size": [
+        1.38,
+        0.65
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "port",
+        "service": "USB PORT AUTHORITY",
+        "status": "PORT OPERATIONS"
+      },
+      "title": "Dispatch log",
+      "rows": [
+        [
+          "Origin",
+          "Passenger terminal"
+        ],
+        [
+          "Desk",
+          "Transfer control"
+        ]
+      ]
+    },
+    {
+      "id": "dispatch-2",
+      "at": [
+        288.8,
+        3.62,
+        101.321
+      ],
+      "size": [
+        1.38,
+        0.65
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "port",
+        "service": "USB PORT AUTHORITY",
+        "status": "PORT OPERATIONS"
+      },
+      "title": "Baggage routing",
+      "rows": [
+        [
+          "Incoming",
+          "Claim carousel"
+        ],
+        [
+          "Exceptions",
+          "Lost property"
+        ]
+      ]
+    },
+    {
+      "id": "ticket-desk-1",
+      "at": [
+        117.75,
+        1.861,
+        170.1
+      ],
+      "size": [
+        0.447,
+        0.3
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "port",
+        "service": "USB PORT  /  TICKETS",
+        "status": "PASSENGER SERVICES"
+      },
+      "title": "Ticket desk",
+      "rows": [
+        [
+          "Travel",
+          "Passenger ticket"
+        ],
+        [
+          "Changes",
+          "Ask at counter"
+        ]
+      ]
+    },
+    {
+      "id": "ticket-desk-2",
+      "at": [
+        120.25,
+        1.861,
+        170.1
+      ],
+      "size": [
+        0.447,
+        0.3
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "port",
+        "service": "USB PORT  /  TICKETS",
+        "status": "PASSENGER SERVICES"
+      },
+      "title": "Ticket desk",
+      "rows": [
+        [
+          "Travel",
+          "Passenger ticket"
+        ],
+        [
+          "Changes",
+          "Ask at counter"
+        ]
+      ]
+    },
+    {
+      "id": "ticket-desk-3",
+      "at": [
+        117.75,
+        1.861,
+        151.8
+      ],
+      "size": [
+        0.447,
+        0.3
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "port",
+        "service": "USB PORT  /  TICKETS",
+        "status": "PASSENGER SERVICES"
+      },
+      "title": "Ticket desk",
+      "rows": [
+        [
+          "Travel",
+          "Passenger ticket"
+        ],
+        [
+          "Changes",
+          "Ask at counter"
+        ]
+      ]
+    },
+    {
+      "id": "ticket-desk-4",
+      "at": [
+        120.25,
+        1.861,
+        151.8
+      ],
+      "size": [
+        0.447,
+        0.3
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "port",
+        "service": "USB PORT  /  TICKETS",
+        "status": "PASSENGER SERVICES"
+      },
+      "title": "Ticket desk",
+      "rows": [
+        [
+          "Travel",
+          "Passenger ticket"
+        ],
+        [
+          "Changes",
+          "Ask at counter"
+        ]
+      ]
+    },
+    {
+      "id": "payment",
+      "at": [
+        243.5,
+        3.06,
+        177.114
+      ],
+      "size": [
+        0.296,
+        0.175
+      ],
+      "yaw": 180,
+      "station": {
+        "palette": "port",
+        "service": "USB PORT",
+        "status": "COUNTER READER"
+      },
+      "title": "Payment",
+      "rows": [
+        [
+          "Tap card",
+          "When ready"
+        ]
+      ]
+    }
+  ],
+  "_screens": "Passenger-facing station signage comes from the source fonts. Only the arrivals desk has a live timetable.",
+  "outlines": "assets/outlines/usb-port.glb"
+}

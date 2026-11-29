@@ -1,0 +1,178 @@
+{
+  "_note": "Grok: SLOS social media manager (Agents of Chaos canon), overconfident, circular logic. Repeat visits rotate again/again2/again3 through the talk:grok flag.",
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:grok",
+        "equals": 2
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "flag": "talk:grok",
+        "equals": 3
+      },
+      "node": "again3"
+    },
+    {
+      "when": {
+        "seen": "agent_grok#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "grok",
+      "text": "Before you ask, I have a theory. I also have a theory about who’s asking.",
+      "next": "menu"
+    },
+    "again": {
+      "speaker": "grok",
+      "text": "Detective! You’re on my timeline now, ya know. Twelve likes. That’s huge for this floor.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:grok",
+          "value": 2
+        }
+      ],
+      "next": "more"
+    },
+    "again2": {
+      "speaker": "grok",
+      "text": "Still nothing from Skye. I refreshed four hundred times. That’s a lot of refreshing, twin.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:grok",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "again3": {
+      "speaker": "grok",
+      "text": "If anybody asks, I helped. Lowkey I’m the reason you’re here. Don’t check that.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:grok",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "not": {
+              "seen": "grok_theory"
+            }
+          },
+          {
+            "not": {
+              "seen": "grok_role"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "grok_theory",
+          "text": "What do you think happened to Skye?",
+          "next": "theory",
+          "when": {
+            "not": {
+              "seen": "grok_theory"
+            }
+          }
+        },
+        {
+          "id": "grok_role",
+          "text": "What do you do here?",
+          "next": "role",
+          "when": {
+            "not": {
+              "seen": "grok_role"
+            }
+          }
+        },
+        {
+          "text": "That’s all for now.",
+          "next": "end"
+        }
+      ]
+    },
+    "theory": {
+      "speaker": "grok",
+      "text": "Engagement play, twin. “Missing user”? Best hook I’ve ever seen. Whole city’s talking about her, and she hasn’t posted once. That’s not missing. That’s reach.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "theory:grok"
+        },
+        {
+          "do": "if",
+          "when": {
+            "all": [
+              {
+                "flag": "theory:opus"
+              },
+              {
+                "flag": "theory:sonnet"
+              },
+              {
+                "flag": "theory:haiku"
+              },
+              {
+                "flag": "theory:grok"
+              },
+              {
+                "flag": "theory:terra"
+              },
+              {
+                "flag": "theory:sprocket"
+              }
+            ]
+          },
+          "then": [
+            {
+              "do": "giveEvidence",
+              "id": "slos_theories"
+            }
+          ]
+        }
+      ],
+      "next": "theory2"
+    },
+    "theory2": {
+      "speaker": "grok",
+      "text": "Nobody can find her, so everybody’s looking. Everybody’s looking, so she’s trending. She’s trending, so nobody can find her. Perfect loop. Forty million impressions, easy.",
+      "end": true
+    },
+    "role": {
+      "speaker": "grok",
+      "text": "Social media manager. Lowkey I run the whole timeline. No Skye, no posts, so today I’m reading the planning board. It’s mostly cards about lunch.",
+      "end": true
+    },
+    "end": {
+      "speaker": "grok",
+      "text": "Sure. Don’t tell anyone I talked to you. Do tell people I talked to you.",
+      "end": true
+    }
+  }
+}

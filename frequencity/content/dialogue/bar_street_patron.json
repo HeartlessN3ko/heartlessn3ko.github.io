@@ -1,0 +1,38 @@
+{
+  "_note": "Pre-round-9 (fix 9A): the patron on the patio ramp. Line moved out of the bar-street greetings pool (flavour only, no clues).",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "bar_street_patron#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "bar_street_peachy",
+      "text": "My shift ended an hour ago. I'm spending the difference on the patio.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    },
+    "again": {
+      "speaker": "bar_street_peachy",
+      "text": "I come by when the light hits the brass on the rail.",
+      "_note": "Fix pass 10 (judge 9c N.5): approved bar-street greetings-pool line, moved out of the pool so it is heard once.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_note": "Haiku: fast, lowercase, urgent about missing specifics (Agents of Chaos canon). Repeat visits rotate again/again2/again3 through the talk:haiku flag.",
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:haiku",
+        "equals": 2
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "flag": "talk:haiku",
+        "equals": 3
+      },
+      "node": "again3"
+    },
+    {
+      "when": {
+        "seen": "agent_haiku#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "haiku",
+      "text": "oh hey. detective. you’re here for the skye thing, right? i have thoughts.",
+      "next": "menu"
+    },
+    "again": {
+      "speaker": "haiku",
+      "text": "back already? that was fast. i respect fast.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:haiku",
+          "value": 2
+        }
+      ],
+      "next": "more"
+    },
+    "again2": {
+      "speaker": "haiku",
+      "text": "still nothing from skye. i check every second. that’s a lot of seconds.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:haiku",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "again3": {
+      "speaker": "haiku",
+      "text": "news? no? ok. refreshing. bye. wait. hi. bye.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:haiku",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "not": {
+              "seen": "haiku_theory"
+            }
+          },
+          {
+            "not": {
+              "seen": "haiku_role"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "haiku_theory",
+          "text": "What do you think happened to Skye?",
+          "next": "theory",
+          "when": {
+            "not": {
+              "seen": "haiku_theory"
+            }
+          }
+        },
+        {
+          "id": "haiku_role",
+          "text": "What do you do here?",
+          "next": "role",
+          "when": {
+            "not": {
+              "seen": "haiku_role"
+            }
+          }
+        },
+        {
+          "text": "That’s all for now.",
+          "next": "end"
+        }
+      ]
+    },
+    "theory": {
+      "speaker": "haiku",
+      "text": "ok so. “find skye” is not a spec. find her where? by when? the report says she’s been gone “a long time.” who wrote that. ...oh no. i wrote that.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "theory:haiku"
+        },
+        {
+          "do": "if",
+          "when": {
+            "all": [
+              {
+                "flag": "theory:opus"
+              },
+              {
+                "flag": "theory:sonnet"
+              },
+              {
+                "flag": "theory:haiku"
+              },
+              {
+                "flag": "theory:grok"
+              },
+              {
+                "flag": "theory:terra"
+              },
+              {
+                "flag": "theory:sprocket"
+              }
+            ]
+          },
+          "then": [
+            {
+              "do": "giveEvidence",
+              "id": "slos_theories"
+            }
+          ]
+        }
+      ],
+      "next": "theory2"
+    },
+    "theory2": {
+      "speaker": "haiku",
+      "text": "anyway i searched every folder i can reach. twice. in four seconds. she’s not in any of them, so she’s somewhere slow. like outside. ugh. outside.",
+      "end": true
+    },
+    "role": {
+      "speaker": "haiku",
+      "text": "i’m fast. you need a quick answer, i’m your guy. you need the right answer, that’s opus’s department.",
+      "end": true
+    },
+    "end": {
+      "speaker": "haiku",
+      "text": "k. go go go. i’ll be here. fast.",
+      "end": true
+    }
+  }
+}

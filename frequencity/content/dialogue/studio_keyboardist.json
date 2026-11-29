@@ -1,0 +1,39 @@
+{
+  "_note": "Fix 9B (2026-11-22, judge 8f: each interior had one voice): the keyboard player in the instrument room (Custom instruments card on the keyboard). Flavour only, no clues.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "studio_keyboardist#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "studio_keyboardist",
+      "text": "These keys run Skye’s own Reason patches. Angel Rhodes is my favourite. Atari Arp is everybody else’s.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "Thanks.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "studio_keyboardist",
+      "text": "She left a folder of patches she was still building. Toy Machine’s in there. I keep hoping.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

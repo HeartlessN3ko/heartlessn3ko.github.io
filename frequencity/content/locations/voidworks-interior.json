@@ -1,0 +1,1617 @@
+{
+  "name": "Voidworks Game Labs",
+  "castScale": 1.25,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: dev benches 0.77 to 0.78 (monitors to 1.32), prototype lab desk 0.74, task chair seat 0.496, lounge sofa 0.55 with coffee table 0.48, arcade cabinet screen 1.76. x1.25: developers 1.63 m with the benches at their hips; seated players keep their seat contact.",
+  "music": "assets/audio/music/voidworks-future-of-automation-open-seas-mix.ogg",
+  "exterior": "voidworks",
+  "hideOnMap": true,
+  "screens": [
+    {
+      "id": "development-1",
+      "at": [
+        -6.65,
+        1.16,
+        -4.471
+      ],
+      "size": [
+        0.576,
+        0.32
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "lab",
+        "service": "VOIDWORKS  /  GAME LABS",
+        "status": "DEVELOPMENT BENCH   /   01",
+        "keyboard": [
+          -6.65,
+          0.77,
+          -4.15
+        ]
+      },
+      "title": "Squad Dungeon",
+      "rows": [
+        [
+          "Playable slice",
+          "10 floors"
+        ],
+        [
+          "Floor 5",
+          "Goblin Shaman Chief"
+        ],
+        [
+          "Floor 10",
+          "Slime King"
+        ]
+      ],
+      "highlightFor": "cab4"
+    },
+    {
+      "id": "development-2",
+      "at": [
+        -5.35,
+        1.16,
+        -4.471
+      ],
+      "size": [
+        0.576,
+        0.32
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "lab",
+        "service": "VOIDWORKS  /  GAME LABS",
+        "status": "DEVELOPMENT BENCH   /   02",
+        "keyboard": [
+          -5.35,
+          0.77,
+          -4.15
+        ]
+      },
+      "title": "GameHub",
+      "rows": [
+        [
+          "Archive",
+          "12 online games"
+        ]
+      ],
+      "highlightFor": "devdesk"
+    },
+    {
+      "id": "development-3",
+      "at": [
+        -6.65,
+        1.16,
+        -7.566
+      ],
+      "size": [
+        0.576,
+        0.32
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "lab",
+        "service": "VOIDWORKS  /  GAME LABS",
+        "status": "DEVELOPMENT BENCH   /   03",
+        "keyboard": [
+          -6.65,
+          0.77,
+          -7.25
+        ],
+        "image": "assets/workstations/generals.webp"
+      },
+      "title": "Great Generals",
+      "rows": [
+        [
+          "World",
+          "Always live"
+        ],
+        [
+          "Campaign",
+          "Delegated commands"
+        ]
+      ],
+      "highlightFor": "cab1"
+    },
+    {
+      "id": "development-4",
+      "at": [
+        -5.35,
+        1.16,
+        -7.571
+      ],
+      "size": [
+        0.576,
+        0.32
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "lab",
+        "service": "VOIDWORKS  /  GAME LABS",
+        "status": "ARCHIVED BUILD",
+        "keyboard": [
+          -5.35,
+          0.77,
+          -7.25
+        ]
+      },
+      "title": "Who’s the Smartest?",
+      "rows": [
+        [
+          "Host",
+          "Party trivia"
+        ],
+        [
+          "Players",
+          "Join by phone"
+        ]
+      ],
+      "highlightFor": "cab3"
+    },
+    {
+      "id": "development-5",
+      "at": [
+        -5.4,
+        1.16,
+        -13.601
+      ],
+      "size": [
+        0.576,
+        0.32
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "lab",
+        "service": "VOIDWORKS  /  GAME LABS",
+        "status": "DEVELOPMENT BENCH   /   05",
+        "keyboard": [
+          -5.4,
+          0.77,
+          -13.28
+        ],
+        "image": "assets/workstations/mech-arena.webp"
+      },
+      "title": "Mech Arena Sim",
+      "rows": [
+        [
+          "Genre",
+          "Robot fighting"
+        ]
+      ],
+      "_ship": "Skye 2026-11-21 (picked B from the A/B/C sheet, docs/ship-evidence/round-1/voidworks-interior/lab-monitor-options.jpg): bench 5 shows her Mech Arena Sim capture instead of Toy Plane Canyon Run; one less Toy Plane mention.",
+      "highlightFor": "mech-match",
+      "_fix8": "Fix round 8 (judge 8f: the Prototype lab's only hotspot sat on this Mech Arena Sim monitor but opened a Toy Plane 'Canyon Run' card). The hotspot is now mech-match and its card describes the match on this screen (Tank vs Brawler); the monitor outlines itself."
+    },
+    {
+      "id": "development-6",
+      "at": [
+        -4.3,
+        1.16,
+        -13.601
+      ],
+      "size": [
+        0.576,
+        0.32
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "lab",
+        "service": "VOIDWORKS  /  GAME LABS",
+        "status": "DEVELOPMENT BENCH   /   06",
+        "keyboard": [
+          -4.3,
+          0.77,
+          -13.28
+        ],
+        "image": "assets/workstations/megabytes.webp"
+      },
+      "title": "MEGA-BYTES",
+      "rows": [
+        [
+          "Concept archive",
+          "Care loop"
+        ],
+        [
+          "Life cycle",
+          "Baby to elder"
+        ]
+      ]
+    },
+    {
+      "id": "toy-card",
+      "_note": "Item 63: the display card names the model and its game instead of PROTOTYPE. Covers the baked F-22 PROTOTYPE print on the paper slip (that text mesh is shared with the strategy-desk sign, so it is covered, not hidden). Judge round 3: the F-22 right wing tip crossed the card; moved 0.29 m right and 3 cm back, still on the table.",
+      "at": [
+        1.08,
+        1.003,
+        -6.6
+      ],
+      "size": [
+        0.618,
+        0.232
+      ],
+      "yaw": 0,
+      "style": "marquee",
+      "bg": "#ebe3cf",
+      "ink": "#2b2722",
+      "title": "F-22",
+      "subtitle": "Toy Plane: Alien Assault",
+      "density": 1600,
+      "brightness": 0.86,
+      "highlightFor": "toy-model"
+    },
+    {
+      "id": "cab-mech-marquee",
+      "_note": "Item 67: covers the baked TOY PLANE marquee.",
+      "at": [
+        7.113,
+        2.03,
+        -4.1
+      ],
+      "size": [
+        0.98,
+        0.15
+      ],
+      "yaw": -90,
+      "style": "marquee",
+      "bg": "#2d585e",
+      "ink": "#d0e0dd",
+      "density": 1400,
+      "brightness": 0.95,
+      "title": "Mech Arena Sim"
+    },
+    {
+      "id": "cab-mech-screen",
+      "at": [
+        7.428,
+        1.51,
+        -4.1
+      ],
+      "size": [
+        0.88,
+        0.494
+      ],
+      "yaw": -90,
+      "style": "picture",
+      "image": "assets/workstations/mech-arena.webp",
+      "density": 1100,
+      "brightness": 1
+    },
+    {
+      "id": "cab-sgs-marquee",
+      "_note": "Item 67: covers the baked TOY PLANE / CANYON RUN marquee.",
+      "at": [
+        7.113,
+        2.03,
+        -8.5
+      ],
+      "size": [
+        0.98,
+        0.15
+      ],
+      "yaw": -90,
+      "style": "marquee",
+      "bg": "#2d585e",
+      "ink": "#d0e0dd",
+      "density": 1400,
+      "brightness": 0.95,
+      "title": "Space God Sim"
+    },
+    {
+      "id": "cab-sgs-screen",
+      "at": [
+        7.428,
+        1.51,
+        -8.5
+      ],
+      "size": [
+        0.88,
+        0.494
+      ],
+      "yaw": -90,
+      "style": "picture",
+      "image": "assets/workstations/space-god-sim.webp",
+      "density": 1100,
+      "brightness": 1
+    },
+    {
+      "id": "f22-print",
+      "_note": "Judge round 2: the F-22 render on the Prototype lab board read as a model hanging in mid-air (dark render background, no mount). The same image (the set's own ToyPlane production reference texture, extracted unchanged) is now a print on a paper border inside the board's copper frame, so it reads as a poster. Covers the baked image plane VGL_ToyPlane production reference (x -6.2..-2.8, y 0.98..3.32, z -15.783).",
+      "at": [
+        -5.36,
+        2.15,
+        -15.779
+      ],
+      "size": [
+        1.66,
+        2.34
+      ],
+      "yaw": 0,
+      "image": "assets/posters/megabytes-app-screens.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.05,
+      "density": 560,
+      "_ship": "Ship round 1 (judge 4f; Skye: the toy plane is 'mentioned EVERYWHERE'): this 3.4 m F-22 print was the biggest of four toy-plane displays and is also what the Dev benches see through the Capture/Edit glazing. It now shows (main, Skye 2026-11-20: her MEGA-BYTES app images replace the concept art) her MEGA-BYTES app screens, framed portrait 1.66 x 2.34 m to keep the image's shape, above MEGA-BYTES bench 06. Earlier: Skye's MEGA-BYTES evolution concept art (an existing project image, also on the lounge TV card), which matches the MEGA-BYTES concept-archive bench 06 directly below it. The toy plane keeps the Lobby F-22 model and card (fix round 8: the lab's Canyon Run card is gone; bench 05 is Mech Arena Sim). [CANDIDATE] image choice for Skye."
+    },
+    {
+      "id": "megabytes-home-print",
+      "at": [
+        -3.64,
+        2.15,
+        -15.779
+      ],
+      "size": [
+        1.66,
+        2.34
+      ],
+      "yaw": 0,
+      "image": "assets/posters/megabytes-home-screen.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.05,
+      "density": 560,
+      "_ship": "Main 2026-11-20: second half of the two-up that replaced the 3.4 m F-22 print. Skye's MEGA-BYTES app images (home screen here, app screens beside it) replace the concept art; together they still cover the baked ToyPlane reference plane in the board."
+    },
+    {
+      "id": "poster-1",
+      "_note": "[CANDIDATE] Q5 #1 Great Generals road network (World Observer map, Great_Generals_Wiki audit 2026-10-23). Skye 2026-11-20: each Voidworks wall display gets one main framed image, two or three smaller framed images of the same game around it and a placard under the main frame (name + one basics line from the existing card text).",
+      "at": [
+        8.869,
+        2.2,
+        -1.75
+      ],
+      "size": [
+        1.2,
+        0.8
+      ],
+      "yaw": -90,
+      "image": "assets/posters/great-generals-road-network.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.045,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.03,
+        "depth": 0.03
+      },
+      "density": 800
+    },
+    {
+      "id": "poster-1b",
+      "_note": "[CANDIDATE] Great Generals realm screen, Cove Haven (Great_Generals_Wiki/audit/2026-10-02-common-production/production-1400x900.png).",
+      "at": [
+        8.869,
+        2.42,
+        -0.72
+      ],
+      "size": [
+        0.62,
+        0.4
+      ],
+      "yaw": -90,
+      "image": "assets/posters/great-generals-cove-haven.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "poster-1c",
+      "_note": "[CANDIDATE] Great Generals trade map (Great_Generals_Wiki/audit/2026-10-02-layer5-integration/observer-trade.png).",
+      "at": [
+        8.869,
+        1.92,
+        -0.72
+      ],
+      "size": [
+        0.62,
+        0.38
+      ],
+      "yaw": -90,
+      "image": "assets/posters/great-generals-trade-map.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "poster-1d",
+      "_note": "[CANDIDATE] Great Generals bench capture (existing workstation image).",
+      "at": [
+        8.869,
+        2.2,
+        -2.8
+      ],
+      "size": [
+        0.62,
+        0.35
+      ],
+      "yaw": -90,
+      "image": "assets/workstations/generals.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "placard-generals",
+      "_note": "Placard (Skye 2026-11-20). Text from the arcade_generals card; Skye confirmed Great Generals is a 4X game.",
+      "at": [
+        8.879,
+        1.6,
+        -1.75
+      ],
+      "size": [
+        0.62,
+        0.13
+      ],
+      "yaw": -90,
+      "style": "marquee",
+      "bg": "#ebe3cf",
+      "ink": "#2b2722",
+      "title": "Great Generals",
+      "subtitle": "A 4X strategy game",
+      "lit": true,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.012,
+        "depth": 0.02
+      },
+      "density": 1400,
+      "brightness": 0.9
+    },
+    {
+      "id": "poster-2",
+      "_note": "Skye 2026-11-20 (\"the little video clip of the robot with arms that unfold\"): framed black backing for the Mech Arena clip; its still is the clip poster, shown if the video cannot play. Skye 2026-11-20: each Voidworks wall display gets one main framed image, two or three smaller framed images of the same game around it and a placard under the main frame (name + one basics line from the existing card text).",
+      "at": [
+        -8.869,
+        2.2,
+        -13
+      ],
+      "size": [
+        1.64,
+        0.94
+      ],
+      "yaw": 90,
+      "image": "assets/video/mech-arena-walk.jpg",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.045,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.03,
+        "depth": 0.03
+      },
+      "density": 800
+    },
+    {
+      "id": "mech-arena-clip",
+      "_note": "Skye 2026-11-20: the Mech Arena walk clip (assets/video/mech-arena-walk.mp4, 3 s, muted loop) is the main Mech Arena display, 3 mm proud of its framed backing.",
+      "at": [
+        -8.866,
+        2.2,
+        -13
+      ],
+      "size": [
+        1.6,
+        0.9
+      ],
+      "yaw": 90,
+      "video": "assets/video/mech-arena-walk.mp4",
+      "poster": "assets/video/mech-arena-walk.jpg"
+    },
+    {
+      "id": "poster-2b",
+      "_note": "[CANDIDATE] Mech Arena walker, three-quarter view (same robot as the clip).",
+      "at": [
+        -8.869,
+        2.45,
+        -11.35
+      ],
+      "size": [
+        0.72,
+        0.405
+      ],
+      "yaw": 90,
+      "image": "assets/posters/mech-arena-walker-three-quarter.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "poster-2c",
+      "_note": "[CANDIDATE] Q5 #2 Mech Arena v03 arena (Design/v03/evidence/garage-ui/ArenaV03-restored1920.png), was the main print.",
+      "at": [
+        -8.869,
+        1.92,
+        -11.35
+      ],
+      "size": [
+        0.72,
+        0.405
+      ],
+      "yaw": 90,
+      "image": "assets/posters/mech-arena-v03-arena.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "poster-2d",
+      "_note": "[CANDIDATE] Mech Arena cabinet capture (existing workstation image).",
+      "at": [
+        -8.869,
+        2.2,
+        -14.65
+      ],
+      "size": [
+        0.72,
+        0.405
+      ],
+      "yaw": 90,
+      "image": "assets/workstations/mech-arena.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "placard-mech",
+      "_note": "Placard (Skye 2026-11-20). Text from the arcade_mech card, Skye's own words.",
+      "at": [
+        -8.879,
+        1.56,
+        -13
+      ],
+      "size": [
+        0.66,
+        0.13
+      ],
+      "yaw": 90,
+      "style": "marquee",
+      "bg": "#ebe3cf",
+      "ink": "#2b2722",
+      "title": "Mech Arena Sim",
+      "subtitle": "A robot fighting game",
+      "lit": true,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.012,
+        "depth": 0.02
+      },
+      "density": 1400,
+      "brightness": 0.9
+    },
+    {
+      "id": "poster-3",
+      "_note": "[CANDIDATE] Q5 #3 Squad Dungeon title background (squad-dungeon/assets/Titlescreenbgsplash.png). Skye 2026-11-20: each Voidworks wall display gets one main framed image, two or three smaller framed images of the same game around it and a placard under the main frame (name + one basics line from the existing card text).",
+      "at": [
+        8.869,
+        2.2,
+        -13.3
+      ],
+      "size": [
+        1.35,
+        0.9
+      ],
+      "yaw": -90,
+      "image": "assets/posters/squad-dungeon-title.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.045,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.03,
+        "depth": 0.03
+      },
+      "density": 800
+    },
+    {
+      "id": "poster-3b",
+      "_note": "[CANDIDATE] Squad Dungeon title card art (SquadDungeon/squad-dungeon/assets/Titlecard.png).",
+      "at": [
+        8.869,
+        2.2,
+        -11.45
+      ],
+      "size": [
+        0.66,
+        0.44
+      ],
+      "yaw": -90,
+      "image": "assets/posters/squad-dungeon-titlecard.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "poster-3c",
+      "_note": "[CANDIDATE] Squad Dungeon vertical slice capture (SquadDungeon/squad-dungeon/tmp/vertical_slice.png).",
+      "at": [
+        8.869,
+        2.25,
+        -15
+      ],
+      "size": [
+        0.62,
+        0.35
+      ],
+      "yaw": -90,
+      "image": "assets/posters/squad-dungeon-vertical-slice.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "placard-squad",
+      "_note": "Placard (Skye 2026-11-20). Text from the arcade_squad card.",
+      "at": [
+        8.879,
+        1.56,
+        -13.3
+      ],
+      "size": [
+        0.66,
+        0.13
+      ],
+      "yaw": -90,
+      "style": "marquee",
+      "bg": "#ebe3cf",
+      "ink": "#2b2722",
+      "title": "Squad Dungeon",
+      "subtitle": "A top-down dungeon crawler",
+      "lit": true,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.012,
+        "depth": 0.02
+      },
+      "density": 1400,
+      "brightness": 0.9
+    },
+    {
+      "id": "poster-4",
+      "_note": "[CANDIDATE] Q5 #4 Space God Sim live world (04_Review/unity-port/SGS_Unity_LiveWorld_v1.jpg). Skye 2026-11-20: each Voidworks wall display gets one main framed image, two or three smaller framed images of the same game around it and a placard under the main frame (name + one basics line from the existing card text).",
+      "at": [
+        0.131,
+        2.2,
+        -13.2
+      ],
+      "size": [
+        1.6,
+        0.9
+      ],
+      "yaw": 90,
+      "image": "assets/posters/space-god-sim-live-world.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.045,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.03,
+        "depth": 0.03
+      },
+      "density": 800
+    },
+    {
+      "id": "poster-4b",
+      "_note": "[CANDIDATE] Space God Sim new world (SpaceGodSim/04_Review/unity-port/SGS_Unity_NewWorld_v1.jpg).",
+      "at": [
+        0.131,
+        2.42,
+        -11.3
+      ],
+      "size": [
+        0.62,
+        0.35
+      ],
+      "yaw": 90,
+      "image": "assets/posters/space-god-sim-new-world.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "poster-4c",
+      "_note": "[CANDIDATE] Space God Sim town close-up (SpaceGodSim/04_Review/worldbox-parity/v6-fixes/SGS_V6_TownCloseup_Legend_run263_y19.jpg).",
+      "at": [
+        0.131,
+        1.95,
+        -11.3
+      ],
+      "size": [
+        0.56,
+        0.39
+      ],
+      "yaw": 90,
+      "image": "assets/posters/space-god-sim-town.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "poster-4d",
+      "_note": "[CANDIDATE] Space God Sim snow walls and castles (SpaceGodSim/04_Review/world-pass-2026-11-18/sgs_snow-walls-castles_v1.jpg).",
+      "at": [
+        0.131,
+        2.2,
+        -15.05
+      ],
+      "size": [
+        0.62,
+        0.35
+      ],
+      "yaw": 90,
+      "image": "assets/posters/space-god-sim-snow-castles.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "placard-spacegod",
+      "_note": "[CANDIDATE] Placard (Skye 2026-11-20). Text from the arcade_spacegod card, itself [CANDIDATE] (Q16).",
+      "at": [
+        0.12100000000000001,
+        1.56,
+        -13.2
+      ],
+      "size": [
+        0.66,
+        0.13
+      ],
+      "yaw": 90,
+      "style": "marquee",
+      "bg": "#ebe3cf",
+      "ink": "#2b2722",
+      "title": "Space God Sim",
+      "subtitle": "A pixel-art god game",
+      "lit": true,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.012,
+        "depth": 0.02
+      },
+      "density": 1400,
+      "brightness": 0.9
+    },
+    {
+      "id": "poster-5",
+      "_note": "Skye 2026-11-20: \"Use this image for Megabytes instead, this is more the game than the concept art\". Source: Skye supplied 2026-11-20, source-masters/skye-supplied-2026-11-20/. Replaces the evolution concept print. Skye 2026-11-20: each Voidworks wall display gets one main framed image, two or three smaller framed images of the same game around it and a placard under the main frame (name + one basics line from the existing card text).",
+      "at": [
+        1.3,
+        2.22,
+        -15.869
+      ],
+      "size": [
+        0.56,
+        1
+      ],
+      "yaw": 0,
+      "image": "assets/posters/megabytes-home-screen.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.045,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.03,
+        "depth": 0.03
+      },
+      "density": 800
+    },
+    {
+      "id": "poster-5b",
+      "_note": "Skye supplied 2026-11-20 (source-masters/skye-supplied-2026-11-20/): MEGA-BYTES app screens, beside the main display.",
+      "at": [
+        0.62,
+        2.3,
+        -15.869
+      ],
+      "size": [
+        0.42,
+        0.59
+      ],
+      "yaw": 0,
+      "image": "assets/posters/megabytes-app-screens.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "poster-5c",
+      "_note": "[CANDIDATE] MEGA-BYTES phone capture (existing workstation image).",
+      "at": [
+        1.98,
+        2.3,
+        -15.869
+      ],
+      "size": [
+        0.33,
+        0.585
+      ],
+      "yaw": 0,
+      "image": "assets/workstations/megabytes.webp",
+      "lit": true,
+      "style": "picture",
+      "matte": 0.04,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.022,
+        "depth": 0.03
+      },
+      "density": 700
+    },
+    {
+      "id": "placard-megabytes",
+      "_note": "Placard (Skye 2026-11-20). Text from the arcade_megabytes card; Skye confirmed MEGA-BYTES began in 2024.",
+      "at": [
+        1.3,
+        1.56,
+        -15.879
+      ],
+      "size": [
+        0.62,
+        0.13
+      ],
+      "yaw": 0,
+      "style": "marquee",
+      "bg": "#ebe3cf",
+      "ink": "#2b2722",
+      "title": "MEGA-BYTES",
+      "subtitle": "A virtual-pet game, begun 2024",
+      "lit": true,
+      "frame": {
+        "color": "#1f2629",
+        "border": 0.012,
+        "depth": 0.02
+      },
+      "density": 1400,
+      "brightness": 0.9
+    }
+  ],
+  "models": [
+    {
+      "url": "assets/interiors/voidworks.glb",
+      "lightScale": 0.002,
+      "floorFinish": {
+        "image": "assets/interiors/voidworks-floor.jpg",
+        "bounds": [
+          -9.2,
+          -17.2,
+          18.4
+        ]
+      },
+      "stageFinish": "light"
+    },
+    {
+      "url": "assets/interiors/voidworks-furniture.glb"
+    },
+    {
+      "url": "assets/interiors/voidworks-inspection.glb",
+      "_note": "Items 61 and 61a (Skye: 'Delete the sign'): the strategy-desk placard paired Great Generals and Who's the Smartest on one post and covered an F-22 PROTOTYPE slip. The post, the slip and its text are hidden; the bench monitors stay.",
+      "hide": [
+        "Campaign_placard_support",
+        "F-22_PROTOTYPE_paper_slip",
+        "F-22_PROTOTYPE__F-22_PROTOTYPE"
+      ]
+    }
+  ],
+  "env": {
+    "sky": "interior",
+    "background": "#0b0a12",
+    "fogNear": 14,
+    "fogFar": 40,
+    "hemi": 0.38,
+    "key": 0.35,
+    "ambient": 0.07,
+    "exposure": 1.05,
+    "reflections": 0.26,
+    "fog": false
+  },
+  "startPosition": "entrance",
+  "_measure": "Positions come from the gameplay cameras in Voidworks Game Labs.blend (LOC_VoidworksGameLabs), converted to game axes (x, z, -y). Front door at x 0, z 0; the room runs toward -z.",
+  "positions": [
+    {
+      "id": "entrance",
+      "label": "Lobby",
+      "camera": {
+        "position": [
+          0.7,
+          1.25,
+          -1.7
+        ],
+        "target": [
+          -0.7,
+          1,
+          -5.6
+        ],
+        "fov": 58,
+        "yawRange": 60,
+        "portrait": {
+          "_note2": "Fix round 6b (judge 6f: on phone the developer, the only talkable, stood against the left edge). Turned 3 degrees further toward him and widened a little; the F-22 stays in frame on the right.",
+          "target": [
+            -1.12,
+            1,
+            -5.26
+          ],
+          "fov": 92,
+          "_note": "Judge round 5: on phone the prototype (the lobby's lead exhibit) was cut by the right edge. Aimed between the developer and the F-22 and widened so both are in frame."
+        },
+        "_note": "Judge round 3: the greeter stood off-centre left and a visitor was cut in half at the right edge. Turned 8 degrees left: the developer and the prototype share the centre, the visitor is out of frame.",
+        "_ship": "Ship round 1 (judge 4f, C.6): the lobby's own street door stands open in the baked set (one merged mesh, so it cannot be hidden by name) and filled the left 10% of the frame 1.4 m away. The stop moved 0.35 m right and the lens narrowed 62 to 58 so neither the open door nor the visitor by the table is in frame; the developer and the F-22 table stay centred."
+      },
+      "links": [
+        {
+          "to": "benches",
+          "label": "Dev benches",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "lab",
+          "label": "Prototype lab",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "arcade",
+          "label": "Arcade",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "benches",
+      "label": "Dev benches",
+      "camera": {
+        "_note": "Judge round 3: a seated developer's hand and boot poked into the left edge and there was no clear subject. Turned 12 degrees right and 0.5 m nearer the lobby: the two developers talking in the aisle are centred between the bench rows, every bench monitor faces the stop and is within 5.2 m, and the seated developer is out of frame.",
+        "position": [
+          -3.2,
+          1.25,
+          -3.7
+        ],
+        "_note7b": "Fix round 7b (judge 7f: no subject centred, empty chairs, two bitties idle in the aisle). The far bench is now worked: sunny sits at its mouse with patchwork beside her, and the view turns onto them so that bench fills the centre and the near GameHub bench frames the left.",
+        "target": [
+          -5.7,
+          1.0,
+          -7.0
+        ],
+        "fov": 60,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -5.08,
+            1.0,
+            -7.23
+          ],
+          "fov": 84,
+          "_fix9": "Fix 9B: phone turns 11 degrees right so the talkable developer at the far bench's east end and both far-bench monitors (Great Generals, Who's the Smartest?) are whole."
+        }
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "lab",
+          "label": "Prototype lab",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "arcade",
+      "label": "Arcade",
+      "camera": {
+        "_note": "Fix round 6b (judge 6f: no one played at the arcade). Stepped back 0.7 m along the aisle so a player at the Space God Sim cabinet (src/data/tunables-crowd.js) is in frame with all three cabinets.",
+        "position": [
+          3.65,
+          1.25,
+          -6.0
+        ],
+        "target": [
+          8.328,
+          1.545,
+          -6.288
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "position": [
+            2.3,
+            1.25,
+            -6.3
+          ],
+          "target": [
+            7.43,
+            1.5,
+            -6.3
+          ],
+          "fov": 104,
+          "_note": "Judge round 5: on phone only the MEGA-BYTES cabinet showed. The phone view steps back 2 m along the aisle so all three cabinets (Space God Sim, MEGA-BYTES, Mech Arena Sim) are in frame; cab2 and cab5 reach 6 m from there."
+        }
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "lounge",
+          "label": "Playtest lounge",
+          "dir": "left",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "lab",
+      "label": "Prototype lab",
+      "camera": {
+        "position": [
+          -3.4,
+          1.24,
+          -11
+        ],
+        "target": [
+          -5,
+          0.92,
+          -13.7
+        ],
+        "fov": 64,
+        "yawRange": 60,
+        "portrait": {
+          "_note": "Fix round 6b (judge 6f: on phone both lab developers were out of frame and the chair filled the view). Turned left and widened: the two developers at the desk's free end and the Toy Plane monitor share the frame.",
+          "_fix10": "Fix 10B (judge 9b: on phone the Mech Arena Sim match monitor sat at the right edge and the empty chair took the centre). The two developers now stand further west, out of a portrait frame, so the phone aims at the two lab monitors (Mech Arena Sim and MEGA-BYTES) on the desk.",
+          "target": [
+            -4.85,
+            0.95,
+            -13.6
+          ],
+          "fov": 90
+        },
+        "_note": "Judge round 3: eye 1.18 to 1.25 m."
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "benches",
+          "label": "Dev benches",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "lounge",
+          "label": "Playtest lounge",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "lounge",
+      "label": "Playtest lounge",
+      "camera": {
+        "_note": "Judge round 3: the TV was seen almost edge-on and off-centre left, and players were cut at the frame edge. The stop stands 0.5 m further along the west wall and looks straight at the TV centre: the MEGA-BYTES wall group on the left, the TV in the middle, the observer and the Squad Dungeon wall on the right; the sofa players sit just outside the right edge.",
+        "_note2": "Fix round 6b (judge 6f: nobody played in the Playtest lounge and the observer was cut by the right edge). First try stood behind the sofa, but its back hid the players to the neck. The stop now stands by the west wall level with the coffee table (clear of the sofa front, z -12.3) and looks east across the room: the two players on the sofa in profile with their controllers on the right, the observer beyond them, the MEGA-BYTES TV on the north wall at the left (4.6 m, inside inspect reach).",
+        "_note7b": "Fix round 7b (judge 7f: the TV sat at the frame edge and off-screen on phone). The stop moves to the lounge's east end behind the sofa's right arm (free floor; partition at z -10), 5.4 m from the TV: the MEGA-BYTES TV is centred, the two players on the sofa face it at the left, the observer stands clear of the screen at the right.",
+        "_fix10": "Fix 10B (judge 9b/9f: the two bench players stacked into one figure along the sight line and the TV sat off-centre right). The players now sit 1.7 m apart at the ends of the bench's west half; the stop moves 0.3 m east-north to (7.0, -10.5), still on free floor behind the bench's east end, and aims at the TV centre with a slightly wider lens: the TV is centred, both players read separately at the left, the observer stands right of the screen.",
+        "position": [
+          7.0,
+          1.25,
+          -10.5
+        ],
+        "target": [
+          4.6,
+          1.45,
+          -15.3
+        ],
+        "fov": 70,
+        "yawRange": 60,
+        "portrait": {
+          "_fix10": "Fix 10B: with the players now 1.7 m apart the old phone aim cut both at the left edge. Phone stands 0.4 m further back (still 0.35 m clear of the partition), turned 10 degrees left and widened, so both players and the whole TV share the portrait frame.",
+          "position": [
+            7.35,
+            1.25,
+            -10.35
+          ],
+          "target": [
+            4.2,
+            1.2,
+            -14.2
+          ],
+          "fov": 106
+        }
+      },
+      "links": [
+        {
+          "to": "arcade",
+          "label": "Arcade",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "lab",
+          "label": "Prototype lab",
+          "dir": "left",
+          "transition": "cut"
+        }
+      ],
+      "_links": "Ship round 1 (judge 4f, C.3): the lounge was reachable only from the Arcade, so Dev benches and Prototype lab were 3 hops away. Lab and lounge (side by side along the south wall) now link both ways, so every stop is within 2 hops."
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        0,
+        1.3,
+        -0.15
+      ],
+      "positions": [
+        "entrance"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "voidworks"
+      }
+    },
+    {
+      "id": "cab0",
+      "kind": "inspect",
+      "label": "MEGA-BYTES",
+      "at": [
+        7.43,
+        1.51,
+        -6.3
+      ],
+      "positions": [
+        "arcade"
+      ],
+      "doneWhen": {
+        "discovered": "arcade_megabytes"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "arcade_megabytes"
+        },
+        {
+          "do": "inspect",
+          "title": "MEGA-BYTES",
+          "text": "A virtual-pet game inspired by Tamagotchi, where you care for your own digital pet. Skye began it in 2024, making it one of her first major games developed with AI.",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "cab1",
+      "kind": "inspect",
+      "label": "Great Generals",
+      "_note": "Judge round 2: the marker sat on the monitor title. Bench monitor markers now sit on the lower bezel, 12 mm in front of the glass (the old point was behind the glass).",
+      "at": [
+        -6.65,
+        0.985,
+        -7.554
+      ],
+      "positions": [
+        "benches"
+      ],
+      "doneWhen": {
+        "discovered": "arcade_generals"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "arcade_generals"
+        },
+        {
+          "do": "inspect",
+          "title": "Great Generals",
+          "text": "A grand 4X strategy game where you take control of a kingdom. Its world runs through 24-hour real-time days, tracking the systems that keep the kingdom going.",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "cab2",
+      "kind": "inspect",
+      "label": "Mech Arena Sim",
+      "at": [
+        7.43,
+        1.51,
+        -4.1
+      ],
+      "positions": [
+        "arcade"
+      ],
+      "doneWhen": {
+        "discovered": "arcade_mech"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "arcade_mech"
+        },
+        {
+          "do": "inspect",
+          "title": "Mech Arena Sim",
+          "text": "Mech Arena Sim is a robot fighting game.",
+          "kicker": "Discovery",
+          "image": "assets/workstations/mech-arena.webp"
+        }
+      ],
+      "reach": 6
+    },
+    {
+      "id": "cab5",
+      "kind": "inspect",
+      "label": "Space God Sim",
+      "at": [
+        7.43,
+        1.51,
+        -8.5
+      ],
+      "positions": [
+        "arcade"
+      ],
+      "doneWhen": {
+        "discovered": "arcade_spacegod"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "arcade_spacegod"
+        },
+        {
+          "do": "inspect",
+          "title": "Space God Sim",
+          "text": "Space God Sim is a pixel-art god game set in a solar system, made to film AI models leading civilizations for YouTube.",
+          "kicker": "Discovery",
+          "image": "assets/workstations/space-god-sim.webp"
+        }
+      ],
+      "reach": 6
+    },
+    {
+      "id": "cab3",
+      "kind": "inspect",
+      "label": "Who's the Smartest?",
+      "at": [
+        -5.35,
+        0.985,
+        -7.559
+      ],
+      "positions": [
+        "benches"
+      ],
+      "doneWhen": {
+        "discovered": "arcade_smartest"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "arcade_smartest"
+        },
+        {
+          "do": "inspect",
+          "title": "Who's the Smartest?",
+          "text": "A GameHub trivia game made for Jeopardy-style rounds with the shared-screen, play-together format of Jackbox.",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "cab4",
+      "kind": "inspect",
+      "label": "Squad Dungeon",
+      "at": [
+        -6.65,
+        0.985,
+        -4.459
+      ],
+      "positions": [
+        "benches"
+      ],
+      "doneWhen": {
+        "discovered": "arcade_squad"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "arcade_squad"
+        },
+        {
+          "do": "inspect",
+          "title": "Squad Dungeon",
+          "text": "Squad Dungeon is a Godot 4 top-down dungeon crawler. The playable slice runs 10 floors with 10 classes, a Goblin Shaman Chief on floor 5, a Slime King on floor 10 and original music.",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "devdesk",
+      "kind": "inspect",
+      "label": "GameHub archive",
+      "at": [
+        -5.35,
+        0.985,
+        -4.459
+      ],
+      "positions": [
+        "benches"
+      ],
+      "doneWhen": {
+        "discovered": "vw_devdesk"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "vw_devdesk"
+        },
+        {
+          "do": "inspect",
+          "title": "GameHub archive",
+          "text": "GameHub is an archive of online games built at Voidworks: Battle Rock, Prism Pop Survival, Street Siren, Unit-0, Marble Mayhem, District Rush, Card Table, Meow UNO, Connect 4, Battleship, Risk and Plotluck.",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "toy-model",
+      "_toyplane": "Fix round 6b (judge 6f, Skye: Toy Plane is 'mentioned EVERYWHERE'): this one F-22 used to file two Toy Plane case cards at once (Toy Plane: Alien Assault and Toy Plane airframe). It now files only its own card; arcade_toyplane_model is no longer awarded (its entry stays in discoveries.json for the text owner to retire).",
+      "kind": "inspect",
+      "label": "Toy Plane: Alien Assault",
+      "at": [
+        0,
+        1.11,
+        -6.28
+      ],
+      "positions": [
+        "entrance"
+      ],
+      "doneWhen": {
+        "discovered": "arcade_toyplane"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "arcade_toyplane"
+        },
+        {
+          "do": "inspect",
+          "title": "Toy Plane: Alien Assault",
+          "kicker": "Discovery",
+          "listening": {
+            "do": "listeningStation",
+            "title": "Toy Plane · Play the Paper Fields victory mix",
+            "tracks": [
+              "victory"
+            ],
+            "autoplay": true
+          },
+          "text": "You're a toy airplane in a garage when aliens attack. Skye developed the project in about a week with multiple AI agents, creating the assets in Blender and building the game in Godot."
+        }
+      ]
+    },
+    {
+      "id": "mech-match",
+      "kind": "inspect",
+      "label": "Mech Arena Sim match",
+      "_fix8": "Fix round 8 (judge 8f): was 'canyon' (Toy Plane Canyon Run) on the Mech Arena Sim monitor Skye chose for bench 5. [CANDIDATE] card text from the screen capture (assets/workstations/mech-arena.webp: TANK tracks vs BRAWLER biped legs) and the project's README / GAME_DESIGN.md (build a mech part by part in the garage, then watch an autonomous duel).",
+      "at": [
+        -5.4,
+        0.985,
+        -13.589
+      ],
+      "positions": [
+        "lab"
+      ],
+      "doneWhen": {
+        "discovered": "vw_mech_match"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "vw_mech_match"
+        },
+        {
+          "do": "inspect",
+          "title": "Mech Arena Sim match",
+          "text": "The lab monitor shows a Mech Arena Sim match: a tracked Tank against a Brawler on biped legs. Each robot is built part by part in the garage, then fights on its own while you watch.",
+          "kicker": "Discovery",
+          "image": "assets/workstations/mech-arena.webp"
+        }
+      ]
+    },
+    {
+      "id": "lounge-tv",
+      "kind": "inspect",
+      "label": "MEGA-BYTES: Battle Pets",
+      "reach": 6.3,
+      "_reach10": "Fix 10B: the Lounge stop moved back behind the bench (5.8 m from the TV marker, 6.1 m on phone), so reach widens to keep the TV inspectable from there.",
+      "at": [
+        4.5,
+        2,
+        -15.7
+      ],
+      "positions": [
+        "lounge"
+      ],
+      "doneWhen": {
+        "discovered": "vw_lounge_megabytes"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "vw_lounge_megabytes"
+        },
+        {
+          "do": "inspect",
+          "title": "Raising a byte",
+          "text": "The lounge TV shows MEGA-BYTES: Battle Pets. You raise a byte on your phone from egg to adult, and how you care for it shapes its temperament.",
+          "kicker": "Discovery",
+          "image": "assets/posters/megabytes-home-screen.webp"
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "dev",
+      "character": "dev",
+      "at": [
+        -1.55,
+        0,
+        -4.55
+      ],
+      "facing": 31.9,
+      "dialogue": "npc_dev",
+      "positions": [
+        "entrance"
+      ]
+    },
+    {
+      "id": "dev_b",
+      "character": "staff_gamedev_b",
+      "_fix8": "Fix round 8 (judge 8f nit: from the Lobby he stood in front of the MEGA-BYTES Battle Pets screen seen through the lounge glazing and covered its logo). Moved left of that sight line, behind the prototype table, turned to the F-22.",
+      "_fix9": "Fix 9B (judge 8f: the lobby developer was the only talkable; at Dev benches a back-turned extra filled the right of the frame at 3.6 m). Talkable at the far bench's free east end, where that extra stood, 3.6 m from the Dev benches stop and facing it; the Who's the Smartest? monitor stays 11 degrees clear on his left. The extra (sunny, src/data/tunables-crowd.js) takes his old place behind the prototype table.",
+      "dialogue": "voidworks_bench_dev",
+      "at": [
+        -4.15,
+        0,
+        -7.15
+      ],
+      "facing": 18,
+      "positions": [
+        "benches"
+      ]
+    },
+    {
+      "id": "dev_c",
+      "character": "staff_gamedev_c",
+      "_note": "Judge round 5 (C.5): in the gap between the MEGA-BYTES and Mech Arena Sim cabinets he still covered the Mech Arena control panel from the Arcade stop. He now stands on the play floor's north end beside the Mech Arena cabinet, outside the Arcade view, turned toward the lobby. Earlier positions: wedged between cabinets, in front of Mech Arena, the build desk, the cabinet gap.",
+      "at": [
+        6.3,
+        0,
+        -2.75
+      ],
+      "facing": -125,
+      "positions": [
+        "arcade"
+      ]
+    }
+  ],
+  "lights": "assets/interiors/voidworks.lights.json",
+  "lampScale": 0.36,
+  "outlines": "assets/outlines/voidworks-interior.glb",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave building"
+  },
+  "windowView": {
+    "street": "voidworks",
+    "rotation": 7.59,
+    "origin": [
+      330,
+      1.98,
+      -166.25
+    ],
+    "day": "assets/city/views/voidworks-doorway-day.jpg",
+    "late": "assets/city/views/voidworks-doorway-late.jpg"
+  },
+  "onFirstEnter": [
+    {
+      "do": "dialogue",
+      "tree": "npc_dev",
+      "npc": "dev",
+      "greeting": true
+    }
+  ]
+}

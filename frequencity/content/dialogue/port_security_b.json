@@ -1,0 +1,37 @@
+{
+  "_note": "Ship pass C (2026-11-20): Port Security line, flavour only (no clues).",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "port_security_b#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "staff_portsecurity_b",
+      "text": "I take the doors, my partner takes the belt. We swapped once. Nobody enjoyed it.",
+      "choices": [
+        {
+          "text": "Good to know.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "staff_portsecurity_b",
+      "text": "Lost your claim tag? Lost & Found is back past passport control.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

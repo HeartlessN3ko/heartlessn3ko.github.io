@@ -1,0 +1,1358 @@
+{
+  "name": "Museum of Questionable Achievements",
+  "castScale": 1.25,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: front desk top about 0.8 with its monitor to 1.25, exhibit tables 0.85 (AI Pages), glass cases about 1.4, archway heads 3.2. x1.25: curator 1.63 m, visitors 1.45 to 1.6 m, heads at or just over the cases' tops so the exhibits stay readable.",
+  "music": "assets/audio/music/museum-automation.ogg",
+  "exterior": "museum",
+  "hideOnMap": true,
+  "screens": [
+    {
+      "id": "gallery-desk",
+      "at": [
+        -5.8,
+        1.25,
+        -2.651
+      ],
+      "size": [
+        0.576,
+        0.32
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "museum",
+        "service": "VISITOR SERVICES",
+        "status": "MUSEUM OF QUESTIONABLE ACHIEVEMENTS",
+        "keyboard": [
+          -5.8,
+          0.86,
+          -2.5
+        ]
+      },
+      "title": "Gallery guide",
+      "rows": [
+        [
+          "The Codex of Humanity",
+          "Central exhibit"
+        ],
+        [
+          "The Commons",
+          "Right gallery"
+        ],
+        [
+          "Agents of Chaos",
+          "Screening wall"
+        ]
+      ]
+    },
+    {
+      "id": "customer-display",
+      "at": [
+        -5.8,
+        1.33,
+        -2.745
+      ],
+      "size": [
+        0.42,
+        0.154
+      ],
+      "yaw": 180,
+      "title": "Gallery desk",
+      "rows": [
+        [
+          "Exhibits",
+          "Ask for a guide"
+        ]
+      ],
+      "station": {
+        "palette": "museum",
+        "service": "VISITOR SERVICES",
+        "status": "VISITOR DISPLAY",
+        "rearMount": true
+      }
+    },
+    {
+      "id": "opening-tv",
+      "at": [
+        0,
+        2.15,
+        -15.684
+      ],
+      "size": [
+        2.4,
+        1.35
+      ],
+      "video": "assets/video/agents-of-chaos-opening.mp4",
+      "poster": "assets/video/agents-of-chaos-opening.jpg"
+    },
+    {
+      "id": "oracle-riser",
+      "_note": "Display riser for case 05 (judge round 2, A.3): a 5.5 cm plinth on the case floor (y 0.86) that the three Oracle panels stand in. No text.",
+      "at": [
+        5.3,
+        0.8875,
+        -11.8
+      ],
+      "size": [
+        1.56,
+        0.035
+      ],
+      "yaw": 0,
+      "style": "marquee",
+      "lit": true,
+      "title": "",
+      "bg": "#24222a",
+      "ink": "#24222a",
+      "frame": {
+        "color": "#24222a",
+        "border": 0.01,
+        "depth": 0.32
+      }
+    },
+    {
+      "id": "oracle-hud-gauges",
+      "_note": "[CANDIDATE] Q5 #8 source V:\\SLOS\\Backend\\runtime\\hud\\test\\shots\\spatial-home.jpg (the gauge column of the same interface, values as shown in that capture). Judge round 4 / Skye: the SLOS HUD and Oracle are one thing, so the panel no longer carries its own \"SLOS HUD\" title; the case plaque names the whole display ORACLE.",
+      "at": [
+        4.76,
+        1.12,
+        -11.95
+      ],
+      "size": [
+        0.44,
+        0.4
+      ],
+      "yaw": 25,
+      "style": "desk",
+      "density": 1600,
+      "title": "SYSTEM",
+      "_ship": "Judge round 5: the VRAM row repeated the RAM figure; removed (no source for a VRAM value).",
+      "rowsVisible": 5,
+      "columns": [
+        1,
+        1.5
+      ],
+      "highlightFor": "ex2",
+      "rows": [
+        [
+          "CPU",
+          "72%"
+        ],
+        [
+          "GPU",
+          "86%"
+        ],
+        [
+          "GPU TEMP",
+          "68 °C"
+        ],
+        [
+          "RAM",
+          "19.4/32.0 GiB"
+        ],
+        [
+          "NET",
+          "1.2 MB/s"
+        ]
+      ],
+      "brightness": 1.15,
+      "frame": {
+        "color": "#24222a",
+        "border": 0.015,
+        "depth": 0.03
+      }
+    },
+    {
+      "id": "oracle-hud-orb",
+      "_note": "[CANDIDATE] Q5 #8 source V:\\SLOS\\Backend\\runtime\\hud\\test\\shots\\spatial-home.jpg (square crop of the SRX spatial orb)",
+      "at": [
+        5.3,
+        1.17,
+        -12.05
+      ],
+      "size": [
+        0.5,
+        0.5
+      ],
+      "yaw": 0,
+      "style": "picture",
+      "brightness": 1.15,
+      "image": "assets/posters/museum-oracle-hud-orb.webp",
+      "highlightFor": "ex3",
+      "frame": {
+        "color": "#24222a",
+        "border": 0.015,
+        "depth": 0.03
+      }
+    },
+    {
+      "id": "oracle-hud-files",
+      "_note": "[CANDIDATE] Q5 #9 source V:\\SLOS\\Backend\\runtime\\hud\\test\\shots\\oracle-recent-builds.jpg (Oracle work-file search, file names as shown in that capture). Judge round 4: titled WORK FILES instead of ORACLE, so the case is not labelled Oracle twice (plaque above the plinth).",
+      "at": [
+        5.84,
+        1.12,
+        -11.95
+      ],
+      "size": [
+        0.46,
+        0.4
+      ],
+      "yaw": -25,
+      "style": "desk",
+      "density": 1600,
+      "title": "WORK FILES",
+      "rowsVisible": 6,
+      "highlightFor": "ex3",
+      "rows": [
+        [
+          "blender · 1635 matches"
+        ],
+        [
+          "Office.blend"
+        ],
+        [
+          "Sideband Club.blend"
+        ],
+        [
+          "Sideband House Drinks.blend"
+        ],
+        [
+          "Apartment – design pass v4.blend"
+        ],
+        [
+          "Episode 1 before office link.blend"
+        ]
+      ],
+      "brightness": 1.15,
+      "frame": {
+        "color": "#24222a",
+        "border": 0.015,
+        "depth": 0.03
+      }
+    },
+    {
+      "id": "case-04-plaque",
+      "_note": "[CANDIDATE] Plaque for the Second Brain diorama in case 04 (Skye 2026-11-20). Judge round 4: renamed from \"04 / Second Brain\" so it no longer repeats case 03.",
+      "at": [
+        -5.298,
+        0.475,
+        -11.599
+      ],
+      "size": [
+        1.73,
+        0.2
+      ],
+      "yaw": 0,
+      "style": "marquee",
+      "lit": true,
+      "title": "04 / Second Brain diorama",
+      "bg": "#45202f",
+      "ink": "#efe3cc",
+      "frame": {
+        "color": "#3d1c2a",
+        "border": 0.003,
+        "depth": 0.016
+      }
+    }
+  ],
+  "models": [
+    {
+      "url": "assets/interiors/museum-renewed.glb",
+      "lightScale": 0.002,
+      "floorFinish": {
+        "image": "assets/interiors/museum-floor.jpg",
+        "bounds": [
+          -9.2,
+          -17.2,
+          18.4
+        ]
+      },
+      "hide": [
+        "MQA_SP_03_data_drives_and_tube_SP_03_data_drives_and_tube_drive_led",
+        "Cube051",
+        "Cube059",
+        "Cube067",
+        "Cube075",
+        "Cube083",
+        "Cube091"
+      ]
+    },
+    {
+      "url": "assets/interiors/museum-furniture.glb"
+    },
+    {
+      "url": "assets/props/second-brain-diorama.glb",
+      "_note": "Second Brain diorama (Skye 2026-11-20: a model of the inner-garden landscape her Second Brain is based on). Built in place on case 04's deck by the Blender session; no transform."
+    }
+  ],
+  "env": {
+    "sky": "interior",
+    "background": "#1a1814",
+    "fogNear": 14,
+    "fogFar": 40,
+    "hemi": 0.38,
+    "key": 0.35,
+    "ambient": 0.07,
+    "exposure": 0.9,
+    "reflections": 0.26,
+    "fog": false
+  },
+  "startPosition": "entrance",
+  "_measure": "Positions come from the gameplay cameras in Museum of Questionable Achievements.blend (LOC_MuseumQuestionableAchievements), converted to game axes (x, z, -y). Front door at x 0, z 0; the room runs toward -z.",
+  "_note": "Approved exhibits: Codex central volume, Commons interface, Agents of Chaos opening television. Hull Breach and unapproved replacement prints removed. Existing camera repairs retained. Ship pass 2026-11-20: SLOS HUD and Oracle are one exhibit in case 05 (Skye items 80, 81): one Oracle display, panels titled SYSTEM and WORK FILES around the orb (judge round 4); one walking loop (item 79).",
+  "positions": [
+    {
+      "id": "entrance",
+      "label": "Front desk",
+      "camera": {
+        "position": [
+          -1.6,
+          1.25,
+          -0.6
+        ],
+        "target": [
+          -5,
+          1,
+          -3.6
+        ],
+        "fov": 52,
+        "yawRange": 25,
+        "portrait": {
+          "target": [
+            -4.6,
+            0.95,
+            -1.75
+          ],
+          "fov": 60
+        }
+      },
+      "links": [
+        {
+          "to": "ex1",
+          "label": "Second Brain",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "museum-tv",
+          "label": "Agents of Chaos TV",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "inventions-view",
+          "label": "The AI Pages",
+          "dir": "forward"
+        }
+      ]
+    },
+    {
+      "id": "inventions-view",
+      "label": "The AI Pages",
+      "camera": {
+        "position": [
+          -2.6,
+          1.25,
+          -1.4
+        ],
+        "target": [
+          -2.75,
+          0.88,
+          -4.63
+        ],
+        "fov": 52,
+        "yawRange": 25,
+        "portrait": {
+          "target": [
+            -2.75,
+            0.85,
+            -4.63
+          ],
+          "fov": 60
+        },
+        "_note6": "Judge round 6: the front desk's corner cut into the bottom left; the stop steps 0.26 m right so the table stands clear."
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Front desk",
+          "dir": "left"
+        },
+        {
+          "to": "codex",
+          "label": "The Codex of Humanity",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "realm",
+          "label": "The Realm",
+          "dir": "forward",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "melaninated",
+      "label": "Melaninated",
+      "camera": {
+        "position": [
+          -5.3,
+          1.25,
+          -4.8
+        ],
+        "_fix10": "Fix 10B (judge 9f: the tablet and phone read as two specks in a big case under a canopy filling the top third). Same spot, a tighter lens aimed a little higher: the case deck and both exhibits fill the middle, the canopy is a thin band and the plaque sits above the buttons.",
+        "target": [
+          -5.3,
+          1.05,
+          -7.4
+        ],
+        "fov": 42,
+        "yawRange": 25,
+        "portrait": {
+          "target": [
+            -5.3,
+            0.9,
+            -7.4
+          ],
+          "fov": 80,
+          "_fix9": "Fix 9B: at 70 the phone cut both glass edges of case 02; 80 keeps the whole case."
+        },
+        "_note": "Judge round 5: from 2.95 m the exhibit (box and figure on the case deck) took under a tenth of the frame under the tall hood. The stop is 0.85 m closer with a tighter lens and aims lower, so the deck and its exhibit fill the middle of the frame and the whole case front and plaque stay in view.",
+        "_note6": "Judge round 6: at 2.1 m the hood filled the top and the plaque the bottom third. The stop stands 2.6 m from the case (between the round 5 and 6 framings) with the deck centred."
+      },
+      "links": [
+        {
+          "to": "ex1",
+          "label": "Second Brain",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "case04",
+          "label": "Second Brain diorama",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "codex",
+          "label": "The Codex of Humanity",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "case04",
+      "label": "Second Brain diorama",
+      "camera": {
+        "position": [
+          -5.3,
+          1.25,
+          -9.2
+        ],
+        "target": [
+          -5.3,
+          1.15,
+          -12.0
+        ],
+        "fov": 52,
+        "yawRange": 25,
+        "portrait": {
+          "position": [
+            -5.3,
+            1.25,
+            -9.3
+          ],
+          "target": [
+            -5.3,
+            0.95,
+            -12.0
+          ],
+          "fov": 86
+        },
+        "_portrait": "Judge round 5: on phone the diorama base was cut at the left edge; the portrait lens is wider (74 to 86).",
+        "_note6": "Judge round 6: at 2.0 m the canopy ran under the title and the plaque sat behind the travel buttons. The stop stands 2.8 m back at eye 1.25: the whole diorama, hood and plaque fit above the buttons."
+      },
+      "links": [
+        {
+          "to": "melaninated",
+          "label": "Melaninated",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "expanded",
+          "label": "People studies",
+          "dir": "forward",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "expanded",
+      "label": "People studies",
+      "camera": {
+        "position": [
+          -6.3,
+          1.25,
+          -12.7
+        ],
+        "target": [
+          -6.3,
+          1.45,
+          -15.79
+        ],
+        "fov": 74,
+        "yawRange": 25,
+        "portrait": {
+          "target": [
+            -6.3,
+            2.3,
+            -15.79
+          ],
+          "fov": 98,
+          "position": [
+            -6.3,
+            1.25,
+            -12.35
+          ]
+        },
+        "_note": "Judge round 5: on desktop the numbered plaque on the cabinet front was below the frame and the three placards on the ledge sat behind the nav buttons. The stop aims lower (2.1 to 1.65) with a slightly wider lens (62 to 64), so frame, ledge placards and plaque all sit above the buttons with the frame's top moulding in view.",
+        "_note6": "Judge round 6: the travel buttons sat on the numbered plaque. The stop cannot step back (the next case is behind it), so a wider lens (68 to 74) aimed a little lower keeps the frame's top moulding, lifts the plaque above the buttons and keeps the visitor at the counter end whole in frame."
+      },
+      "links": [
+        {
+          "to": "museum-tv",
+          "label": "Agents of Chaos TV",
+          "dir": "right"
+        },
+        {
+          "to": "case04",
+          "label": "Second Brain diorama",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "ex3",
+          "label": "Oracle",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "museum-tv",
+      "label": "Agents of Chaos TV",
+      "camera": {
+        "_fix10": "Fix 10B (judge 9f: pitched low and close, the bottom 40% bare wainscot, the Codex print cut by the left edge and the TV visitor out of frame). Steps 0.7 m back (still 2 m clear of the Codex dais) with a wider lens aimed at the screen: the whole TV and plaque, the Codex print whole on the left with the visitor watching in front of it, and floor instead of a wall band below.",
+        "position": [
+          0,
+          1.17,
+          -11.9
+        ],
+        "target": [
+          0,
+          1.6,
+          -15.68
+        ],
+        "fov": 60,
+        "yawRange": 25,
+        "portrait": {
+          "position": [
+            0,
+            1.17,
+            -12.2
+          ],
+          "target": [
+            0,
+            2.05,
+            -15.68
+          ],
+          "fov": 90,
+          "_fix9": "Fix 9B: at 80 the phone cut the TV frame's left edge; 90 keeps the whole frame and plaque."
+        },
+        "_note": "Judge round 5: the TV sat in the upper half with 40% empty wainscot below; the stop now aims at the gap between screen and plaque, so both sit around the centre.",
+        "_note6": "Judge round 6: a ceiling post hung into the top centre; aimed 0.13 m lower so the frame starts below it."
+      },
+      "links": [
+        {
+          "to": "realm",
+          "label": "The Realm",
+          "dir": "right"
+        },
+        {
+          "to": "entrance",
+          "label": "Front desk",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "expanded",
+          "label": "People studies",
+          "dir": "left"
+        }
+      ]
+    },
+    {
+      "id": "realm",
+      "label": "The Realm",
+      "camera": {
+        "position": [
+          6.3,
+          1.25,
+          -12.7
+        ],
+        "target": [
+          6.3,
+          1.45,
+          -15.79
+        ],
+        "fov": 74,
+        "yawRange": 25,
+        "portrait": {
+          "target": [
+            6.3,
+            2.3,
+            -15.79
+          ],
+          "fov": 98,
+          "position": [
+            6.3,
+            1.25,
+            -12.35
+          ]
+        },
+        "_note": "Judge round 5: on desktop the numbered plaque on the cabinet front was below the frame and the three placards on the ledge sat behind the nav buttons. The stop aims lower (2.1 to 1.65) with a slightly wider lens (62 to 64), so frame, ledge placards and plaque all sit above the buttons with the frame's top moulding in view.",
+        "_note6": "Judge round 6: the travel buttons sat on the numbered plaque. The stop cannot step back (the next case is behind it), so a wider lens (68 to 74) aimed a little lower keeps the frame's top moulding, lifts the plaque above the buttons and keeps the visitor at the counter end whole in frame."
+      },
+      "links": [
+        {
+          "to": "inventions-view",
+          "label": "The AI Pages",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "commons",
+          "label": "The Commons",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "museum-tv",
+          "label": "Agents of Chaos TV",
+          "dir": "left"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "label": "Oracle",
+      "camera": {
+        "position": [
+          5.2,
+          1.25,
+          -9.15
+        ],
+        "target": [
+          5.3,
+          0.95,
+          -12
+        ],
+        "fov": 52,
+        "yawRange": 25,
+        "portrait": {
+          "target": [
+            4.94,
+            0.95,
+            -12.14
+          ],
+          "fov": 100,
+          "_fix9": "Fix 9B: phone turns 2 degrees left and widens so the talkable visitor left of case 05 and both side panels (SYSTEM, WORK FILES) are whole."
+        }
+      },
+      "links": [
+        {
+          "to": "expanded",
+          "label": "People studies",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "codex",
+          "label": "The Codex of Humanity",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "commons",
+          "label": "The Commons",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "commons",
+      "label": "The Commons",
+      "camera": {
+        "_fix10": "Fix 10B (judge 9f: the lower 40% bare wainscot and the talkable visitor cut at the feet in the bottom-left corner). Steps 0.8 m back from the screen (Oracle's stop at 5.2, -9.15 looks north, so the headings differ) with a slightly wider lens: the visitor stands whole beside the screen and plaque.",
+        "position": [
+          5.1,
+          1.17,
+          -9.0
+        ],
+        "target": [
+          8.8,
+          1.55,
+          -9.15
+        ],
+        "fov": 54,
+        "yawRange": 25,
+        "portrait": {
+          "target": [
+            8.8,
+            1.6,
+            -9.41
+          ],
+          "fov": 94,
+          "_fix9": "Fix 9B: phone turns 8 degrees left and widens so the talkable visitor beside the screen stands in frame with the whole screen and plaque."
+        },
+        "_note": "Judge round 5: the screen sat in the upper half above empty wainscot; aimed 0.2 m higher so the screen and its plaque are centred.",
+        "_note6": "Judge round 6: the stop showed nobody. Aimed lower (2.1 to 1.6; phone 1.9 to 1.7) so the visitor beside the screen shows from the waist up instead of a head in the bottom corner; the screen and plaque sit in the upper middle."
+      },
+      "links": [
+        {
+          "to": "ex3",
+          "label": "Oracle",
+          "dir": "left"
+        },
+        {
+          "to": "realm",
+          "label": "The Realm",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "ex1",
+          "label": "Second Brain",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "ex1",
+      "label": "Second Brain",
+      "camera": {
+        "position": [
+          5.3,
+          1.25,
+          -4.45
+        ],
+        "target": [
+          5.3,
+          0.9,
+          -7.4
+        ],
+        "fov": 52,
+        "yawRange": 25,
+        "portrait": {
+          "target": [
+            5.3,
+            0.9,
+            -7.4
+          ],
+          "fov": 80,
+          "_fix9": "Fix 9B: at 70 the phone cut both glass edges of case 03; 80 keeps the whole case."
+        }
+      },
+      "links": [
+        {
+          "to": "commons",
+          "label": "The Commons",
+          "dir": "forward"
+        },
+        {
+          "to": "entrance",
+          "label": "Front desk",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "melaninated",
+          "label": "Melaninated",
+          "dir": "left",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "codex",
+      "label": "The Codex of Humanity",
+      "camera": {
+        "_fix8": "Fix round 8 (judge 8f: the dais top filled the lower 40% and its rim curved under the camera at both bottom corners, so the view read as standing on the exhibit). Same spot outside the rope (dais edge z -7.23), eye 1.17 (1.25 above the sunken carpet at y -0.08, as at the TV and Commons stops) and the lens tipped level and narrowed: the book and its plaque fill the frame and only the far half of the dais shows below them.",
+        "position": [
+          0,
+          1.17,
+          -6.3
+        ],
+        "target": [
+          0,
+          1.3,
+          -9.2
+        ],
+        "fov": 42,
+        "yawRange": 15,
+        "portrait": {
+          "target": [
+            0,
+            1.35,
+            -9
+          ],
+          "fov": 78,
+          "_fix9": "Fix 9B: at 72 the phone cut both pages of the open book; 78 aimed a little higher keeps the book and plaque whole without the dais band under the buttons."
+        }
+      },
+      "links": [
+        {
+          "to": "melaninated",
+          "label": "Melaninated",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "ex3",
+          "label": "Oracle",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "inventions-view",
+          "label": "The AI Pages",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        0,
+        1.3,
+        -0.15
+      ],
+      "positions": [
+        "entrance"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "museum"
+      }
+    },
+    {
+      "id": "ex0",
+      "kind": "inspect",
+      "label": "Melaninated",
+      "at": [
+        -5.43,
+        1.03,
+        -7.37
+      ],
+      "positions": [
+        "melaninated"
+      ],
+      "doneWhen": {
+        "discovered": "museum_melinin"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "museum_melinin"
+        },
+        {
+          "do": "inspect",
+          "title": "Melaninated",
+          "text": "Melaninated is a photo-editor project designed for melanin-rich skin. Its color-processing approach aims to smooth skin without lightening the original tone, and add glow without a washed-out result.",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "ex1",
+      "kind": "inspect",
+      "label": "Second Brain",
+      "at": [
+        5.3,
+        1.15,
+        -7.35
+      ],
+      "positions": [
+        "ex1"
+      ],
+      "doneWhen": {
+        "discovered": "museum_secondbrain"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "museum_secondbrain"
+        },
+        {
+          "do": "inspect",
+          "title": "Second Brain",
+          "text": "Second Brain is the reference system Skye built in April 2026. It records where every project’s files live and why she made each decision, so that future-Skye and any new AI session can start from what is on file.",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "kind": "inspect",
+      "label": "SLOS",
+      "at": [
+        4.919,
+        1.28,
+        -12.011
+      ],
+      "positions": [
+        "ex3"
+      ],
+      "doneWhen": {
+        "discovered": "museum_hud"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "museum_hud"
+        },
+        {
+          "do": "inspect",
+          "title": "SLOS",
+          "text": "Skye's AI workspace: the place where she stores AI data and manages her projects, driven by a locally running language model.",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "kind": "inspect",
+      "label": "Oracle",
+      "at": [
+        5.48,
+        0.99,
+        -12.038
+      ],
+      "positions": [
+        "ex3"
+      ],
+      "doneWhen": {
+        "discovered": "museum_oracle"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "museum_oracle"
+        },
+        {
+          "do": "inspect",
+          "title": "Oracle",
+          "text": "Oracle is Skye's custom-designed AI interface for finding her files and working across her projects. It connects her requests with the documents, tools and saved work in SLOS.",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "inventions",
+      "kind": "inspect",
+      "label": "The AI Pages",
+      "at": [
+        -2.66,
+        1.045,
+        -4.66
+      ],
+      "positions": [
+        "inventions-view"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "museum_inventions"
+        },
+        {
+          "do": "inspect",
+          "title": "The AI Pages",
+          "text": "The AI Pages is Skye’s concept for a platform where AI creators share how their work was made. Alongside the finished result, they would document prompts, iterations, experiments and failures so other people could learn from the process.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "museum_inventions"
+      }
+    },
+    {
+      "id": "people-studies",
+      "kind": "inspect",
+      "label": "Great Generals · People studies",
+      "positions": [
+        "expanded"
+      ],
+      "at": [
+        -5.1,
+        3.17,
+        -15.8
+      ],
+      "doneWhen": {
+        "discovered": "museum_generals"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "museum_generals"
+        },
+        {
+          "do": "inspect",
+          "kicker": "Discovery",
+          "title": "Great Generals · People studies",
+          "text": "Great Generals is Skye’s strategy game on real time rather than turns: kingdoms keep running while players are away. This sheet draws seven of its peoples. The humans, elves, dwarves and vampires are drawn with dark brown skin.",
+          "image": "assets/discoveries/museum/great-generals.webp"
+        }
+      ]
+    },
+    {
+      "id": "realm-map",
+      "kind": "inspect",
+      "label": "The Realm · Terra",
+      "_fix8": "Fix round 8 (judge 8f nit): the hotspot was titled 'Worlds on paper' but opens 'The Realm · Terra', and its kicker read Inspect where every other exhibit reads Discovery.",
+      "positions": [
+        "realm"
+      ],
+      "at": [
+        6.3,
+        2,
+        -15.79
+      ],
+      "doneWhen": {
+        "discovered": "museum_realm"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "museum_realm"
+        },
+        {
+          "do": "inspect",
+          "kicker": "Discovery",
+          "title": "The Realm · Terra",
+          "text": "The wall map shows Terra, the world The Realm is set on, with a violet band labelled “Unstable Region” along the eastern edge. The elven city of Silvermoon keeps Hearth Law, under which water is given before names are asked.",
+          "image": "assets/discoveries/museum/terra.webp"
+        }
+      ]
+    },
+    {
+      "id": "codex",
+      "kind": "inspect",
+      "label": "The Codex of Humanity",
+      "at": [
+        0,
+        1.27,
+        -9.17
+      ],
+      "positions": [
+        "codex"
+      ],
+      "doneWhen": {
+        "discovered": "museum_codex"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "museum_codex"
+        },
+        {
+          "do": "inspect",
+          "title": "The Codex of Humanity",
+          "text": "Skye’s Laws of Humanity and their supporting writings form The Codex of Humanity. This open volume reproduces Laws 1 and 4 from Book II, version 0.6. Law 1 begins: “Seek truth, and change your understanding when better knowledge requires it.”",
+          "image": "assets/discoveries/museum/codex-spread.png",
+          "kicker": "Discovery"
+        }
+      ],
+      "_at": "Judge round 5: on phone the hover chip under the marker sat on the plaque text \"THE CODEX OF HUMANITY\"; the marker sits higher on the book's spine (measured 2026-11-21) so the chip lands on the pages."
+    },
+    {
+      "id": "commons",
+      "kind": "inspect",
+      "label": "The Commons",
+      "at": [
+        8.8,
+        1.9,
+        -9
+      ],
+      "positions": [
+        "commons"
+      ],
+      "doneWhen": {
+        "discovered": "museum_commons"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "museum_commons"
+        },
+        {
+          "do": "inspect",
+          "title": "The Commons",
+          "text": "The Commons is Skye’s browser-based meeting place for different AI models. She can address one model directly, invite a group conversation, or put a question into debate; the models can answer her and respond to each other. This image shows the actual interface.",
+          "image": "assets/discoveries/museum/commons-interface.png",
+          "kicker": "Discovery"
+        }
+      ]
+    },
+    {
+      "id": "opening-tv",
+      "kind": "inspect",
+      "label": "Agents of Chaos · Opening",
+      "_fix8": "Fix round 8 (judge 8f nit: on phone the magnifier sat on Sprocket's face in the film). Moved to the screen's lower-right corner.",
+      "at": [
+        0.95,
+        1.62,
+        -15.67
+      ],
+      "positions": [
+        "museum-tv"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Agents of Chaos · Opening",
+        "text": "Agents of Chaos is Skye’s workplace sitcom set in Frequen City, starring the agents you have been meeting. This is its opening. Watch the full video with sound. It loops quietly while you explore.",
+        "video": "assets/video/agents-of-chaos-opening.mp4",
+        "poster": "assets/video/agents-of-chaos-opening.jpg",
+        "kicker": "Television"
+      }
+    },
+    {
+      "id": "case04-diorama",
+      "kind": "inspect",
+      "label": "Second Brain diorama",
+      "at": [
+        -5.3,
+        1.1,
+        -12.0
+      ],
+      "positions": [
+        "case04"
+      ],
+      "_note": "[CANDIDATE] Judge round 4: cases 03 and 04 were both titled Second Brain. Case 04 is now the Second Brain diorama (Skye 2026-11-20: a model of the inner-garden landscape her Second Brain is based on; landscape items from the Blender session's card). The source journal is private and is never quoted.",
+      "action": [
+        {
+          "do": "inspect",
+          "kicker": "Case 04",
+          "title": "Second Brain diorama",
+          "text": "A model of the landscape Skye's Second Brain is based on: a valley, forest, garden, mountains and sea. The Second Brain itself, her reference system, is in case 03."
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "curator",
+      "character": "curator",
+      "at": [
+        -4.6,
+        0,
+        -1.75
+      ],
+      "facing": 69,
+      "dialogue": "npc_curator",
+      "positions": [
+        "entrance"
+      ],
+      "talkMarkerHeight": 1.04,
+      "_note6": "Judge round 6: the talk icon floated about 0.5 m above the head; it now sits just over it."
+    },
+    {
+      "id": "visitor_generals",
+      "character": "museum_visitor_mintie",
+      "_fix9": "Fix 9B (judges 8c/8f: the museum stood the bar's bar_patron_* models): every museum visitor now uses a museum-owned character key, and the duplicate dusk body (visitor_codex, also the AI Pages reader) is now moss.",
+      "_note": "Ambient visitor by the notes wall, looking toward the Melaninated case. Seen from Front desk, The AI Pages and Melaninated, never in front of an exhibit. No lines, not clickable.",
+      "at": [
+        -7.85,
+        0,
+        -10.3
+      ],
+      "facing": 40,
+      "positions": [
+        "melaninated"
+      ],
+      "floorContact": true
+    },
+    {
+      "id": "visitor_tv",
+      "character": "museum_visitor_lavi",
+      "_note": "Ambient visitor watching the Agents of Chaos TV (judge round 6: at the notes wall it stood behind visitor_generals and the two read as one figure, and the TV stop showed nobody). Right of the screen against the wainscot, half turned to it, 2.6 m from the stop so it does not cover the lens. No lines, not clickable.",
+      "_fix8": "Fix round 8 (judge 8f: 3.1 m from the TV stop with its back turned, it filled the right 20% of that frame and was cut by the edge; the TV wall is only 3.1 m from the stop, so anyone there is a cut foreground figure). Moved right of the TV stop's frame, turned to the screen; seen watching from the Codex stop.",
+      "at": [
+        2.0,
+        0,
+        -15.0
+      ],
+      "facing": -100,
+      "_fix10": "Fix 10B (judge 9f: out of frame at the TV stop, and from Oracle and Second Brain it stood stacked with the other visitors in front of case 05). The TV stop now stands 0.7 m further back with a wider lens, and she watches from right of the screen, 0.7 m in front of the wall, whole in frame (feet included) and clear of the TV frame and the Codex print; outside the Oracle and Second Brain frames.",
+      "positions": [
+        "museum-tv"
+      ],
+      "floorContact": true
+    },
+    {
+      "id": "visitor_studies",
+      "character": "museum_visitor_pip",
+      "at": [
+        -4.4,
+        0,
+        -15.0
+      ],
+      "facing": -102,
+      "pose": "idle",
+      "positions": [
+        "expanded"
+      ],
+      "floorContact": true,
+      "_note": "Ambient visitor in the corner looking up at the People studies frame; seen at the left of the Second Brain diorama stop, clear of the case. No lines, not clickable.",
+      "_note6": "Judge round 6: the People studies stop showed nobody; this visitor now stands just past the right end of the placard counter (0.3 m clear of it), turned to the placards, whole inside that frame."
+    },
+    {
+      "id": "visitor_pages",
+      "character": "museum_visitor_sunny",
+      "_note": "Ambient visitor between the Codex and case 03, waving to visitor_print 0.85 m away. Judge round 5: at (-1.4, -4.6) she covered the \"01 / THE CODEX OF HUMANITY\" plinth band from The AI Pages. Seen left of case 03 from Second Brain and right of the Codex plinth from The AI Pages, outside the Codex stop's frame and 0.9 m off its walk to Oracle. No lines, not clickable.",
+      "at": [
+        2.9,
+        0,
+        -8.8
+      ],
+      "facing": 60,
+      "positions": [
+        "ex1"
+      ],
+      "pose": "idle",
+      "_fix10": "Fix 10B: her partner moved to the Codex, so she now looks at case 03 instead of waving.",
+      "floorContact": true
+    },
+    {
+      "id": "visitor_print",
+      "character": "museum_visitor_skyline",
+      "at": [
+        2.0,
+        0,
+        -7.4
+      ],
+      "facing": -112,
+      "pose": "idle",
+      "_fix10": "Fix 10B (judge 9f: four or five visitors bunched shoulder to shoulder left of case 03 from Second Brain). Steps out of that frame to the Codex dais's east side, reading the book; outside the Codex, Second Brain and Oracle frames.",
+      "positions": [
+        "ex1"
+      ],
+      "floorContact": true,
+      "_note": "Ambient visitor talking with visitor_pages. No lines, not clickable."
+    },
+    {
+      "id": "visitor_realm_a",
+      "character": "museum_visitor_peachy",
+      "at": [
+        -1.8,
+        0,
+        -11.2
+      ],
+      "facing": 42,
+      "pose": "idle",
+      "_fix10": "Fix 10B (judge 9f: from Oracle it stood stacked behind the talkable visitor, and from Second Brain it read as standing inside case 03). Now at the Codex dais's north-west edge reading the book, 5.2 m out and whole left of the lectern from the Codex stop (at x -2.4 the left frame edge cut it); outside the Oracle and Second Brain frames and 0.9 m clear of the Expanded-to-TV walk.",
+      "positions": [
+        "codex"
+      ],
+      "floorContact": true,
+      "_note": "Ambient visitor between the TV and The Realm, talking with visitor_realm_b. Seen right of the lectern from the Codex stop and left of the Oracle case from Oracle. No lines, not clickable."
+    },
+    {
+      "id": "visitor_realm_b",
+      "character": "museum_visitor_bitty",
+      "dialogue": "museum_visitor_oracle",
+      "_fix9": "Fix 9B (judge 8f: an 11-stop museum had one voice): talkable at the Oracle stop, 3.4 m out, left of case 05 with the sightline passing outside the glass (at -13.1 the case glass hid the talk marker), turned to the stop.",
+      "at": [
+        3.4,
+        0,
+        -12.8
+      ],
+      "facing": 26,
+      "_fix10": "Fix 10B (judge 9f: from the Codex stop this visitor was cut by the right frame edge, and it stood on the straight TV-to-Realm walk). 0.6 m further back and 0.35 m west: whole right of the book from Codex, still left of case 05 outside its glass from Oracle (4.1 m, turned to the stop), 0.5 m off the walk line.",
+      "positions": [
+        "ex3"
+      ],
+      "floorContact": true,
+      "_note": "Ambient visitor listening to visitor_realm_a. No lines, not clickable.",
+      "_note6": "Judge round 6: from The Codex of Humanity this visitor stood straight behind visitor_realm_a and the two fused; it now stands 0.95 m to its side, face to face."
+    },
+    {
+      "id": "visitor_commons",
+      "character": "museum_visitor_nox",
+      "dialogue": "museum_visitor_commons",
+      "_fix9": "Fix 9B (judge 8f: one voice; back turned in the left foreground): talkable, turned from the screen to face The Commons stop (2.6 m: the screen wall is 2.9 m from the stop, so no spot 4 m out is in frame). Pose removed so he turns to you.",
+      "_note": "Ambient visitor looking across at the Oracle case. Judge round 5: at (7.7, -10.45) he stood 2.3 m from The Commons stop, cropped into the bottom-left corner over the pause button. No lines, not clickable.",
+      "_fix8": "Fix round 8 (judge 8f: 2.7 m from The Commons stop he took the left quarter of the frame and was cut by its edge; the screen wall is only 2.9 m from the stop). Now 0.5 m off the wall just left of the screen frame (screen edge z -9.92), inside the frame from the waist up as judge round 6 asked, turned half to the screen. Tries at (8.0, -11.0) and (7.7, -12.2) left him cut by the edge or out of the stop entirely.",
+      "at": [
+        8.5,
+        0,
+        -10.25
+      ],
+      "facing": -59,
+      "positions": [
+        "commons"
+      ],
+      "floorContact": true,
+      "_note6": "Judge round 6: The Commons stop showed nobody; this visitor now stands left of the screen, 0.5 m off the wall, half turned to it."
+    },
+    {
+      "id": "visitor_codex",
+      "character": "museum_visitor_moss",
+      "_note": "[N6e] Ambient visitor (existing bitty body). No lines, not clickable.",
+      "_fix8": "Fix round 8 (judge 8f: at the counter's left end, 2.7 to 3 m from The Realm stop, it took the left quarter of the frame and was cut by its edge). Moved to the east wall past the plant, outside that frame, turned to the map; seen from the Oracle stop.",
+      "at": [
+        8.35,
+        0,
+        -13.5
+      ],
+      "facing": -133,
+      "positions": [
+        "realm"
+      ],
+      "floorContact": true,
+      "_note6": "Judge round 6: The Realm stop showed nobody; this visitor now stands just past the left end of the placard counter (0.3 m clear of it), turned to the map, whole inside that frame and clear of the plant."
+    }
+  ],
+  "lights": "assets/interiors/museum.lights.json",
+  "lampScale": 0.36,
+  "outlines": "assets/outlines/museum-interior.glb",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave building"
+  },
+  "windowView": {
+    "street": "museum",
+    "rotation": 7.59,
+    "origin": [
+      -300,
+      1.98,
+      -45.75
+    ],
+    "day": "assets/city/views/museum-doorway-day.jpg",
+    "late": "assets/city/views/museum-doorway-late.jpg"
+  },
+  "onFirstEnter": [
+    {
+      "do": "dialogue",
+      "tree": "npc_curator",
+      "npc": "curator",
+      "greeting": true,
+      "_note": "Judge round 7 (N.3): the caption 'Come in. Have a look around.' was followed on talk by the curator's own welcome, two welcomes. The arrival caption is now the tree's opener, and the first talk skips it."
+    }
+  ]
+}

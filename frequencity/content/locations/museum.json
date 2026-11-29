@@ -1,0 +1,417 @@
+{
+  "name": "Museum of Questionable Achievements",
+  "castScale": 1.3,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: portico floor 0.358, doors x -302.1..-297.9 about 3 m high, display frames 0.7 to 3.34. Street scale x1.3 (1.51 to 1.69 m).",
+  "music": "assets/audio/music/overworld-opening-theme.ogg",
+  "subtitle": "Kernel Avenue",
+  "mapName": "Museum",
+  "mapPin": {
+    "x": 18,
+    "y": 50
+  },
+  "interior": "museum-interior",
+  "screens": [
+    {
+      "id": "window-first-build",
+      "_note": "[CANDIDATE] Skye 2026-11-20: the first Toy Plane jet, Haiku at Low effort (Futuristic Jet, Headless Blender contest). Source V:/SLOS/tools/Music Visualizer Kit/assets/aircraft-futuristic-jet/renders/hero_front_quarter_gear_down.png (1280x720, copy E:/SLOS/01_Project_folders/HNCP/episode-001-headless-blender/yt-footage/haiku/jet-low-poly/low/hero_front_quarter_gear_down.png). Record: E:/SLOS/01_Project_folders/HNCP/episode-001-headless-blender/portrait-pack-15-attribution-update/manifest.json. Banner lettering THE FIRST BUILD is baked in the museum model; any retitle is a Blender job. Judge round 4 (2026-11-20): both renders are grey jets on the same grey studio backdrop, so the two windows read as one image. This file is the same render, uncropped, with only the plain grey backdrop keyed out (flood fill from the border) and replaced by a maroon mat, so each silhouette reads (slab tails and plate wings / swept F-22 shape); the jet pixels are untouched. Built by a one-off PIL script from the source above; the unframed museum-toy-plane-jet-v1.webp stays as the plain copy.",
+      "at": [
+        -308.45,
+        2.51,
+        -46.93
+      ],
+      "size": [
+        3.5,
+        1.97
+      ],
+      "_fix9": "Pre-round-9 (judge 8c: THE FIRST BUILD display off-centre in its window, 8 px left gap and 28 px right): the baked display board stands 0.5 m proud of the glass, so from Across the street it shifted left of the window. The screen moves 0.35 m right (centred on the glass as seen from Across) and grows to 3.5 x 1.97 so it still covers the baked board.",
+      "yaw": 0,
+      "style": "picture",
+      "brightness": 0.86,
+      "image": "assets/posters/museum-toy-plane-jet-v1-framed.webp"
+    },
+    {
+      "id": "window-after-review",
+      "_note": "[CANDIDATE] Skye 2026-11-20: the touched-up jet, Haiku at Extra High effort (F-22 shape-pass submission, Headless Blender contest). Source V:/SLOS/tools/Music Visualizer Kit/assets/aircraft-f22-raptor-game/submission/renders/hero_front_quarter.png (1280x720). Record: E:/SLOS/01_Project_folders/HNCP/episode-001-headless-blender/portrait-pack-15-attribution-update/manifest.json. Banner lettering AFTER THE REVIEW is baked in the museum model; any retitle is a Blender job. Judge round 4 (2026-11-20): both renders are grey jets on the same grey studio backdrop, so the two windows read as one image. This file is the same render, uncropped, with only the plain grey backdrop keyed out (flood fill from the border) and replaced by a navy mat, so each silhouette reads (slab tails and plate wings / swept F-22 shape); the jet pixels are untouched. Built by a one-off PIL script from the source above; the unframed museum-toy-plane-jet-v2.webp stays as the plain copy.",
+      "at": [
+        -291.35,
+        2.51,
+        -46.93
+      ],
+      "size": [
+        3.5,
+        1.97
+      ],
+      "_fix9": "Pre-round-9: matched to THE FIRST BUILD display (same parallax correction from Across the street, 0.15 m left; same 3.5 x 1.97 size so the pair reads as one set).",
+      "yaw": 0,
+      "style": "picture",
+      "brightness": 0.86,
+      "image": "assets/posters/museum-toy-plane-jet-v2-framed.webp"
+    },
+    {
+      "id": "caption-first-build",
+      "style": "brass",
+      "at": [
+        -308.45,
+        1.74,
+        -46.9
+      ],
+      "yaw": 0,
+      "size": [
+        2.0,
+        0.34
+      ],
+      "title": "Haiku · Low effort",
+      "inscription": "Headless Blender contest",
+      "_note": "[CANDIDATE] Fix pass 10 (judge 9c, Skye: the two jet windows \"don't make any sense\"): a brass caption hung under THE FIRST BUILD display, from this file's own window note (the first Toy Plane jet, Haiku at Low effort, Headless Blender contest). Fix pass 10 review: under the display the planter, bench and bitties hid it, so it now sits on the bottom band of the display glass (1.57 to 1.91, 3 cm proud of the print), above the planter tops."
+    },
+    {
+      "id": "caption-after-review",
+      "style": "brass",
+      "at": [
+        -291.35,
+        1.74,
+        -46.9
+      ],
+      "yaw": 0,
+      "size": [
+        2.0,
+        0.34
+      ],
+      "title": "Haiku · Extra High effort",
+      "inscription": "Headless Blender contest",
+      "_note": "[CANDIDATE] Fix pass 10 (judge 9c): the matching caption under AFTER THE REVIEW, from this file's window note (the touched-up jet, Haiku at Extra High effort, Headless Blender contest)."
+    }
+  ],
+  "models": [
+    {
+      "url": "assets/city/ext-museum.glb",
+      "hide": [
+        "FC_STAGE_Museum_15",
+        "FC_STAGE_Museum_16",
+        "Museum_|_recessed_diffuser"
+      ],
+      "_hide": "FC_STAGE_Museum_15/16: old window art. Museum | recessed diffuser (judge round 5): a 3.3 m light strip at y 7.47 lying on the top edge of the MUSEUM letters read as a doubled plate across the sign frame."
+    },
+    {
+      "url": "assets/city/backdrop-port.glb",
+      "outside": [
+        -356,
+        -106,
+        -244,
+        -40
+      ]
+    },
+    {
+      "url": "assets/city/port-waterfront.glb",
+      "outside": [
+        -356,
+        -106,
+        -244,
+        -40
+      ]
+    },
+    {
+      "url": "assets/city/museum-bookshop-row.glb",
+      "showInPhotograph": true,
+      "hide": [
+        "guide1"
+      ]
+    },
+    {
+      "url": "assets/city/museum-lettering.glb"
+    },
+    {
+      "url": "assets/city/museum-transit-stop.glb",
+      "position": [
+        -312,
+        0.2,
+        -27.85
+      ],
+      "showInPhotograph": true
+    },
+    {
+      "url": "assets/city/sidewalks/museum.glb",
+      "showInPhotograph": true,
+      "hide": [
+        "geometry_0",
+        "geometry_1",
+        "geometry_2",
+        "geometry_3",
+        "geometry_090f864e49da7",
+        "geometry_1aea8171f23ba",
+        "geometry_227c40c955bfd",
+        "geometry_3f72f39258e05",
+        "geometry_02c38a2b06109",
+        "geometry_182f9314e2aa1",
+        "geometry_2695e2b268442",
+        "geometry_3efffe50b0767",
+        "geometry_4"
+      ]
+    },
+    {
+      "url": "assets/city/frontage-construction/museum.glb"
+    },
+    {
+      "url": "assets/city/traffic/hatchback.glb",
+      "position": [
+        -320.025,
+        0.2,
+        -21.4
+      ],
+      "rotationY": 90,
+      "showInPhotograph": true,
+      "parkedVehicle": "hatchback"
+    },
+    {
+      "url": "assets/city/traffic/city-pod.glb",
+      "position": [
+        -306.775,
+        0.2,
+        -21.4
+      ],
+      "rotationY": 90,
+      "showInPhotograph": true,
+      "parkedVehicle": "city-pod"
+    }
+  ],
+  "env": {
+    "fogNear": 300,
+    "fogFar": 2400,
+    "fill": 0.9
+  },
+  "ambient": {
+    "pedestrians": 7,
+    "paths": [
+      [
+        [
+          -286,
+          0.36,
+          -39.2
+        ],
+        [
+          -314,
+          0.36,
+          -39.2
+        ]
+      ]
+    ],
+    "talkPositions": [
+      "street"
+    ],
+    "_greetings": "Pre-round-9: “I came for one exhibit. I’ve been saying that since lunch.” and “They gave the whole place a D. The curator framed the grade.” moved to the talkable visitor right of the doors (dialogue/museum_street_visitor.json).",
+    "greetings": [
+      "The curator has a story for just about everything in there.",
+      "Half the exhibits have a plaque. I read all of them and regret none.",
+      "Some of it got built, some got prototyped, and the rest is ‘proposed.’ Very honest museum."
+    ],
+    "lanes": [
+      [
+        -0.01
+      ]
+    ],
+    "_paths": "2026-11-20 judge round 4: one one-way lane on the public pavement (z -39.2), behind the Front doors stop and 6.7 m in front of the visitors at the doors, so from Across the street walkers never pass each other at the same depth (the two opposite lanes 2 m apart read as merged bitties).",
+    "_greetings8": "[CANDIDATE] 2026-11-22 judge round 8: Half plus half left no rest; the line now reads Some of it got built, some got prototyped."
+  },
+  "startPosition": "street",
+  "positions": [
+    {
+      "id": "street",
+      "label": "Front doors",
+      "camera": {
+        "position": [
+          -298.1,
+          1.62,
+          -40.4
+        ],
+        "target": [
+          -300,
+          2.3,
+          -47.2
+        ],
+        "fov": 46,
+        "yawRange": 76,
+        "_note7": "Judge round 7 (Skye: about 45% of the Front doors frame was the two empty black windows): square on, the windows either side of the doors filled the frame edges. The stop moves 2.8 m right along the forecourt and looks across the portico at the doors (22 degrees): the doors stay centred, the near column frames the right edge, the colonnade and its ceiling give depth and the windows read as glass in perspective (about a quarter of the frame).",
+        "portrait": {
+          "position": [
+            -298.1,
+            1.62,
+            -40.4
+          ],
+          "target": [
+            -299.65,
+            2.9,
+            -47.2
+          ],
+          "fov": 106,
+          "_fix9": "Pre-round-9 (judge 8c: a visitor cut at the right edge): 6 degrees wider and turned 0.35 m right, so the waving visitor left of the doors, the talkable visitor and its partner stand whole either side of the doors.",
+          "_note6": "Judge round 6: on the phone the three-line title and the Lead card covered the top of the doorway. Aimed higher (2.7), the whole doorway sits in the clear band between the title card and the travel button with the portico ceiling under the title card; the wider lens keeps the waving visitor and the talking pair either side of the doors in frame."
+        },
+        "_note": "2026-11-20 judge round 4: the stop stood on the kerb with walkers crossing between it and the doors. It now stands on the forecourt, 5.6 m from the doors; the walkers use the public pavement behind it and two pairs of visitors talk either side of the doors (street minimum 4). Phone steps back to the pavement so both pairs stay in frame.",
+        "_fix10": "Fix pass 10 (judge 9c: the near fluted column, measured at x -296.2, z -44.1, filled the right edge 3.5 m from the lens and cut the visitor at the right window in half). The stop steps 0.9 m left along the forecourt: the column now stands just outside the right edge and the talking pair right of the doors stand whole and clear of it."
+      },
+      "links": [
+        {
+          "to": "across",
+          "transition": "cut",
+          "label": "Across the street",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "across",
+      "label": "Across the street",
+      "camera": {
+        "position": [
+          -296.5,
+          1.624,
+          -29
+        ],
+        "target": [
+          -300,
+          4.4,
+          -47.2
+        ],
+        "fov": 58,
+        "yawRange": 70,
+        "portrait": {
+          "target": [
+            -299,
+            8.2,
+            -47.2
+          ],
+          "fov": 108,
+          "_note6": "Judge round 6: on the phone the title and Lead cards covered the top of the facade. The view tilts up (target 4.0 to 5.0) so the facade sits lower, below the title card.",
+          "_note8": "2026-11-22 judge round 8: on the phone the building was cut at both sides with both window signs cropped. A wider lens (84 to 108) aimed 1 m right (the stop stands right of centre) shows the whole facade and both window displays; the road band drops to about a sixth of the frame."
+        }
+      },
+      "links": [
+        {
+          "to": "street",
+          "transition": "cut",
+          "label": "Front doors",
+          "dir": "forward"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "enter",
+      "kind": "door",
+      "label": "Enter",
+      "at": [
+        -300,
+        1.66,
+        -47.2
+      ],
+      "positions": [
+        "street"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "museum-interior"
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "id": "window_viewer_a",
+      "character": "museum_street_lemo",
+      "at": [
+        -307,
+        0.358,
+        -45
+      ],
+      "facing": -124,
+      "floorContact": true,
+      "_note": "Ambient visitor looking at THE FIRST BUILD window display (judge round 5: the window viewers looked at nothing, and the two pairs either side of the doors were mirror images). Seen from Across the street; outside the Front doors frame. No lines, not clickable.",
+      "positions": [
+        "across"
+      ]
+    },
+    {
+      "id": "door_visitor_c",
+      "character": "museum_street_bitty",
+      "at": [
+        -302.2,
+        0.358,
+        -45.2
+      ],
+      "facing": 160,
+      "pose": "wave",
+      "floorContact": true,
+      "_note": "Ambient visitor left of the doors, waving toward the street. No lines, not clickable."
+    },
+    {
+      "id": "window_viewer_b",
+      "character": "museum_street_skyline",
+      "at": [
+        -296.5,
+        0.358,
+        -46.6
+      ],
+      "facing": -36,
+      "_fix9": "Pre-round-9: own museum character key (judge 8c: bar-patron bodies at the museum). Stands 2 m behind and right of the talkable visitor, talking to it, clear of it on desktop (its hand no longer reaches the other visitor's shoulder, judge 8c nit); the phone frame turns right to hold it whole (it was cut at the right edge).",
+      "pose": "explain",
+      "_note7": "Judge round 7: with the Front doors stop moved right, the right-hand pair stood in front of the right door leaf; it now talks right of the door frame, in front of the right window.",
+      "floorContact": true,
+      "_note": "Ambient visitor right of the doors, talking with door_visitor_d. No lines, not clickable.",
+      "positions": [
+        "street"
+      ]
+    },
+    {
+      "id": "door_visitor_d",
+      "character": "museum_street_dusk",
+      "at": [
+        -297.65,
+        0.358,
+        -45.0
+      ],
+      "facing": 7,
+      "floorContact": true,
+      "dialogue": "museum_street_visitor",
+      "positions": [
+        "street"
+      ],
+      "_note": "Ambient visitor listening to window_viewer_b. No lines, not clickable.",
+      "_fix9": "Pre-round-9 (judge 8c: no talkable at any exterior). Talkable: steps 0.65 m toward the stop (4.6 m from Front doors, 15 degrees right of the doors, clear of the door leaves), facing you; its feet stay inside the narrow desktop lens. Was the police station's visitor body (police_visitor_b); now its own museum key. Speaks two greetings-pool lines (moved out of the pool)."
+    }
+  ],
+  "onFirstEnter": [
+    {
+      "do": "narrate",
+      "line": "museum_arrive"
+    },
+    {
+      "do": "residentHello",
+      "text": "Welcome. Questionable achievements, right this way."
+    }
+  ],
+  "unlockWhen": {
+    "visited": "slos-hq"
+  },
+  "optional": true,
+  "crossing": {
+    "hotspot": "enter",
+    "label": "Enter the museum"
+  },
+  "horizon": {
+    "day": "assets/city/views/museum-day.jpg",
+    "late": "assets/city/views/museum-late.jpg",
+    "lateHour": 15,
+    "radius": 39,
+    "origin": [
+      -294.8,
+      1.89,
+      -27.8
+    ],
+    "surfaceDepth": "assets/city/street-depth/museum-street.png",
+    "detail": {
+      "layout": "twoRows",
+      "day": "assets/city/views/museum-blocks-day.webp",
+      "late": "assets/city/views/museum-blocks-late.webp"
+    }
+  }
+}

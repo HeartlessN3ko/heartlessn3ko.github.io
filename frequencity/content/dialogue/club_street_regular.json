@@ -1,0 +1,38 @@
+{
+  "_note": "Pre-round-9 (fix 9A): the regular outside The Suno Club doors. Line moved out of the club greetings pool (flavour only, no clues).",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "club_street_regular#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "club_street_regular",
+      "text": "I've got time for one more song. I always say that outside this door.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    },
+    "again": {
+      "speaker": "club_street_regular",
+      "text": "The DJ keeps the requests in order. Persistence won't move you up the list.",
+      "_note": "Fix pass 10 (judge 9d N.5): approved club greetings-pool line, moved out of the pool so it is heard once.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    }
+  }
+}

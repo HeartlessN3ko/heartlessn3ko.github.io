@@ -1,0 +1,39 @@
+{
+  "_note": "Fix 9B (2026-11-22, judge 8f: each interior had one voice): a visitor beside case 05 (SLOS and Oracle cards; the SYSTEM and WORK FILES panels in the case). Flavour only, no clues.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "museum_visitor_oracle#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "museum_visitor_bitty",
+      "text": "The SYSTEM panel is SLOS, where Skye keeps her AI data. The screen beside it is Oracle, the part that finds her files.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "Thanks.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "museum_visitor_bitty",
+      "text": "WORK FILES, updating live. I didn’t know a museum case could be busy.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

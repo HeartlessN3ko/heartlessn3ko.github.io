@@ -1,0 +1,76 @@
+{
+  "_note": "The regular in the booths. No evidence: his old 'black van or a very large bird' line no longer files a theory (item 105, not on the critical path). He points the player at the bartender. Repeat visits rotate again/again2/again3 through the talk:regular flag.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:regular",
+        "equals": 2
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "flag": "talk:regular",
+        "equals": 3
+      },
+      "node": "again3"
+    },
+    {
+      "when": {
+        "seen": "npc_bar_regular#b"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "bar_regular",
+      "text": "A detective? Don’t look at me. I’ve been in this booth since lunch. The booth can vouch for me.",
+      "_note": "Judge 6e: he now sits in the centre booth (bar.json), so the original booth lines are true and stay.",
+      "next": "b"
+    },
+    "b": {
+      "speaker": "bar_regular",
+      "text": "You want to know who’s been in and out, ask at the counter. The bartender sees every order. Me, I just watch whatever’s dancing on that TV.",
+      "_text": "[CANDIDATE] Skye 2026-11-21: 'Give him a better line.' Replaces 'I mostly see the bottom of this glass' (he holds no glass); the bar has a TV wall across from the booths.",
+      "end": true
+    },
+    "again": {
+      "speaker": "bar_regular",
+      "text": "Still here. Still this booth. We’re very loyal to each other.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:regular",
+          "value": 2
+        }
+      ],
+      "end": true
+    },
+    "again2": {
+      "speaker": "bar_regular",
+      "text": "That TV’s played the same dance video all night. I’ve learned the moves. I’m not going to show you.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:regular",
+          "value": 3
+        }
+      ],
+      "end": true
+    },
+    "again3": {
+      "speaker": "bar_regular",
+      "text": "Ask the bartender. I know I said that already. It’s my only tip, so I use it a lot.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:regular",
+          "value": 1
+        }
+      ],
+      "end": true
+    }
+  }
+}

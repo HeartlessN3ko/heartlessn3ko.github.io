@@ -1,0 +1,554 @@
+{
+  "_note": "[CANDIDATE] Skye 2026-11-20 (ledger 85, 86): ChaosDesigned and Savage Cat are not in Frequency Tower (the finale tower with the stairwell); they are the two middle EQ towers on the quay. This street is now cut from ext-eq-towers.glb: FD_13 Crown (x -15) is Chaos Design Studios with the door into studio-interior, FD_14 Silver (x +15) is Savage Cat Productions (no interior set) and holds E4. Ground: forecourt y 0.30, sidewalk 0.306. Crown lobby wall z -13.0 (pillar faces -12.75), Silver lobby wall z -14.0 (pillar faces -13.75), both measured in the browser. The old FD_16 frontage (ext-studio.glb, studio-lettering.glb, sidewalks/studio.glb, the FREQUENCY TOWER plaque) is retired.",
+  "name": "ChaosDesigned / Savage Cat Productions",
+  "_name": "[CANDIDATE] Round 7 (judge 7b): was “ChaosDesigned / Savage Cat Studios”; Savage Cat Productions is the studio’s name (Skye 2026-11-20). mapName keeps the short “ChaosDesigned / Savage Cat”.",
+  "castScale": 1.3,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: forecourt 0.30, tower lobby doors about 3 m. Street scale x1.3 (1.51 to 1.69 m).",
+  "music": "assets/audio/music/overworld-opening-theme.ogg",
+  "subtitle": "Chaos Design Studios and Savage Cat Productions",
+  "mapName": "ChaosDesigned / Savage Cat",
+  "mapPin": {
+    "_note": "[CANDIDATE] One location covers both towers, so one pin at the old spot, between the handoff's suggested Chaos (47,40) and Savage Cat (53,40) pins. The name sits under the pin (a side label is centred over the pin by the map CSS).",
+    "x": 50,
+    "y": 40
+  },
+  "interior": "studio-interior",
+  "models": [
+    {
+      "url": "assets/city/ext-eq-towers.glb",
+      "hide": [
+        "fd13_sign_face",
+        "fd14_sign_face"
+      ],
+      "_note": "Judge round 5 (A.8): fd13_sign_face and fd14_sign_face are lobby back-wall signs seen through the new glass storefronts, repeating each tower's own canopy lightbox (eq-lobby-signs.glb) a few metres behind it."
+    },
+    {
+      "url": "assets/city/backdrop-port.glb",
+      "outside": [
+        -46,
+        -46,
+        46,
+        46
+      ]
+    },
+    {
+      "url": "assets/city/port-waterfront.glb",
+      "outside": [
+        -46,
+        -46,
+        46,
+        46
+      ]
+    },
+    {
+      "url": "assets/city/eq-lobby-signs.glb",
+      "_note": "Canopy lightboxes built in place by the Blender session: ChaosDesigned wordmark on Crown, Savage Cat badge on Silver."
+    }
+  ],
+  "env": {
+    "fogNear": 300,
+    "fogFar": 2400,
+    "fill": 0.9
+  },
+  "ambient": {
+    "_note": "Two one-way pavement lanes, 11.5 m apart: one along the forecourt edges (6 m in front of the Chaos Design Studios stop, behind the two close stops), one between the tree planters and the kerb.",
+    "pedestrians": 12,
+    "paths": [
+      [
+        [
+          -32,
+          0.306,
+          -3.2
+        ],
+        [
+          32,
+          0.306,
+          -3.2
+        ]
+      ],
+      [
+        [
+          32,
+          0.306,
+          8.3
+        ],
+        [
+          -32,
+          0.306,
+          8.3
+        ]
+      ]
+    ],
+    "talkPositions": [
+      "street"
+    ],
+    "_greetings9": "Pre-round-9: “Sometimes you can hear the bass from this pavement.” moved to the talkable resident right of the studio doors (dialogue/studio_street_resident.json).",
+    "greetings": [
+      "The towers are the landmark I give anyone who’s lost."
+    ],
+    "_greetings10": "Fix 10B: “This place is older than it looks.” moved to the talkable resident's revisit line (dialogue/studio_street_resident.json).",
+    "_greetings": "[CANDIDATE] Item 85: “The tower’s the landmark” became “The towers are the landmark”; this street has two towers and is not Frequency Tower.",
+    "lanes": [
+      [
+        -0.01
+      ],
+      [
+        -0.01
+      ]
+    ]
+  },
+  "startPosition": "towers",
+  "positions": [
+    {
+      "id": "towers",
+      "label": "EQ towers",
+      "_note": "[CANDIDATE] Ship round 1 (judge 4b: the arrival centred only the Crown tower). New arrival stop on the near pavement midway between the two towers (x 0, between the planters at z 6.1 and the walker lane at z 8.3, clear of the traffic lane at z 11.3): both towers, both canopy signs and both entrances in one frame. Label from the arrival lines (“Those are the EQ towers”).",
+      "camera": {
+        "position": [
+          0,
+          1.556,
+          7.5
+        ],
+        "target": [
+          0,
+          9,
+          -13
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "_note": "Judge round 5 (C.1): on phone neither tower's sign was in frame. Phone now turns to the Crown tower and its ChaosDesigned canopy sign; the Silver tower is one tap right.",
+          "target": [
+            -12,
+            5.5,
+            -9.8
+          ],
+          "fov": 96
+        }
+      },
+      "links": [
+        {
+          "to": "street",
+          "label": "Chaos Design Studios",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "savage",
+          "label": "Savage Cat Productions",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "label": "Chaos Design Studios",
+      "camera": {
+        "_note": "Crown tower (FD_13) from the pavement, 16 m back: the entrance block, the ChaosDesigned screens either side of the doors and the tower rising out of the top. Eye 1.556 = sidewalk 0.306 + 1.25 (fix round 6b: raised from 1.15 to the 1.25 eye rule). Ship round 1: tipped up (target y 3.6 to 4.4) so less empty paving fills the bottom of the frame.",
+        "position": [
+          -15,
+          1.556,
+          3
+        ],
+        "target": [
+          -15,
+          4.4,
+          -13
+        ],
+        "fov": 60,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -16.0,
+            4.4,
+            -13
+          ],
+          "fov": 70,
+          "_fix9": "Pre-round-9: 0.4 m left so the visitor on the Crown side stands wholly outside the right edge instead of half cut by it; the sign keeps its margins.",
+          "_note": "Phone (ship round 1): the ChaosDesigned canopy sign was cut by the right edge. Now centred on the sign with the doors and the left screen below it; the Audio Chaos screen falls outside a portrait frame at this distance."
+        }
+      },
+      "links": [
+        {
+          "to": "door",
+          "label": "Front doors",
+          "dir": "forward"
+        },
+        {
+          "to": "towers",
+          "label": "EQ towers",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "savage",
+          "label": "Savage Cat Productions",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "label": "Front doors",
+      "camera": {
+        "_note": "Judge round 5 (C.1, A.7): at 4 m from the doors the frame held only glass and seams, with no sign. With the new glass storefronts (463be27) the stop stands 8.4 m out on the doors' line: the ChaosDesigned canopy lightbox on top, the doors and lobby under it, an album cover either side. Eye 1.556 = sidewalk 0.306 + 1.25 (fix round 6b: raised from 1.15 to the 1.25 eye rule).",
+        "_note2": "Fix round 7b (judge 7b C.1: 8.3 m from the doors). Now 4.9 m out on the doors' line, on the pavement in front of the entrance steps. From here the canopy soffit hides the canopy lightbox, so the name now also reads on a ChaosDesigned nameplate over the doors (screen door-transom-sign); the doors, the Enter ring and both album covers fill the frame, with the people on the landing either side.",
+        "_fix8": "Fix round 8 (judge 8b: the CHAOSDESIGNED transom plate repeated the canopy name (A.8), the step bitty was cut at the shins and the album covers by the frame edges). The transom plate is removed; the stop steps back 1 m (6.1 m from the doors) and tips down a little so both covers and every bitty on the landing are whole.",
+        "position": [
+          -15,
+          1.556,
+          -6.9
+        ],
+        "target": [
+          -15,
+          2.5,
+          -13
+        ],
+        "fov": 70,
+        "yawRange": 54,
+        "portrait": {
+          "target": [
+            -14.8,
+            2.5,
+            -13
+          ],
+          "fov": 92,
+          "_fix9": "Pre-round-9: 0.2 m right so the talkable resident right of the doors and the visitor left of them stand whole, and the second visitor's arm no longer shows at the left edge."
+        }
+      },
+      "links": [
+        {
+          "to": "street",
+          "label": "Chaos Design Studios",
+          "dir": "back"
+        },
+        {
+          "to": "savage",
+          "label": "Savage Cat Productions",
+          "dir": "right",
+          "transition": "cut",
+          "_fix10": "Fix 10B (judge 9b nit: one movement choice, so Savage Cat was always a bounce through the street stop). A cut straight across the forecourt."
+        }
+      ]
+    },
+    {
+      "id": "savage",
+      "label": "Savage Cat Productions",
+      "camera": {
+        "_note": "Silver tower (FD_14) entrance from 8.8 m, on the doors' centre line: the Savage Cat banner left of the doors, the entry log panel right of them. No door: Savage Cat has no interior set.",
+        "_note2": "Fix round 6b (judge 6b: 9 m from the placard, nit C.1; on phone the placard was jammed against the right edge with no bystanders). Now 7.6 m out and 0.9 m right of the doors' line, so the doors and the entry log share the centre of the frame and the log reads larger.",
+        "position": [
+          15.9,
+          1.556,
+          -6.4
+        ],
+        "_fix8": "Fix round 8 (judge 8b: all four bystanders were cut at the shins and the top half of the frame was canopy soffit). Tipped down 2.4 degrees and widened 62 to 66: the bystanders stand whole above the buttons, the Savage Cat sign stays at the top.",
+        "target": [
+          15.9,
+          3.55,
+          -14
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "_note": "Ship round 1: tipped up so the Savage Cat canopy sign sits below the HUD. Judge round 5 nit: lifted a little more so the entry log panel clears the nav buttons. Fix round 6b: centred between the doors and the entry log (x 16.6) so the log sits well inside the frame, with the Silver chatting pair beside it.",
+          "_target": "Fix round 7b (judge 7b nit: on phone the Savage Cat sign was cut by the top and the log sat against the movement buttons). Tipped up and wider: the whole sign clears the lead card and the log sits above the buttons.",
+          "target": [
+            16.4,
+            5.6,
+            -14
+          ],
+          "fov": 88
+        }
+      },
+      "links": [
+        {
+          "to": "street",
+          "label": "Chaos Design Studios",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "towers",
+          "label": "EQ towers",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "enter",
+      "kind": "door",
+      "label": "Enter",
+      "at": [
+        -15.55,
+        1.35,
+        -12.88
+      ],
+      "positions": [
+        "door"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "studio-interior"
+      },
+      "_note": "On the left leaf of the Crown front doors (door face z -12.95; the centre mullion at x -15 stands proud to z -12.75 and would hide a marker on the centre line), offered only from the Front doors stop."
+    },
+    {
+      "id": "access",
+      "kind": "inspect",
+      "label": "Tower access log",
+      "_note": "Item 86: E4 moved from the studio-interior coffee table to the Savage Cat entry log panel beside the Silver doors (the card's source is Savage Cat Productions). 9 m from the stop, so reach is widened deliberately.",
+      "at": [
+        18.0,
+        1.15,
+        -13.94
+      ],
+      "_at": "Fix round 6b (judge 6b: the magnifier sat on the word 'hours'). Moved to the panel's lower-right frame corner, below and right of the last line of text.",
+      "reach": 9.5,
+      "positions": [
+        "savage"
+      ],
+      "when": {
+        "flag": "briefed"
+      },
+      "action": [
+        {
+          "do": "inspect",
+          "evidence": "e4_access"
+        }
+      ],
+      "doneWhen": {
+        "evidence": "e4_access"
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "id": "door_a",
+      "_note": "Two neighbours chatting under the Crown canopy in front of the left album bay. Judge round 5 (Ch.5): moved in from the forecourt corner so the Front doors stop has its people in frame.",
+      "character": "studio_street_dusk",
+      "at": [
+        -18.0,
+        0.7,
+        -12.5
+      ],
+      "facing": 110,
+      "_at": "Fix round 7b (judge 7b: the two door bitties overlapped and were cut by the frame). On the entrance landing (top 0.70, z -12.25..-12.8) in front of the left bay, 0.9 m apart and turned to each other, so both stand whole in the Front doors frame.",
+      "pose": "explain",
+      "floorContact": true
+    },
+    {
+      "id": "door_b",
+      "character": "studio_street_peachy",
+      "at": [
+        -16.85,
+        0.7,
+        -12.55
+      ],
+      "facing": -110,
+      "floorContact": true,
+      "_fix9": "Pre-round-9: 0.25 m toward the doors so the phone frame at Front doors holds it whole (its arm was cut at the left edge)."
+    },
+    {
+      "id": "step_stander",
+      "_note": "Ship round 1 (judge 4b: no bitty at the Front doors stop): moved from (-10.4, -9.6), outside that frame, to the forecourt right of the doors, turned toward the Front doors stop; also seen from the Chaos Design Studios and EQ towers stops.",
+      "character": "studio_street_pip",
+      "at": [
+        -13.8,
+        0.31,
+        -10.95
+      ],
+      "facing": -16,
+      "dialogue": "studio_street_resident",
+      "positions": [
+        "door"
+      ],
+      "_fix9": "Pre-round-9 (judge 8c: no talkable at any exterior; bar-patron bodies at the studio): own studio key, and talkable from the Front doors stop, 4.2 m away right of the doors, facing you. Speaks the greetings-pool line about the bass (moved out of the pool).",
+      "_at": "Fix round 7b: 0.25 m forward, off the first step riser (steps z -11.2..-12.2) onto the pavement.",
+      "floorContact": true
+    },
+    {
+      "id": "chat_a",
+      "_note": "Two neighbours on the Silver forecourt in front of the right-hand bay, inside the frame and clear of the line from the stop to the entry log panel. Ship round 1: 1 m left, so the right-hand one is no longer cut by the frame edge.",
+      "character": "studio_street_nox",
+      "at": [
+        20.0,
+        0.3,
+        -11.8
+      ],
+      "facing": -120,
+      "_at": "Fix round 7b (judge 7b: on the Savage Cat stop this pair was cut by the bottom edge, heads and shoulders only). 1.3 m further back, on the pavement just short of the entrance steps (z -12.2), so both stand whole right of the entry log.",
+      "pose": "explain",
+      "floorContact": true
+    },
+    {
+      "id": "chat_b",
+      "character": "studio_street_bitty",
+      "at": [
+        19.2,
+        0.3,
+        -12.05
+      ],
+      "facing": 60,
+      "floorContact": true
+    },
+    {
+      "id": "crown_a",
+      "character": "studio_street_mintie",
+      "at": [
+        -10.5,
+        0.7,
+        -12.45
+      ],
+      "facing": 165,
+      "_at": "Fix round 7b: the Front doors stop moved to 4.9 m, where crown_a and crown_b stood 1.5 m from the lens and were cut by the right edge. Now on the entrance landing: one reading the Audio Chaos cover, one waiting by the right-hand pillar, both whole in that frame.",
+      "floorContact": true,
+      "_note": "Judge round 5 (Ch.5): the Front doors stop showed 1 bitty (street minimum 4). One reading the Audio Chaos cover, one waiting by the right pillar. No lines, not clickable."
+    },
+    {
+      "id": "crown_b",
+      "character": "staff_audioengineer_c",
+      "at": [
+        -11.7,
+        0.7,
+        -12.5
+      ],
+      "facing": -30,
+      "floorContact": true
+    },
+    {
+      "id": "silver_a",
+      "character": "staff_audioengineer_b",
+      "_fix8": "Fix round 8 (judge 8b: all nine bystanders were bar-patron bodies). This one and crown_b are now studio engineers (staff_audioengineer_b, _c) outside their own building.",
+      "at": [
+        12.3,
+        0.3,
+        -11.75
+      ],
+      "facing": 105,
+      "_fix10": "Fix 10B (judge 9b: the pair stood nose to nose 0.9 m apart; this one's reaching hand crossed the lilac one's chest and their heads almost touched). 0.4 m left and silver_b 0.15 m right: 1.4 m apart, still turned to each other and half to the street.",
+      "_at": "Fix round 7b: this pair stood outside the left edge of the Savage Cat frame; now 1 m in and 1.9 m back, in front of the left Silver bay, whole in frame.",
+      "pose": "explain",
+      "floorContact": true,
+      "_note": "Judge round 5 (Ch.5): the Savage Cat stop showed 2 bitties. A chatting pair in front of the left Silver bay, clear of the line to the entry log."
+    },
+    {
+      "id": "silver_b",
+      "character": "studio_street_lavi",
+      "at": [
+        13.7,
+        0.3,
+        -11.45
+      ],
+      "facing": -75,
+      "floorContact": true
+    }
+  ],
+  "onFirstEnter": [
+    {
+      "do": "narrate",
+      "line": "studio_arrive"
+    },
+    {
+      "do": "residentHello",
+      "text": "Hard to miss.",
+      "_note": "[CANDIDATE] Item 85: was “That’s Frequency Tower. Hard to miss.”; Skye calls these the EQ buildings. Judge 6b: the narration already names the EQ towers, so “Those are the EQ towers.” is cut."
+    }
+  ],
+  "unlockWhen": {
+    "evidence": "e2_transfer"
+  },
+  "screens": [
+    {
+      "id": "adventures-in-weirdness-cover",
+      "_note": "Judge round 5 (A.8): the ChaosDesigned logo here repeated the canopy wordmark directly above it. The Crown bay left of the doors (pillars x -21.4 and -18.5, glass z -13.0) now shows a second ChaosDesigned album cover, Adventures in Weirdness (2016), matching the Audio Chaos cover in the right bay. Frame 4 cm deep; `at` = glass + depth + 1 mm.",
+      "style": "picture",
+      "image": "assets/discoveries/approved/adventures-in-weirdness.png",
+      "at": [
+        -20.75,
+        2.2,
+        -12.959
+      ],
+      "size": [
+        1.24,
+        1.24
+      ],
+      "yaw": 0,
+      "frame": {
+        "color": "#16181d",
+        "border": 0.04,
+        "depth": 0.04
+      },
+      "density": 330,
+      "brightness": 1,
+      "_at": "Judge round 5 follow-up: the new glass storefront (463be27) put a vertical mullion (x -20.0 and x -10.04, 4 cm proud of the glass) straight through the middle of each cover. Each cover now hangs centred in the outer pane of its bay (x -21.5..-20.02 and -10.0..-8.5), clear of mullions and pillars, symmetric about the doors (x -15)."
+    },
+    {
+      "id": "audio-chaos-cover",
+      "_note": "The ChaosDesigned Audio Chaos cover moved from the old FD_16 right-hand screen to the Crown bay right of the doors (pillars x -11.5 and -8.6).",
+      "style": "picture",
+      "image": "assets/discoveries/approved/audio-chaos.png",
+      "at": [
+        -9.25,
+        2.2,
+        -12.959
+      ],
+      "size": [
+        1.24,
+        1.24
+      ],
+      "yaw": 0,
+      "frame": {
+        "color": "#16181d",
+        "border": 0.04,
+        "depth": 0.04
+      },
+      "density": 330,
+      "brightness": 1,
+      "_at": "Judge round 5 follow-up: the new glass storefront (463be27) put a vertical mullion (x -20.0 and x -10.04, 4 cm proud of the glass) straight through the middle of each cover. Each cover now hangs centred in the outer pane of its bay (x -21.5..-20.02 and -10.0..-8.5), clear of mullions and pillars, symmetric about the doors (x -15)."
+    },
+    {
+      "id": "entry-log",
+      "_note": "[CANDIDATE] Item 86: the Silver tower's entry log panel beside the doors (bay x 16.2 to 18.1, wall z -14.0), where E4 is read. Text is the E4 card's own words.",
+      "style": "desk",
+      "title": "FREQUENCY TOWER · ENTRY LOG",
+      "_title": "[CANDIDATE] Round 7 (judge 7b): was “TOWER · ENTRY LOG”; matches the E4 card, which now names Frequency Tower’s roof.",
+      "rowsVisible": 2,
+      "rows": [
+        [
+          "Rooftop access"
+        ],
+        [
+          "Outside normal hours"
+        ]
+      ],
+      "_size": "Ship round 1 (judge 4b): at 0.56 x 0.42 m the panel could not be read from the stop 9 m away and the magnifier covered its header. Now a 1.5 x 0.95 m lobby display filling the bay between the right door leaf (ends x 16.2) and the bay pillar (face x 18.1); the marker sits on its lower right corner.",
+      "at": [
+        17.42,
+        1.62,
+        -13.959
+      ],
+      "size": [
+        1.28,
+        0.95
+      ],
+      "yaw": 0,
+      "frame": {
+        "color": "#16181d",
+        "border": 0.03,
+        "depth": 0.04
+      },
+      "highlightFor": "access",
+      "_size2": "Judge round 5 follow-up: the new glass storefront (463be27) puts a mullion at x 16.6 to 16.72 in front of the panel's left edge, which cut its first letters. Narrowed to 1.28 m and centred in the clear glass between that mullion and the bay pillar (x 16.78 to 18.06)."
+    }
+  ],
+  "crossing": {
+    "hotspot": "enter",
+    "label": "Enter the studio"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_note": "Pre-round-9 (fix 9A): the waving reader right of the library doors. Both lines moved out of the library greetings pool (flavour only, no clues).",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "library_street_reader#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "library_street_bitty",
+      "text": "The card catalog still works. The librarian refuses to let it retire.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ],
+      "_note": "Fix pass 10 (judge 9c N.1): was “I meant to return one book. Now look at my bag.” with no bag; approved library greetings-pool line swapped in."
+    },
+    "again": {
+      "speaker": "library_street_bitty",
+      "text": "It’s my favorite quiet spot on this street.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_note": "Skye item 87; lines approved by Skye 2026-11-20.",
+  "start": "a",
+  "nodes": {
+    "a": {
+      "speaker": "staff_audioengineer_c",
+      "text": "Just on a break. Sessions run long in there.",
+      "end": true
+    },
+    "again": {
+      "speaker": "staff_audioengineer_c",
+      "text": "The instrument room's open if you want a look at the kit.",
+      "end": true
+    },
+    "again2": {
+      "speaker": "staff_audioengineer_c",
+      "text": "Skye's albums are on the wall by the listening desk.",
+      "end": true
+    }
+  },
+  "entries": [
+    {
+      "when": {
+        "seen": "npc_studio_lounge#again"
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "seen": "npc_studio_lounge#a"
+      },
+      "node": "again"
+    }
+  ]
+}

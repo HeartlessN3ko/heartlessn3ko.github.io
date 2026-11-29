@@ -1,0 +1,38 @@
+{
+  "_note": "Pre-round-9 (fix 9A): the resident left of the Voidworks doors. Line moved out of the Voidworks greetings pool (flavour only, no clues).",
+  "_fix10": "Fix 10B (judge 9b N.5: one line only). A revisit now gets a second line, moved out of the Voidworks greetings pool so it is not heard twice.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "voidworks_street_resident#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "voidworks_street_skyline",
+      "text": "Voidworks never sleeps. Neither do I, but I have an excuse.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "voidworks_street_skyline",
+      "text": "I owe that arcade cabinet a rematch.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

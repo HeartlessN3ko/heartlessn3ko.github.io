@@ -1,0 +1,37 @@
+{
+  "_note": "Pre-round-9 (fix 9A): the resident on the SLOS HQ landing. Both lines moved out of the SLOS HQ greetings pool (flavour only, no clues).",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "slos_hq_street_resident#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "slos_hq_street_resident",
+      "text": "Those doors go to the agent floor. I’m taking the scenic route home.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "slos_hq_street_resident",
+      "text": "The new guy’s on the front door this week. Say hi. He’s very good at saying hi back.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

@@ -1,0 +1,988 @@
+{
+  "name": "Library",
+  "castScale": 1.25,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: borrowing ledge 0.85, returns bin lip 0.87, catalog pull-out 0.87, reading tables 0.84 to 0.89 (readers seated at 0.08), card tray and queue rail 2.47 to 2.49, archive glazing 1.07 to 3.47. x1.25: the librarian (1.63 m) has the ledge at her waist, readers sit at table height with their seat contact kept.",
+  "music": "assets/audio/music/library-sleepless-night.ogg",
+  "subtitle": "Frequen City Library",
+  "exterior": "library",
+  "hideOnMap": true,
+  "models": [
+    {
+      "url": "assets/interiors/library.glb",
+      "lightScale": 0.002,
+      "floorFinish": {
+        "image": "assets/interiors/library-floor-v2.jpg",
+        "bounds": [
+          -9.2,
+          -18.2,
+          18.4
+        ],
+        "_image": "2026-11-21 judge round 7: the baked floor carried a star-base chair shadow in front of the circulation desk with no chair there (the staff chair stands behind the desk). v2 paints it out (tools/paint-library-floor.py); every other baked shadow is unchanged."
+      }
+    },
+    {
+      "url": "assets/interiors/library-furniture.glb"
+    },
+    {
+      "url": "assets/interiors/library-inspection.glb"
+    },
+    {
+      "url": "assets/interiors/library-study.glb"
+    },
+    {
+      "url": "assets/interiors/library-construction.glb"
+    },
+    {
+      "url": "assets/props/library-catalog-terminal.glb"
+    },
+    {
+      "url": "assets/props/library-reading-books.glb"
+    }
+  ],
+  "env": {
+    "sky": "interior",
+    "background": "#0f0b08",
+    "fogNear": 14,
+    "fogFar": 40,
+    "hemi": 0.38,
+    "key": 0.35,
+    "ambient": 0.07,
+    "exposure": 1.05,
+    "reflections": 0.26,
+    "fog": false
+  },
+  "startPosition": "entrance",
+  "_measure": "Positions come from the gameplay cameras in Frequen City Library.blend (LOC_FrequenCityLibrary), converted to game axes (x, z, -y). Front door at x 0, z 0; the room runs toward -z.",
+  "positions": [
+    {
+      "id": "entrance",
+      "label": "Circulation desk",
+      "camera": {
+        "position": [
+          -4.3,
+          1.25,
+          -6.2
+        ],
+        "target": [
+          -6.41,
+          1.15,
+          -2.37
+        ],
+        "_target": "Judge round 6 follow-up: turned 6 degrees left so the catalog reader is no longer sliced by the right edge and the LOCAL WORLDS sign reads whole; the librarian sits just right of centre.",
+        "fov": 62,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -7.3,
+            1.2,
+            -2.7
+          ],
+          "fov": 80,
+          "_note8": "2026-11-22 judge round 8: the phone turns toward the librarian so she, the returning reader beside the desk and the Borrow and return terminal all stand whole in the frame."
+        },
+        "_note": "2026-11-21 judge round 5: 0.7 m right and narrower, so the staff chair (part of a merged seat mesh, cannot be hidden alone) sits mid-left at 2 m instead of filling the bottom-left at 1 m. Judge round 6: the stop stood on the staff side (keyboard, chair and drawers facing it) with the librarian on the patron side. It now stands on the patron side facing the ASK / BORROW / RETURN front, 4.8 m from the librarian, who is behind her desk."
+      },
+      "links": [
+        {
+          "to": "blogs",
+          "label": "Blogs",
+          "dir": "back"
+        },
+        {
+          "to": "door",
+          "label": "Atlas table",
+          "dir": "left"
+        },
+        {
+          "to": "returns",
+          "label": "Wall map",
+          "dir": "right",
+          "transition": "cut",
+          "_note": "2026-11-21 judge round 6 (C.3): the seven stops were one ring, so opposite stops were three moves apart. Three cut links across the ring (Circulation desk-Wall map, Blogs-Atlas table, The Realm-Journals) put every stop within two moves of every other, at most three choices each."
+        }
+      ]
+    },
+    {
+      "id": "blogs",
+      "label": "Blogs",
+      "camera": {
+        "position": [
+          -2.6,
+          1.25,
+          -4.2
+        ],
+        "target": [
+          -5.88,
+          1.4,
+          -6.49
+        ],
+        "_fix10": "Fix pass 10 (judge 9e C.1): the librarian's head was cut in half by the left edge. Turned 5 degrees right, so she is fully out of frame (53 degrees off the look, half-width 49) while the AI catalog card and the three blog books stay in.",
+        "fov": 66,
+        "yawRange": 45,
+        "portrait": {
+          "target": [
+            -5.5,
+            1.45,
+            -7.36
+          ],
+          "fov": 74
+        },
+        "_target": "2026-11-21 judge round 5: turned 8 degrees right so the librarian at the desk is no longer a mint sliver cut by the left edge.",
+        "_position8": "2026-11-22 judge round 8: the AI catalog card on the west wall was off-screen left; the stop steps 1 m back and turns left so the card, its reader and the three blog books share the frame."
+      },
+      "links": [
+        {
+          "to": "city-archive",
+          "label": "The Realm",
+          "dir": "forward"
+        },
+        {
+          "to": "entrance",
+          "label": "Circulation desk",
+          "dir": "left"
+        },
+        {
+          "to": "door",
+          "label": "Atlas table",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "city-archive",
+      "label": "The Realm",
+      "camera": {
+        "position": [
+          -5.58,
+          1.25,
+          -8.45
+        ],
+        "target": [
+          -5.58,
+          1.35,
+          -10.66
+        ],
+        "fov": 64,
+        "yawRange": 60,
+        "portrait": {
+          "position": [
+            -5.58,
+            1.25,
+            -8.3
+          ],
+          "target": [
+            -5.58,
+            1.35,
+            -10.66
+          ],
+          "fov": 84
+        }
+      },
+      "links": [
+        {
+          "to": "returns",
+          "label": "Wall map",
+          "dir": "left"
+        },
+        {
+          "to": "blogs",
+          "label": "Blogs",
+          "dir": "back"
+        },
+        {
+          "to": "local-worlds",
+          "label": "Journals",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ],
+      "_links": "2026-11-21 judge round 6: arrows follow the way the view turns; the wall map is 74 degrees to the left of this view, so Wall map is left (it was forward)."
+    },
+    {
+      "id": "returns",
+      "label": "Wall map",
+      "camera": {
+        "position": [
+          -4.85,
+          1.25,
+          -9.4
+        ],
+        "target": [
+          -8.8,
+          1.93,
+          -9.4
+        ],
+        "fov": 44,
+        "yawRange": 45,
+        "portrait": {
+          "target": [
+            -8.8,
+            1.93,
+            -9.4
+          ],
+          "fov": 66
+        }
+      },
+      "links": [
+        {
+          "to": "city-archive",
+          "label": "The Realm",
+          "dir": "right"
+        },
+        {
+          "to": "local-worlds",
+          "label": "Journals",
+          "dir": "back"
+        },
+        {
+          "to": "entrance",
+          "label": "Circulation desk",
+          "dir": "left",
+          "transition": "cut"
+        }
+      ],
+      "_links": "2026-11-21 judge round 6: The Realm shelf is 60 degrees to the right of this view, so its arrow is right (it was left)."
+    },
+    {
+      "id": "local-worlds",
+      "label": "Journals",
+      "camera": {
+        "position": [
+          3,
+          1.25,
+          -9.3
+        ],
+        "target": [
+          6.5,
+          1.15,
+          -10.1
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            6.5,
+            1.15,
+            -10.1
+          ],
+          "fov": 74
+        }
+      },
+      "links": [
+        {
+          "to": "local-history",
+          "label": "The Life of Skye",
+          "dir": "right"
+        },
+        {
+          "to": "returns",
+          "label": "Wall map",
+          "dir": "back"
+        },
+        {
+          "to": "city-archive",
+          "label": "The Realm",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "local-history",
+      "label": "The Life of Skye",
+      "camera": {
+        "position": [
+          7.6,
+          1.25,
+          -4.6
+        ],
+        "target": [
+          4.9,
+          1.45,
+          -7.36
+        ],
+        "fov": 66,
+        "yawRange": 45,
+        "portrait": {
+          "target": [
+            5.5,
+            1.5,
+            -7.36
+          ],
+          "fov": 74
+        }
+      },
+      "links": [
+        {
+          "to": "local-worlds",
+          "label": "Journals",
+          "dir": "forward"
+        },
+        {
+          "to": "door",
+          "label": "Atlas table",
+          "dir": "left"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "label": "Atlas table",
+      "camera": {
+        "position": [
+          1.3,
+          1.25,
+          -1.55
+        ],
+        "target": [
+          -0.75,
+          0.9,
+          -6.5
+        ],
+        "fov": 62,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -0.75,
+            0.9,
+            -6.5
+          ],
+          "fov": 74
+        },
+        "_fix10": "Fix pass 10 (judge 9e Ch.5 nit): reader_aisle stood cut in half at the right edge. The stop steps 0.3 m west (z -1.55: at -1.5 the eye probe fell into a floorboard seam) and turns 3 degrees left, so she is outside the frame (NDC 1.2) and the Skye AI catalog bitty at the left stays whole. reader_tables' face still sits behind the desk lamp, which is baked into the FCL_archive_consultation_apron mesh (for Blender)."
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Circulation desk",
+          "dir": "left"
+        },
+        {
+          "to": "local-history",
+          "label": "The Life of Skye",
+          "dir": "right"
+        },
+        {
+          "to": "blogs",
+          "label": "Blogs",
+          "dir": "forward",
+          "transition": "cut"
+        }
+      ],
+      "_label": "2026-11-21 judge round 5: the subject is the Realm atlas table, not the door. The stop stood 1.65 m from the table at eye 1.18 with its apron filling the lower half; it now stands back and to the right at eye 1.25, with the reading tables behind."
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        0,
+        1.3,
+        -0.15
+      ],
+      "positions": [
+        "door"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "library"
+      }
+    },
+    {
+      "id": "shelf2",
+      "kind": "inspect",
+      "label": "The Life of Skye",
+      "at": [
+        5.5,
+        1.37,
+        -7.361
+      ],
+      "positions": [
+        "local-history"
+      ],
+      "doneWhen": {
+        "discovered": "library_life"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_life"
+        },
+        {
+          "do": "inspect",
+          "title": "The Life of Skye",
+          "text": "A documentary about Skye's life, told from the perspective of AIs a thousand years in the future. They gather the data she left across the internet and try to reconstruct what she lived through.",
+          "kicker": "Discovery",
+          "print": {
+            "style": "bookmark",
+            "lines": [
+              "Recovered pages",
+              "The Life of Skye",
+              "Open last session"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aifacts",
+      "kind": "inspect",
+      "label": "Skye AI catalog card",
+      "at": [
+        -8.54,
+        1.31,
+        -5.4
+      ],
+      "positions": [
+        "blogs"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_aifacts"
+        },
+        {
+          "do": "inspect",
+          "title": "Skye AI",
+          "text": "Skye AI is a chatbot Skye built to introduce people to her. Visitors can ask about her interests, projects and personality through a conversational interface backed by information she has provided about herself.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "library_aifacts"
+      },
+      "reach": 6.5,
+      "_reach8": "2026-11-22 judge round 8: the Blogs stop stepped back so the card is in frame; it is 6.1 m from the lens, so the reach widens to 6.5."
+    },
+    {
+      "id": "atlas",
+      "kind": "inspect",
+      "label": "The Realm / Cartography",
+      "at": [
+        -0.34,
+        0.89,
+        -4.29
+      ],
+      "positions": [
+        "door"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "The Realm / Cartography",
+        "text": "Maps of Terra, the world at the center of Skye’s Realm. Its geography was reshaped by the Great Rift. The Realm shelves hold the books on its history and places.",
+        "_note": "Skye 2026-11-21: own text for the atlas table, no longer a copy of the Great Rift book (was 61 words)"
+      }
+    },
+    {
+      "id": "circulation",
+      "kind": "inspect",
+      "label": "Circulation desk",
+      "at": [
+        -5.4,
+        0.95,
+        -3.1
+      ],
+      "positions": [
+        "entrance"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Circulation desk",
+        "image": "assets/discoveries/civic/loans.png",
+        "kicker": "Library",
+        "text": "The Realm, Blogs, Journals and The Life of Skye each have their own section. Open individual books to read their passages.",
+        "_note": "[CANDIDATE] Fix pass 10 (judge 9e U.7): the card omitted The Life of Skye, one of the four book stops."
+      },
+      "_at": "2026-11-22 judge round 8: the marker on the card reader sat on the librarian's chest from the stop; it now sits on the desk by the catalogue terminal."
+    },
+    {
+      "id": "realm-wall",
+      "kind": "inspect",
+      "label": "The Realm · Wall map",
+      "positions": [
+        "returns"
+      ],
+      "at": [
+        -8.8,
+        1.93,
+        -9.4
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Terra — The Realm",
+        "text": "A wall map of Terra. The books in The Realm section introduce its history, places and related projects.",
+        "_note": "[CANDIDATE] Fix pass 10 (judge 9e N.1): the atlas card and this card both opened with 'Terra is the world at the center of the Realm'; the atlas keeps Skye's sentence and this one now just says what hangs here."
+      }
+    },
+    {
+      "id": "book-library_stories",
+      "kind": "inspect",
+      "label": "The Realm: A World in the Making",
+      "at": [
+        -6.8323750495910645,
+        1.347499966621399,
+        -10.657500251770019
+      ],
+      "positions": [
+        "city-archive"
+      ],
+      "doneWhen": {
+        "discovered": "library_stories"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_stories"
+        },
+        {
+          "do": "inspect",
+          "kicker": "The Realm",
+          "title": "The Realm: A World in the Making",
+          "text": "The Realm is a fantasy and science-fiction world Skye has been developing for twenty years. It began in AIM roleplay. It extends into Realm Knights, a Discord adventure game, and The Realm: Third Age, an AI-driven roleplaying experience."
+        }
+      ]
+    },
+    {
+      "id": "book-library_rift",
+      "kind": "inspect",
+      "label": "The Great Rift",
+      "at": [
+        -6.267125129699707,
+        1.337499976158142,
+        -10.657500251770019
+      ],
+      "positions": [
+        "city-archive"
+      ],
+      "doneWhen": {
+        "discovered": "library_rift"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_rift"
+        },
+        {
+          "do": "inspect",
+          "kicker": "The Realm",
+          "title": "The Great Rift",
+          "text": "The Great Rift is an event in Skye’s Realm. It tore through the barriers between the world of Terra and other realities. For about seventy-two hours, gravity shifted and fragments of other worlds collided with Terra. Anyone brought through was stranded there."
+        }
+      ]
+    },
+    {
+      "id": "book-library_midgar",
+      "kind": "inspect",
+      "label": "The Realm Locations",
+      "at": [
+        -5.782624959945679,
+        1.3574999570846558,
+        -10.657500251770019
+      ],
+      "positions": [
+        "city-archive"
+      ],
+      "doneWhen": {
+        "discovered": "library_midgar"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_midgar"
+        },
+        {
+          "do": "inspect",
+          "kicker": "The Realm",
+          "title": "The Realm Locations",
+          "text": "Midgar is a city on Terra, the world of Skye’s Realm. It is divided into eight sectors around Shinra Tower, with districts for finance, industry, commerce, housing and recreation. Its Wall Market has its own underground economy."
+        }
+      ]
+    },
+    {
+      "id": "book-library_knights",
+      "kind": "inspect",
+      "label": "Adventures in Terra",
+      "at": [
+        -5.2981250286102295,
+        1.3774999976158142,
+        -10.657500251770019
+      ],
+      "positions": [
+        "city-archive"
+      ],
+      "doneWhen": {
+        "discovered": "library_knights"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_knights"
+        },
+        {
+          "do": "inspect",
+          "kicker": "The Realm",
+          "title": "Adventures in Terra",
+          "text": "Realm Knights is a Discord RPG Skye made in the world of Terra. Players choose a class, fight turn-based battles, explore biomes and evolve their characters. Between adventures, the town hub offers a blacksmith, alchemist, inn and the Klickalack Tavern."
+        }
+      ]
+    },
+    {
+      "id": "book-library_third_age",
+      "kind": "inspect",
+      "label": "The Realm: Third Age",
+      "at": [
+        -4.813624858856201,
+        1.347499966621399,
+        -10.657500251770019
+      ],
+      "positions": [
+        "city-archive"
+      ],
+      "doneWhen": {
+        "discovered": "library_third_age"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_third_age"
+        },
+        {
+          "do": "inspect",
+          "kicker": "The Realm",
+          "title": "The Realm: Third Age",
+          "text": "The Realm: Third Age is a fully AI-driven roleplaying experience Skye built for Discord. Players bring original characters into the world, where AI-powered NPCs respond to them and world events develop from the directions she gives as game master."
+        }
+      ]
+    },
+    {
+      "id": "book-library_bedtime",
+      "kind": "inspect",
+      "label": "Bedtime in the Realm",
+      "at": [
+        -4.329124927520752,
+        1.3675000071525574,
+        -10.657500251770019
+      ],
+      "positions": [
+        "city-archive"
+      ],
+      "doneWhen": {
+        "discovered": "library_bedtime"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_bedtime"
+        },
+        {
+          "do": "inspect",
+          "kicker": "The Realm",
+          "title": "Bedtime in the Realm",
+          "text": "A planned animated story series drawing on the Realm's lore and history. Told by a narrator with a storybook feel, the episodes are intended as long-form bedtime listening."
+        }
+      ]
+    },
+    {
+      "id": "book-library_blog",
+      "kind": "inspect",
+      "label": "Building Weird Little Things",
+      "at": [
+        -6.267125129699707,
+        1.337499976158142,
+        -7.357500061035156
+      ],
+      "positions": [
+        "blogs"
+      ],
+      "doneWhen": {
+        "discovered": "library_blog"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_blog"
+        },
+        {
+          "do": "inspect",
+          "kicker": "Blogs",
+          "title": "Building Weird Little Things",
+          "text": "In her blog post “AI Makes Building Weird Little Things Possible Again,” Skye writes that AI lets her start building ideas without knowing every technical detail: “You can start with an idea instead of a perfect plan.”"
+        }
+      ]
+    },
+    {
+      "id": "book-library_blog_portland",
+      "kind": "inspect",
+      "label": "A City Worth Exploring",
+      "at": [
+        -5.540374994277954,
+        1.3675000071525574,
+        -7.357500061035156
+      ],
+      "positions": [
+        "blogs"
+      ],
+      "doneWhen": {
+        "discovered": "library_blog_portland"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_blog_portland"
+        },
+        {
+          "do": "inspect",
+          "kicker": "Blogs",
+          "title": "A City Worth Exploring",
+          "text": "In her blog post “How I Would Fix Portland,” Skye argues the city should help people find its existing businesses and culture, “not by turning every neighborhood into a tourist trap,” and not with “$19 cocktails named after the color beige.”"
+        }
+      ]
+    },
+    {
+      "id": "book-library_blog_nightlife",
+      "kind": "inspect",
+      "label": "Designing a Night Out",
+      "at": [
+        -4.732874870300293,
+        1.3675000071525574,
+        -7.357500061035156
+      ],
+      "positions": [
+        "blogs"
+      ],
+      "doneWhen": {
+        "discovered": "library_blog_nightlife"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_blog_nightlife"
+        },
+        {
+          "do": "inspect",
+          "kicker": "Blogs",
+          "title": "Designing a Night Out",
+          "text": "In her blog post on Portland’s nightlife, Skye argues it doesn’t have a people problem; it has a design problem. Many bars and clubs “feel like they were assembled with almost no thought about how people actually experience them.”"
+        }
+      ]
+    },
+    {
+      "id": "book-library_journals",
+      "kind": "inspect",
+      "label": "Learning the Ropes",
+      "at": [
+        5.459625005722046,
+        1.3675000071525574,
+        -10.657500251770019
+      ],
+      "positions": [
+        "local-worlds"
+      ],
+      "doneWhen": {
+        "discovered": "library_journals"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "library_journals"
+        },
+        {
+          "do": "inspect",
+          "kicker": "Journals",
+          "title": "Learning the Ropes",
+          "text": "In a journal entry from February 23, 2004, Skye describes teaching herself to customize her LiveJournal: “I experimented for about 3 hours until I got back to what I liked. I even made my own HTML prototype of my dream layout.”"
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "librarian",
+      "character": "librarian",
+      "at": [
+        -7.8,
+        0,
+        -2.5
+      ],
+      "facing": 136.6,
+      "_at10": "Fix pass 10 (judge 9e A.3, verify): checked in game with a low side view; her right forearm hung 0.27 m outside the desk's west end (x -7.18), not inside it, but from the Circulation desk stop it overlapped the desk end below the top edge and read as passing through. She steps 0.35 m west, so both hands hang clear of the desk end, square to the stop.",
+      "dialogue": "npc_librarian",
+      "positions": [
+        "entrance"
+      ],
+      "_note": "Judge round 4 (C.4): the desk chair is an instanced mesh and cannot be hidden on its own. Judge round 6: she stood on the patron side of her own desk; she now stands on the staff side (desk front z -3.1), right of the reader-facing display and clear of the card-reader marker, facing the Circulation desk stop across the counter."
+    },
+    {
+      "id": "leevee",
+      "character": "leevee",
+      "at": [
+        6.5,
+        0,
+        -10.2
+      ],
+      "facing": -76,
+      "dialogue": "leevee_library",
+      "when": {
+        "all": [
+          {
+            "visited": "apartment"
+          },
+          {
+            "not": {
+              "flag": "lib:leevee_talked"
+            }
+          }
+        ]
+      },
+      "positions": [
+        "local-worlds"
+      ],
+      "talkMarkerHeight": 1.05,
+      "_talkMarkerHeight": "2026-11-21 judge round 5: the bubble floated on the SRX Oracle poster, off her head."
+    },
+    {
+      "id": "reader_tables",
+      "character": "library_reader_peachy",
+      "_cast9": "Fix pass 9 (judge 8e Ch.1/Ch.5: the five readers were the bar's patrons). The library's readers are now its own bodies (peachy, pip, patchwork, dusk); see characters.json _cast9.",
+      "_note": "[N6e] Ambient reader (existing bitty body). No lines, not clickable. Round 2: seated at the atlas table, facing the front door. Library chair seat 0.46 m; the hips sit over the seat centre, facing the reading table and the front door.",
+      "at": [
+        1.05,
+        0.08,
+        -8.65
+      ],
+      "facing": 0,
+      "positions": [
+        "door"
+      ],
+      "pose": "sit"
+    },
+    {
+      "id": "reader_front",
+      "character": "library_reader_pip",
+      "_note": "[N6e] Ambient reader (existing bitty body). No lines, not clickable. Round 2: seated across the atlas table from reader_tables, facing the front door. Library chair seat 0.46 m; the hips sit over the seat centre, facing the reading table and the front door.",
+      "at": [
+        -1.05,
+        0.08,
+        -8.65
+      ],
+      "facing": 0,
+      "positions": [
+        "door"
+      ],
+      "pose": "sit"
+    },
+    {
+      "id": "reader_shelves",
+      "character": "library_reader_patchwork",
+      "_note": "[N6e] Ambient reader (existing bitty body). No lines, not clickable. Round 2: at the card catalog beside the Blogs shelf, turned toward the room; out of the Circulation desk and Front door frames (library minimum of five bitties).",
+      "at": [
+        -7.6,
+        0,
+        -5.8
+      ],
+      "facing": -90,
+      "positions": [
+        "blogs"
+      ],
+      "pose": "type",
+      "_pose": "2026-11-21 judge round 5: faced the camera with nothing to do; now turned to the card catalogue, working the drawers."
+    },
+    {
+      "id": "reader_aisle",
+      "character": "library_reader_dusk",
+      "_note": "[N6e] Ambient reader (existing bitty body). No lines, not clickable. Round 2: browsing at the end of The Life of Skye shelf, turned toward the room (library minimum of five bitties).",
+      "at": [
+        4.2,
+        0,
+        -6.6
+      ],
+      "facing": 180,
+      "positions": [
+        "local-history"
+      ],
+      "pose": "carry",
+      "_pose": "2026-11-21 judge round 5: stood idle beside the shelf; now faces The Life of Skye shelf holding an armful."
+    }
+  ],
+  "_cast9": "Fix pass 9 (judge 8e: reader_returns stood wedged between the catalogue monitor and the librarian, heads touching, reading as one stacked robot, and from Blogs she filled the left edge). Removed; the library keeps five people (the librarian and four readers), the Ch.5 minimum, plus Leevee on her visit.",
+  "continuousInterior": true,
+  "lights": "assets/interiors/library.lights.json",
+  "lampScale": 0.36,
+  "outlines": "assets/outlines/library-interior.glb",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave building"
+  },
+  "windowView": {
+    "street": "library",
+    "rotation": -82.41,
+    "origin": [
+      -151.45,
+      1.98,
+      -305
+    ],
+    "day": "assets/city/views/library-doorway-day.jpg",
+    "late": "assets/city/views/library-doorway-late.jpg"
+  },
+  "photoOccluders": [
+    {
+      "center": [
+        -5.5,
+        0.435,
+        -3
+      ],
+      "size": [
+        3.3,
+        0.65,
+        0.6
+      ]
+    },
+    {
+      "center": [
+        -5.5,
+        0.785,
+        -3
+      ],
+      "size": [
+        3.34,
+        0.05,
+        0.64
+      ]
+    },
+    {
+      "center": [
+        -5.5,
+        0.826,
+        -3.393
+      ],
+      "size": [
+        3.35,
+        0.048,
+        0.354
+      ]
+    },
+    {
+      "center": [
+        -5.5,
+        1.23,
+        -2.951
+      ],
+      "size": [
+        0.58,
+        0.33,
+        0.039
+      ]
+    }
+  ],
+  "onFirstEnter": [
+    {
+      "do": "dialogue",
+      "tree": "npc_librarian",
+      "npc": "librarian",
+      "greeting": true
+    }
+  ]
+}

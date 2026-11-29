@@ -1,0 +1,157 @@
+{
+  "_note": "Repeat visits rotate again/again2/again3 through the talk:engineer flag.",
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "nodes": {
+    "a": {
+      "speaker": "engineer",
+      "text": "Mind the cables. This floor is my problem. The rest of the tower can wait.",
+      "next": "menu"
+    },
+    "again": {
+      "speaker": "engineer",
+      "text": "Back? Don’t touch the faders. They’re exactly where Skye left them, and I’m not finding that mix again.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:engineer",
+          "value": 2
+        }
+      ],
+      "next": "more"
+    },
+    "again2": {
+      "speaker": "engineer",
+      "text": "The listening desk is free. Put something on. I’ll pretend I’m not listening too.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:engineer",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "again3": {
+      "speaker": "engineer",
+      "text": "Her new renders went out this week, and nobody’s played them for me yet. Rude. Nobody asks the engineer.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:engineer",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "n_engineer_skye",
+          "text": "Have you seen Skye?",
+          "next": "skye",
+          "when": {
+            "all": [
+              {
+                "flag": "briefed"
+              },
+              {
+                "not": {
+                  "seen": "npc_engineer#skye"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "n_engineer_music",
+          "text": "Tell me about her music.",
+          "next": "music",
+          "when": {
+            "not": {
+              "seen": "npc_engineer#music"
+            }
+          }
+        },
+        {
+          "id": "n_engineer_bye",
+          "text": "Just listening.",
+          "next": "end"
+        }
+      ]
+    },
+    "skye": {
+      "speaker": "engineer",
+      "text": "She was in this week, finishing the latest renders for the new Taku project. Then she stopped coming. Nobody tells me why. I just keep the cables alive.",
+      "end": true
+    },
+    "music": {
+      "speaker": "engineer",
+      "text": "Three albums on that wall: Adventures in Weirdness, Audio Chaos and B-Sides. She built about 189 of her own instruments in Reason, too. Nobody needs that many. She did.",
+      "effects": [
+        {
+          "do": "discover",
+          "id": "studio_instruments"
+        }
+      ],
+      "end": true
+    },
+    "end": {
+      "speaker": "engineer",
+      "text": "The volume’s already too loud. That’s how she likes it.",
+      "end": true
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "all": [
+              {
+                "flag": "briefed"
+              },
+              {
+                "not": {
+                  "seen": "npc_engineer#skye"
+                }
+              }
+            ]
+          },
+          {
+            "not": {
+              "seen": "npc_engineer#music"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    }
+  },
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:engineer",
+        "equals": 2
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "flag": "talk:engineer",
+        "equals": 3
+      },
+      "node": "again3"
+    },
+    {
+      "when": {
+        "seen": "npc_engineer#a"
+      },
+      "node": "again"
+    }
+  ]
+}

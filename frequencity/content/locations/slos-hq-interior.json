@@ -1,0 +1,1226 @@
+{
+  "name": "SLOS Headquarters",
+  "music": "assets/audio/music/slos-hq-like-father-like-son.ogg",
+  "subtitle": "Operations floor",
+  "exterior": "slos-hq",
+  "hideOnMap": true,
+  "env": {
+    "sky": "interior",
+    "background": "#10141a",
+    "fogNear": 22,
+    "fogFar": 60,
+    "hemi": 1.2,
+    "key": 0.9,
+    "ambient": 0.48,
+    "exposure": 1.05
+  },
+  "startPosition": "entrance",
+  "positions": [
+    {
+      "id": "entrance",
+      "label": "Lobby",
+      "_note": "2026-11-20 ship pass (items 35, 48): the arrival stop is the lobby, a few steps out of the elevators, looking in at Sprocket on the front door (3.5 m, facing you) with the office floor behind him.",
+      "camera": {
+        "position": [
+          7.8,
+          1.25,
+          -5.3
+        ],
+        "target": [
+          4.6,
+          0.85,
+          -6.6
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            4.7,
+            0.75,
+            -6.75
+          ],
+          "fov": 80
+        },
+        "_round6": "Full-size furniture (075b956) and 1.25x agents (00f78a9): eye raised to 1.6 (coordinator) so the lobby reads over the reception desk and the potted plant; Sprocket (3.45 m) is centred with the desk on the right. The elevator waiters stay out of the phone frame instead of being cut by its edge.",
+        "_round7": "Judge round 7: with the per-location cast size the desk no longer blocks the lobby at eye height, so the eye returns from 1.6 to the standard 1.25. At that height the lobby plant filled the lower left, so the stop steps 0.75 m along the desk: Sprocket at 3.4 m left of centre, the desk on the right, and the two elevator waiters in clear view instead of behind the plant."
+      },
+      "links": [
+        {
+          "to": "elevators",
+          "label": "Elevators",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "terminal",
+          "label": "Activity log",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "planning-view",
+          "label": "Planning display",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "elevators",
+      "label": "Elevators",
+      "_note": "Item 35: the way out is its own stop at the elevator doors; the door marker lives only here. Judge round 2: the portrait framing keeps the subject below the HUD title and the speakers whole at 375x812.",
+      "camera": {
+        "position": [
+          2.7,
+          1.25,
+          -7.5
+        ],
+        "target": [
+          3.05,
+          1.05,
+          -4.1
+        ],
+        "fov": 60,
+        "yawRange": 50,
+        "portrait": {
+          "target": [
+            2.6,
+            1.35,
+            -4.1
+          ],
+          "fov": 100
+        },
+        "_round6": "1.25x agents (00f78a9): the taller waiters lost their feet at the bottom edge; the look drops 4 degrees so both stand whole either side of the doors."
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "break-room",
+          "label": "Break room",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "opus-office",
+          "label": "Opus's office",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "label": "Activity log",
+      "_note": "Close-up of Leevee's monitor after furniture batch E (desks lowered): camera level with the screen, as if sitting at the desk. Judge round 2 (C.3): the log links on to the agent floor, so every stop but Astra's office reaches it in two moves.",
+      "camera": {
+        "position": [
+          3.537,
+          1.25,
+          -10.205
+        ],
+        "target": [
+          2.547,
+          0.86,
+          -9.215
+        ],
+        "fov": 50,
+        "yawRange": 30,
+        "portrait": {
+          "target": [
+            2.547,
+            0.86,
+            -9.215
+          ],
+          "fov": 72
+        },
+        "_fix10": "Fix 10A (82e349c: the monitor is now 0.45 of its old size, face centre 2.547, 0.857, -9.215): the stop steps in along the monitor's facing to 1.4 m and aims at the new face.",
+        "_round6": "Full-size furniture (075b956): the monitor is full size again (face centre 2.573, 1.17, -9.239, facing 135 degrees), so the stop backs out along its facing to 2.4 m, outside the monitor, and frames the whole screen."
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "fable-office",
+          "label": "Fable's office",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "floor",
+          "label": "Agent workstations",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "planning-view",
+      "label": "Planning display",
+      "camera": {
+        "position": [
+          10.95,
+          1.25,
+          -9
+        ],
+        "target": [
+          10.5,
+          1.35,
+          -4.1
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            10.08,
+            1.5,
+            -4.1
+          ],
+          "fov": 110,
+          "_fix10": "Fix 10A: Grok now stands right of the planning card; the phone view is aimed between the card's text and him and widened so both fit."
+        },
+        "_round6": "1.25x agents (00f78a9): half a metre further back so the taller Grok stands whole under the planning card and his marker clears the card text; the card hotspot stays within 5.5 m.",
+        "_fix10": "Fix 10A: turned 3 degrees right so Grok, now beside the planning card, stands whole inside the right edge."
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Lobby",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "astra-office",
+          "label": "Astra's office",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "prompt",
+          "label": "Prompt board",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ],
+      "_note": "Judge round 2: the portrait framing keeps the subject below the HUD title and the speakers whole at 375x812.",
+      "_label10": "Fix 10A (judge 9a U.7: “Production planning display” wrapped to two lines on the phone nav button): the stop and its links say “Planning display”; the card keeps its full title."
+    },
+    {
+      "id": "floor",
+      "label": "Agent workstations",
+      "_note": "Items 43, 44, 46. Judge round 4 (Ch.1, Ch.6, U.6): Sonnet and Haiku stand at their own desks (Sonnet in his cubicle beside the chair, Haiku at the mouth of his), not in a line-up; the stop moves 1.4 m east along the walkway so both are framed, 3.4 m and 5.0 m away. Judge round 5 (phone): Haiku steps out in front of his cubicle and the portrait look centres between the two, so neither is cut at 375x812.",
+      "camera": {
+        "position": [
+          6.6,
+          1.25,
+          -18.2
+        ],
+        "target": [
+          6.65,
+          0.95,
+          -23
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            6.35,
+            1.5,
+            -22.2
+          ],
+          "fov": 112,
+          "_fix10": "Fix 10A (judges 9a/9b phone: Sonnet and Haiku small in the upper third over empty parquet, the workstations marker at the left edge): aimed between Sonnet at her nameplate (30 degrees left) and Haiku (23 right), raised, and 6 degrees wider so both stand whole in the 375x812 frame."
+        },
+        "_round6": "Judge round 6 (phone, C.4): Sonnet was cut by the left edge of the phone frame. The stop stands 0.8 m further back and 0.6 m east, so Sonnet (on his deck, 4.7 m) and Haiku (3.9 m) sit 22 degrees either side of the look and both fit the 31-degree phone half view; on desktop they frame the centre instead of the two edges."
+      },
+      "links": [
+        {
+          "to": "terminal",
+          "label": "Activity log",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "prompt",
+          "label": "Prompt board",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "break-room",
+          "label": "Break room",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "label": "Prompt board",
+      "_note": "Items 39 to 41: the prompt board (last message card in the middle, prompt library panel to its left), Opus on the dais at 4 m. Judge round 2: the portrait framing keeps the subject below the HUD title and the speakers whole at 375x812.",
+      "camera": {
+        "position": [
+          4.6,
+          1.25,
+          -26.2
+        ],
+        "target": [
+          2.7,
+          3,
+          -32.7
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            3.6,
+            3.4,
+            -32.7
+          ],
+          "fov": 106
+        }
+      },
+      "links": [
+        {
+          "to": "floor",
+          "label": "Agent workstations",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "opus-office",
+          "label": "Opus's office",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "planning-view",
+          "label": "Planning display",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "opus-office",
+      "label": "Opus's office",
+      "_note": "Item 50: seen from outside through its glass front. Judge round 5 (C.1, C.6): the door mullions and handle ran down the middle of the frame. The stop now stands 0.95 m from the glass door, looking straight through the door leaf, so the desk, the occupant and the room signs are framed between the stiles.",
+      "camera": {
+        "position": [
+          19.5,
+          1.25,
+          -26.6
+        ],
+        "target": [
+          23.4,
+          1.45,
+          -29.0
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            23.4,
+            1.3,
+            -27.9
+          ],
+          "fov": 100
+        },
+        "_round7": "Judge round 7 (A.1): the view through the glass was still cut by the door frame and the frosted band. The stop now stands just inside the glass front at the south corner, eye 1.25, looking diagonally across the desk to the OPUS in OPUS and RIDER posters and the shelves, with the staff bot right of the desk; it keeps clear of the elevator-door panel that pokes into this office's north-east corner (reported for the Blender session).",
+        "_round6": "Judge round 6 (A.1): the frosted glass band (y 1.42-1.48, 0.95 m away) crossed the poster on the back wall (y 2.0-3.1). The stop stands 3 m back from the glass with a longer lens (66 to 40 degrees, phone keeps 84, looking up 7 degrees so the whole door sign sits under the HUD), so the band sits under the poster and the door still frames the room. Opus's stop also slides 0.85 m south so the OPUS in OPUS poster sits whole between the door stiles.",
+        "_fix10": "Fix 10A (judge 9b C.1: the desk filled the lower half and the gold vase was cut by the left edge): raised and turned a little left, so less desk and the vase stands whole."
+      },
+      "links": [
+        {
+          "to": "prompt",
+          "label": "Prompt board",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "fable-office",
+          "label": "Fable's office",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "elevators",
+          "label": "Elevators",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "fable-office",
+      "label": "Fable's office",
+      "_note": "Item 50: seen from outside through its glass front. Judge round 4 (U.7): straight on to the door (was yawed 18 degrees, the storefront verticals leaned and the next office's lettering sat under the HUD title). Judge round 5 (C.1, C.6): the door mullions and handle ran down the middle of the frame. The stop now stands 0.95 m from the glass door, looking straight through the door leaf, so the desk, the occupant and the room signs are framed between the stiles.",
+      "camera": {
+        "position": [
+          19.6,
+          1.25,
+          -15.3
+        ],
+        "target": [
+          22.3,
+          1.3,
+          -14.2
+        ],
+        "fov": 66,
+        "_round8": "Fix round 8 (judges 8a/8b C.1: the back of a red armchair filled the bottom-left quarter, 0.5 m from the lens). The stop steps 0.7 m along the office front, clear of the armchair; Fable, the desk and the Treatise print share the frame.",
+        "_fix9": "Fix pass 9 (C.1: from the north corner the sight line to Fable crossed her desk and monitor, which hid her legs and side). The stop moves 1.9 m south along the office front, so the line to her passes 0.6 m south of the desk end: she stands whole in front of her shelves with the desk at the lower left and the Treatise print above. Phone keeps her whole above the movement buttons.",
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            22.1,
+            1.3,
+            -14.3
+          ],
+          "fov": 92
+        },
+        "_round7": "Judge round 7 (A.1): the view through the glass was still cut by the door frame and the frosted band. The stop now stands just inside the glass front at the south corner, eye 1.25, looking diagonally past the armchair to the kerning poster, the shelves and the globe, with Fable right of her desk (clear of the monitor back).",
+        "_round6": "Judge round 6 (A.1): the frosted glass band (y 1.42-1.48, 0.95 m away) crossed the poster on the back wall (y 2.0-3.1). The stop stands 3 m back from the glass with a longer lens (66 to 40 degrees, phone keeps 84, looking up 7 degrees so the whole door sign sits under the HUD), so the band sits under the poster and the door still frames the room.",
+        "_fix10": "Fix 10A (judge 9b: the HUD panel covered the top-left poster, “...Treatise ... by Fable”): turned left and raised, so the poster moves right and down, clear of the HUD."
+      },
+      "links": [
+        {
+          "to": "opus-office",
+          "label": "Opus's office",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "astra-office",
+          "label": "Astra's office",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "terminal",
+          "label": "Activity log",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "astra-office",
+      "label": "Astra's office",
+      "_note": "Item 50: seen from outside through its glass front. Judge round 5 (C.1, C.6): the door mullions and handle ran down the middle of the frame. The stop now stands 0.95 m from the glass door, looking straight through the door leaf, so the desk, the occupant and the room signs are framed between the stiles.",
+      "camera": {
+        "position": [
+          19.5,
+          1.25,
+          -12
+        ],
+        "target": [
+          23.6,
+          1.6,
+          -10.5
+        ],
+        "fov": 62,
+        "_round8": "Fix round 8 (judges 8a/8b C.1: a pink seat filled the bottom-left foreground; the HUD title covered the MOD DROP poster). The stop steps 0.3 m along the office front and looks a little higher and further right: the seat leaves the frame, MOD DROP reads whole right of the HUD, Astra and the desk stay centred.",
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            22.9,
+            1.6,
+            -10.6
+          ],
+          "fov": 80,
+          "_fix9": "Fix pass 9: at fov 100 the pink seat 1.2 m ahead filled the bottom-left quarter of the phone frame. A narrower look a little higher keeps Astra whole beside her desk under MOD DROP, and the seat drops out of frame.",
+          "_fix10b": "Fix 10A (judge 9a C.2: a pink seat corner showed at the bottom left on phone): aimed a little higher so the seat stays out of frame."
+        },
+        "_round7": "Judge round 7 (A.1): the view through the glass was still cut by the door frame and the frosted band. The stop now stands just inside the glass front at the north corner, eye 1.25, looking diagonally across the desk to the SPEEDRUN poster, the shelves and the arcade cabinet, with Astra at her shelves left of the desk.",
+        "_round6": "Judge round 6 (A.1): the frosted glass band (y 1.42-1.48, 0.95 m away) crossed the poster on the back wall (y 2.0-3.1). The stop stands 3 m back from the glass with a longer lens (66 to 40 degrees, phone keeps 84, looking up 7 degrees so the whole door sign sits under the HUD), so the band sits under the poster and the door still frames the room.",
+        "_fix10": "Fix 10A (judges 9a/9b C.1: Astra stood in the left third and the HUD cut the MOD DROP poster's first word): turned right toward Astra and raised, so she stands near the centre and the poster drops below the HUD panel."
+      },
+      "links": [
+        {
+          "to": "fable-office",
+          "label": "Fable's office",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "planning-view",
+          "label": "Planning display",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "break-room",
+          "label": "Break room",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "break-room",
+      "label": "Break room",
+      "_note": "Item 50: inside the break room, a step past the arcade booth (judge round 2: the booth no longer fills the frame), looking at the sofas and the token screen; Terra by the screen (item 45: only clickable here).",
+      "camera": {
+        "position": [
+          -4.9,
+          1.25,
+          -9.3
+        ],
+        "target": [
+          -8.4,
+          0.95,
+          -9.6
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -8.4,
+            1.15,
+            -9
+          ],
+          "fov": 104
+        }
+      },
+      "links": [
+        {
+          "to": "elevators",
+          "label": "Elevators",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "floor",
+          "label": "Agent workstations",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "astra-office",
+          "label": "Astra's office",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        3,
+        1.45,
+        -4.15
+      ],
+      "positions": [
+        "elevators"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "slos-hq"
+      }
+    },
+    {
+      "id": "log",
+      "kind": "inspect",
+      "label": "Last activity log",
+      "_round8": "Fix round 8 (judge 8b nit: the magnifier sat on the Song renders sent line). Moved to the right end of the screen's footer band, clear of the log text.",
+      "at": [
+        2.346,
+        0.682,
+        -9.438
+      ],
+      "_fix10": "Fix 10A (82e349c: monitor scaled 0.45): back on the right end of the new screen's footer band.",
+      "positions": [
+        "terminal"
+      ],
+      "when": {
+        "flag": "briefed"
+      },
+      "action": [
+        {
+          "do": "inspect",
+          "evidence": "e2_transfer"
+        }
+      ],
+      "doneWhen": {
+        "evidence": "e2_transfer"
+      },
+      "_round7": "Judge round 7 (U.6): two gold outline slivers hung from the screen's bottom corners to the desk. They came from the baked clue shape under the screen (tools/clue-assemblies.json slos-hq-interior.log); that shape is dropped and the outline rebuilt, so the highlight is the screen's own frame (activity-log highlightFor)."
+    },
+    {
+      "id": "prompt",
+      "kind": "inspect",
+      "label": "Main prompt display",
+      "at": [
+        6.2,
+        5.79,
+        -32.6
+      ],
+      "positions": [
+        "prompt"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "slos_prompt"
+        },
+        {
+          "do": "inspect",
+          "title": "Main Prompt Display",
+          "text": "The latest message is from Skye, bringing the agents a new game idea to work on together. There are no follow-up instructions. That's unusual for her.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "slos_prompt"
+      },
+      "reach": 10
+    },
+    {
+      "id": "old_prompts",
+      "kind": "inspect",
+      "label": "Prompt library",
+      "at": [
+        1.15,
+        5.25,
+        -32.6
+      ],
+      "positions": [
+        "prompt"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "slos_old_prompts"
+        },
+        {
+          "do": "inspect",
+          "title": "The prompt library",
+          "kicker": "Discovery",
+          "text": "SLOS keeps versioned prompts, so a good request is reused, not rewritten. Suno songs keep their exact lyrics and style prompts; Taku’s “Never Let Go” inputs were rebuilt from the original conversations. A result Skye likes can be reproduced."
+        }
+      ],
+      "doneWhen": {
+        "discovered": "slos_old_prompts"
+      },
+      "reach": 10,
+      "_note": "[CANDIDATE] Judge round 2 (N.4): cut from about 85 words to 39, using only the card's own facts. Same text in discoveries.json slos_old_prompts."
+    },
+    {
+      "id": "workstations",
+      "kind": "inspect",
+      "label": "Agent workstations",
+      "at": [
+        4.05,
+        1.1,
+        -23.05
+      ],
+      "positions": [
+        "floor"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "slos_workstations"
+        },
+        {
+          "do": "inspect",
+          "title": "Agent Workstations",
+          "text": "Workstations for Sonnet, Haiku, Sol, Terra, Luna, K2 and K3. Each has a little corner of the SLOS floor.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "slos_workstations"
+      },
+      "reach": 6.5,
+      "_note": "[CANDIDATE] Judge round 2: Opus and Astra have their own offices, so the list names the seven agents whose desks are on this floor (Office.blend desk names). Same text in discoveries.json slos_workstations.",
+      "_at": "Judge round 4: on the left half of the centre desk, clear of Sonnet standing at its right. Judge round 7: no icon showed, because the sightline to the desk top (0.82) ran into the cubicle back panel; the marker lifts to monitor height (1.1) at the front of the same desk (5.5 m from the stop), so its line clears the panel and it shows between Gemini and Sonnet."
+    },
+    {
+      "id": "planning",
+      "kind": "inspect",
+      "label": "Production planning display",
+      "at": [
+        9.05,
+        3.08,
+        -4.2
+      ],
+      "positions": [
+        "planning-view"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "slos_planning"
+        },
+        {
+          "do": "inspect",
+          "title": "Production planning display",
+          "text": "Every project is registered once so that, in SLOS’s own words, no project starts from zero. A new project begins by pulling the research, prompts and lessons from the ones before it. The work stays Skye’s to direct.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "slos_planning"
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sprocket",
+      "character": "sprocket",
+      "at": [
+        4.7,
+        0,
+        -6.75
+      ],
+      "facing": 51,
+      "_round6": "Full-size furniture (075b956): his old spot (4.55, -7.9) was inside the full-size reception desk front. He greets you 0.7 m in front of it, 0.7 m along the desk from the elevator side, so he no longer stands in the foreground of the Elevators view.",
+      "dialogue": "agent_sprocket",
+      "positions": [
+        "entrance"
+      ],
+      "height": 1.25
+    },
+    {
+      "id": "grok",
+      "character": "grok",
+      "at": [
+        8.6,
+        0,
+        -5.9
+      ],
+      "facing": 145,
+      "dialogue": "agent_grok",
+      "positions": [
+        "planning-view"
+      ],
+      "talkMarkerHeight": 1.02,
+      "height": 1.81,
+      "_fix10": "Fix 10A (judges 9a/9b: he stood flush against the wall screen in front of the planning card's right edge, his talk marker on the card): 3.9 m from the stop, right of the card on screen (card edge 23 degrees right of centre, Grok 26 to 39), facing you."
+    },
+    {
+      "id": "sonnet",
+      "character": "sonnet",
+      "at": [
+        4.4,
+        0,
+        -22.15
+      ],
+      "facing": 29,
+      "_round6": "Skye (00f78a9, agents 1.25x): the HQ cast is scaled 1.25x to fit the full-size desks; Sonnet now fits his desk standing on the floor, back at his own desk spot (5.2, -22.3).",
+      "dialogue": "agent_sonnet",
+      "positions": [
+        "floor"
+      ],
+      "talkMarkerHeight": 0.95,
+      "_note": "Judge round 4: at his own desk (the centre cubicle of the north row), standing beside the chair; talk marker on the head, not on the prompt wall behind.",
+      "height": 1.81,
+      "_fix10": "Fix 10A (judges 9a/9b U.7: the SONNET nameplate (x 3.09..3.51) sat beside Gemini while Sonnet stood 1.7 m away at the cubicle's other end): Sonnet stands at her nameplate, facing the stop."
+    },
+    {
+      "id": "haiku",
+      "character": "haiku",
+      "at": [
+        8.1,
+        0,
+        -21.8
+      ],
+      "facing": -37,
+      "dialogue": "agent_haiku",
+      "positions": [
+        "floor"
+      ],
+      "talkMarkerHeight": 0.95,
+      "_note": "Judge round 5 (C.4): steps out of the gap between the cubicle partitions to stand in front of his own cubicle (HAIKU desk), whole body in view at 3.5 m, so he no longer reads as part of the cubicle.",
+      "height": 1.81
+    },
+    {
+      "id": "opus",
+      "character": "opus",
+      "at": [
+        3.6,
+        0.44,
+        -30.1
+      ],
+      "facing": 14,
+      "dialogue": "agent_opus",
+      "positions": [
+        "prompt"
+      ],
+      "_note": "Judge round 4 (C.1): moved 1.9 m west along the dais so he stands in the middle of the Prompt board frame (was at the right edge).",
+      "height": 1.81
+    },
+    {
+      "id": "terra",
+      "character": "terra",
+      "at": [
+        -8.75,
+        0,
+        -8.35
+      ],
+      "facing": 104,
+      "dialogue": "agent_terra",
+      "positions": [
+        "break-room"
+      ],
+      "_note": "Judge round 4 (C.1): stepped 0.5 m to the left of the Token Usage TV so her head no longer covers its rows; the stop's look moves with her. Judge round 5 (nit): 0.3 m further from the end of the left sofa so her legs are clear of its back and arm.",
+      "height": 1.81
+    },
+    {
+      "id": "bg_luna",
+      "character": "luna",
+      "at": [
+        -0.31,
+        0.073,
+        -24.14
+      ],
+      "facing": 158,
+      "pose": "type",
+      "_note": "Judge round 2 (Ch.2, Ch.6): Luna typing at her own desk (Office.blend 'Desk Luna'; desk top fitted to her Type key height). No lines, no marker.",
+      "height": 1.81,
+      "_round6": "Skye (00f78a9): HQ cast scaled 1.25x to fit the full-size desks; Luna on the rebuilt deck (lift 0.073)."
+    },
+    {
+      "id": "bg_sol",
+      "character": "sol",
+      "at": [
+        -8.9,
+        0,
+        -10.9
+      ],
+      "facing": 70,
+      "pose": "idle",
+      "_cast9": "Fix pass 9 (judges 8a/8b: a Boutique Clerk and a Studio Engineer from other buildings filled the break room). Sol takes his break here instead, by the side table with a drink, turned toward Terra and the Break room stop. His desk sits behind the Agent workstations lens, so the floor loses nobody in view.",
+      "_note": "Judge round 2: Sol at his own desk ('Desk Sol'), on the mouse. No lines, no marker.",
+      "height": 1.81,
+      "_round6": "Skye (00f78a9): HQ cast scaled 1.25x to fit the full-size desks; Sol fits the desk standing on the floor (no deck).",
+      "_fix10": "Fix 10A (judge 9b Ch.6: the drink pose held no cup): standing, no held activity."
+    },
+    {
+      "id": "bg_k3",
+      "character": "k3",
+      "at": [
+        3.6,
+        0,
+        -4.6
+      ],
+      "facing": -140,
+      "pose": "talk",
+      "_cast9": "Fix pass 9 (judges 8a/8b: a Voidworks Developer and a Boutique Clerk from other buildings waited at the elevators). K2 and K3 wait for the elevator instead, either side of the doors 1.6 m apart, talking across the doorway and opened toward the Elevators stop. Their shared desk sits behind the Agent workstations lens.",
+      "_note": "Judge round 2: K3 at the west side of the shared desk ('Desk K3'), typing. No lines, no marker.",
+      "height": 1.81,
+      "_round6": "Skye (00f78a9): HQ cast scaled 1.25x to fit the full-size desks; K3 on the rebuilt deck (lift 0.117)."
+    },
+    {
+      "id": "bg_k2",
+      "character": "k2",
+      "at": [
+        1.7,
+        0,
+        -4.75
+      ],
+      "facing": 135,
+      "pose": "explain",
+      "_note": "Judge round 2: K2 at the east side of the shared desk ('Desk K2'), on the mouse. No lines, no marker.",
+      "height": 1.81,
+      "_round6": "Skye (00f78a9): HQ cast scaled 1.25x to fit the full-size desks; K2 on the rebuilt deck (lift 0.117).",
+      "_fix10": "Fix 10A (judge 9a: 2.5 m from the Elevators stop, very large in frame): back against the wall beside the doors, 2.9 m out, like K3 on the other side."
+    },
+    {
+      "id": "bg_gemini",
+      "character": "gemini",
+      "at": [
+        12.9,
+        0,
+        -19.3
+      ],
+      "facing": 90,
+      "pose": "explain",
+      "_note": "N6e background agent on the agent floor (no lines, no marker). Judge round 4: at the mouth of Sonnet's cubicle, turned to him and explaining (was a drink pose with an empty hand in a line-up with Sonnet and Haiku). Moved 0.55 m further left so the Agent workstations inspect marker is no longer hidden behind it from the floor stop.",
+      "height": 1.81,
+      "_fix10": "Fix 10A (judge 9a: Gemini stood at a workstation but is not on the Agent workstations card): at the conference table instead, out of the Agent workstations frame."
+    },
+    {
+      "id": "bg_fable_office",
+      "character": "fable",
+      "at": [
+        21.95,
+        0,
+        -13.85
+      ],
+      "facing": -125,
+      "_facing9": "Fix pass 9: turned to the moved Fable's office stop (27 degrees off the lens).",
+      "pose": "idle",
+      "_note": "Judge round 3 (Ch.5, A.1): somebody at Fable's shelves. No lines, no marker.",
+      "_round7": "Judge round 7 (Ch.5): a bar-patron body stood in Fable's named office. Fable herself (cast body, HQ cast height 1.81) now stands right of her desk by the side table, turned to the office stop. Still no lines and no marker.",
+      "height": 1.81
+    },
+    {
+      "id": "bg_astra_office",
+      "character": "astra",
+      "at": [
+        22.75,
+        0,
+        -11.4
+      ],
+      "facing": -130,
+      "pose": "idle",
+      "_note": "Judge round 3 (Ch.5, A.1): somebody in Astra's office. No lines, no marker.",
+      "_round7": "Judge round 7 (Ch.5): a bar-patron body played the arcade cabinet in Astra's named office, back to the view. Astra herself (cast body, HQ cast height 1.81) now stands at her shelves, turned to the office stop, with the cabinet beside her. Still no lines and no marker.",
+      "height": 1.81
+    }
+  ],
+  "models": [
+    {
+      "url": "assets/interiors/slos-hq.glb",
+      "lightScale": 0.002
+    },
+    {
+      "url": "assets/interiors/slos-hq-furniture.glb"
+    }
+  ],
+  "_measure": "Office.blend (LOC_Office), exported read-only. The player arrives from the main elevator on the south wall (x 3, z -4); the prompt wall fills the north wall at z -32.8.",
+  "screens": [
+    {
+      "id": "prompt",
+      "size": [
+        18.96,
+        6.96
+      ],
+      "at": [
+        4.5,
+        5.7,
+        -32.738
+      ],
+      "style": "desk",
+      "title": "Main prompt display",
+      "_title": "[CANDIDATE] Round 7 (judge 7a/7b): was “Last message”; the board is now called what its inspect label and approved card call it.",
+      "rowsVisible": 3,
+      "rows": [
+        [
+          "SKYE"
+        ],
+        [
+          "New project queued."
+        ],
+        [
+          "Awaiting next prompt"
+        ]
+      ],
+      "highlightFor": "prompt",
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  PRODUCTION",
+        "status": "USER CHANNEL",
+        "centerColumn": 0.27
+      }
+    },
+    {
+      "id": "prompt-library",
+      "_note": "[CANDIDATE] Item 40: the prompt library gets its own panel on the board so its marker no longer sits on the last-message card. Rows are taken from the slos_old_prompts case-file text.",
+      "size": [
+        3.2,
+        2.2
+      ],
+      "at": [
+        0,
+        4.95,
+        -32.718
+      ],
+      "style": "desk",
+      "title": "Prompt library",
+      "rowsVisible": 3,
+      "rows": [
+        [
+          "Saved prompts",
+          "Versioned"
+        ],
+        [
+          "Suno songs",
+          "Lyrics + style"
+        ],
+        [
+          "Never Let Go",
+          "Inputs rebuilt"
+        ]
+      ],
+      "highlightFor": "old_prompts",
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  PROMPTS",
+        "status": "PROMPT LIBRARY"
+      }
+    },
+    {
+      "id": "build",
+      "size": [
+        4.37,
+        2.43
+      ],
+      "at": [
+        -7.7,
+        5.6,
+        -32.911
+      ],
+      "style": "desk",
+      "title": "BUILD QUEUE",
+      "rowsVisible": 2,
+      "rows": [
+        [
+          "Last activity"
+        ],
+        [
+          "Song renders sent"
+        ]
+      ],
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  PRODUCTION",
+        "status": "BUILD MONITOR"
+      }
+    },
+    {
+      "id": "pr",
+      "size": [
+        4.37,
+        2.43
+      ],
+      "at": [
+        16.7,
+        5.6,
+        -32.911
+      ],
+      "style": "desk",
+      "title": "REQUESTS",
+      "rowsVisible": 2,
+      "rows": [
+        [
+          "New project"
+        ],
+        [
+          "Awaiting brief"
+        ]
+      ],
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  PRODUCTION",
+        "status": "REQUEST INBOX"
+      }
+    },
+    {
+      "id": "plan",
+      "size": [
+        8.81,
+        3.24
+      ],
+      "at": [
+        10.8,
+        2.3,
+        -4.09
+      ],
+      "style": "desk",
+      "title": "Production planning",
+      "rowsVisible": 3,
+      "rows": [
+        [
+          "New project (Skye)"
+        ],
+        [
+          "Assignee: open"
+        ],
+        [
+          "Waiting on brief"
+        ]
+      ],
+      "yaw": 180,
+      "highlightFor": "planning",
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  PRODUCTION",
+        "status": "PLANNING BOARD",
+        "centerColumn": 0.56
+      },
+      "_fix10": "Fix 10A (judge 9a A.1: about 70% of the wall screen was empty dark blue around one small card): the planning card fills 56% of the screen width (was 48%); its text scales with it."
+    },
+    {
+      "id": "activity-log",
+      "_note": "[CANDIDATE] Items 85, 86: the transfer row was “To: Frequency Tower”; it now matches E2 (Savage Cat Productions). [CANDIDATE] Round 7 (judge 7b E2): “Music transfer” became “Song renders sent” here and on the BUILD QUEUE screen, so the screen, E2 card, both leads and the Voidworks dev all say song renders.",
+      "size": [
+        0.707,
+        0.396
+      ],
+      "at": [
+        2.547,
+        0.857,
+        -9.215
+      ],
+      "_fix10": "Fix 10A (82e349c: Blender scaled the Activity log monitor 0.45 about its stand foot): panel on the new face.",
+      "_round6": "Full-size furniture (075b956): back on the full-size monitor's face (the shrink to 0.813 x 0.456 at y 0.721 matched the squashed desks).",
+      "yaw": 135,
+      "style": "desk",
+      "title": "LEEVEE  /  ACTIVITY LOG",
+      "rowsVisible": 3,
+      "rows": [
+        [
+          "Song renders sent"
+        ],
+        [
+          "To: Savage Cat Productions"
+        ],
+        [
+          "Status: delivered"
+        ]
+      ],
+      "highlightFor": "log",
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  WORKSTATION",
+        "status": "LEEVEE   /   TRANSFER HISTORY"
+      }
+    },
+    {
+      "id": "astra-terminal",
+      "at": [
+        21.505,
+        0.865,
+        -10
+      ],
+      "size": [
+        0.597,
+        0.328
+      ],
+      "_fix10": "Fix 10A (82e349c: Blender scaled the office monitors 0.65 about their stand feet): panel on the new face, 1.5 cm proud.",
+      "yaw": 90,
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  ASTRA",
+        "status": "AGENT WORKSTATION"
+      },
+      "title": "Visual review",
+      "rows": [
+        [
+          "Review",
+          "Scene lighting"
+        ],
+        [
+          "Inspect",
+          "Player camera"
+        ]
+      ]
+    },
+    {
+      "id": "fable-terminal",
+      "at": [
+        21.505,
+        0.865,
+        -16
+      ],
+      "size": [
+        0.597,
+        0.328
+      ],
+      "_fix10": "Fix 10A (82e349c: Blender scaled the office monitors 0.65 about their stand feet): panel on the new face, 1.5 cm proud.",
+      "yaw": 90,
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  FABLE",
+        "status": "AGENT WORKSTATION"
+      },
+      "title": "Story desk",
+      "rows": [
+        [
+          "Scene notes",
+          "Dialogue"
+        ],
+        [
+          "Review",
+          "Case continuity"
+        ]
+      ]
+    },
+    {
+      "id": "opus-terminal",
+      "at": [
+        21.505,
+        0.865,
+        -28
+      ],
+      "size": [
+        0.597,
+        0.328
+      ],
+      "_fix10": "Fix 10A (82e349c: Blender scaled the office monitors 0.65 about their stand feet): panel on the new face, 1.5 cm proud.",
+      "yaw": 90,
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  OPUS",
+        "status": "AGENT WORKSTATION"
+      },
+      "title": "Production desk",
+      "rows": [
+        [
+          "Requests",
+          "New project"
+        ],
+        [
+          "Brief",
+          "Awaiting Skye"
+        ]
+      ]
+    },
+    {
+      "id": "sprocket-terminal",
+      "at": [
+        5.956,
+        0.857,
+        -9.637
+      ],
+      "size": [
+        0.707,
+        0.396
+      ],
+      "_fix10": "Fix 10A (82e349c: Blender scaled the Sprocket monitor 0.45 about its stand foot): panel on the new face.",
+      "_round6": "Full-size furniture (075b956): back on the full-size monitor's face.",
+      "yaw": -135,
+      "station": {
+        "palette": "office",
+        "service": "SLOS HQ  /  SPROCKET",
+        "status": "SERVICE DESK"
+      },
+      "title": "Service desk",
+      "rows": [
+        [
+          "Requests",
+          "Production planning"
+        ],
+        [
+          "Handoff",
+          "Agent floor"
+        ]
+      ],
+      "_note": "Judge round 2: the footer matches the screen title (Service desk), not AGENT WORKSTATION."
+    }
+  ],
+  "outlines": "assets/outlines/slos-hq-interior.glb",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave building",
+    "_note": "Skye item 35: the exit is the elevator door (Elevators stop), not a corner button on every stop.",
+    "corner": false
+  },
+  "_links": "Judge round 5 (C.3, Skye: “hard to get everywhere from everywhere”): the ten stops are linked as a Petersen graph, three links each, so every stop reaches every other in one or two moves (the office row was a three-hop dead end).",
+  "_scale": "Skye (00f78a9, \"Scale up the agents so they fit in it\"): every HQ NPC height is its character height x 1.25 (cast 1.81, Sprocket 1.25, staff 1.63, visitors 1.5-1.6). Deck lifts from build-assets/hq-work-platforms.v2.json."
+}

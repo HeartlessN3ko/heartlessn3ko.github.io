@@ -1,0 +1,39 @@
+{
+  "_note": "Fix 9B (2026-11-22, judge 8f: each interior had one voice): the evidence clerk behind the custody table (Chain of custody card, SEALED boxes on the shelves). Flavour only, no clues.",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "police_evidence_clerk#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "police_evidence_clerk",
+      "text": "Every box on these shelves is sealed and tagged. Nothing leaves this room until someone signs the custody slip.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "Thanks.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "police_evidence_clerk",
+      "text": "Who held it, when, and in what condition. That’s all the slip asks, and it asks every time.",
+      "_note": "[CANDIDATE] Built from this room's own cards and screens.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

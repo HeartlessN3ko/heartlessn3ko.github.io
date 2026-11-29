@@ -1,0 +1,459 @@
+{
+  "generated": "2026-11-20",
+  "encoding": "Ogg Vorbis (libvorbis, ffmpeg 8.1) -q:a 5, stereo, source sample rate",
+  "loudnessTargets": {
+    "music": "-16 LUFS integrated, -1.5 dBTP, two-pass ffmpeg loudnorm (linear) on full songs",
+    "filtered": "-26 LUFS (studio-window, stairwell), linear gain",
+    "ambience": "-30 LUFS (port airport loop), linear gain"
+  },
+  "loopMeaning": "loop=true: the file is built to repeat seamlessly (wrap step below the file's own 99th-percentile sample step). loop=false: a full song; the game may still repeat it from the top.",
+  "files": [
+    {
+      "file": "overworld-opening-theme.ogg",
+      "output": "assets/audio/music/overworld-opening-theme.ogg",
+      "title": "Opening / Overworld Theme",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU - Opening_Overworld Theme.wav",
+      "use": "overworld",
+      "suggestedLocations": [],
+      "loop": false,
+      "durationSeconds": 207.6,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.0,
+      "truePeakDbtp": -2.9,
+      "loudnessRangeLu": 5.3,
+      "sizeBytes": 3886469,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Opening and overworld theme."
+    },
+    {
+      "file": "pause-menu-1000-clues.ogg",
+      "output": "assets/audio/music/pause-menu-1000-clues.ogg",
+      "title": "1000 Clues",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU - Pause Menu - 1000 Clues.wav",
+      "use": "pause/menus",
+      "suggestedLocations": [],
+      "loop": false,
+      "durationSeconds": 217.72,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.0,
+      "truePeakDbtp": -4.0,
+      "loudnessRangeLu": 5.1,
+      "sizeBytes": 4243785,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Pause menu and other menus."
+    },
+    {
+      "file": "apartment-fragmented-memories.ogg",
+      "output": "assets/audio/music/apartment-fragmented-memories.ogg",
+      "title": "Fragmented Memories",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU - Skye's Room - Fragmented Memories.wav",
+      "use": "apartment",
+      "suggestedLocations": [
+        "apartment"
+      ],
+      "loop": false,
+      "durationSeconds": 205.2,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.0,
+      "truePeakDbtp": -3.9,
+      "loudnessRangeLu": 4.7,
+      "sizeBytes": 4011525,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Skye's Room."
+    },
+    {
+      "file": "police-funky-the-sicks.ogg",
+      "output": "assets/audio/music/police-funky-the-sicks.ogg",
+      "title": "Funky (The Sicks)",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU - Police -Funky- The Sicks.mp3",
+      "use": "police",
+      "suggestedLocations": [
+        "police",
+        "police-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 135.706,
+      "sampleRate": 44100,
+      "lufsIntegrated": -16.0,
+      "truePeakDbtp": -2.5,
+      "loudnessRangeLu": 3.9,
+      "sizeBytes": 1933528,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission"
+    },
+    {
+      "file": "boutique-hold-me-close-3.ogg",
+      "output": "assets/audio/music/boutique-hold-me-close-3.ogg",
+      "title": "Hold Me Close 3",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU - S&G - Hold Me Close 3.wav",
+      "use": "boutique",
+      "suggestedLocations": [
+        "boutique",
+        "boutique-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 207.28,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.1,
+      "truePeakDbtp": -4.9,
+      "loudnessRangeLu": 3.9,
+      "sizeBytes": 3792056,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Stealth & Glitter."
+    },
+    {
+      "file": "museum-automation.ogg",
+      "output": "assets/audio/music/museum-automation.ogg",
+      "title": "Automation",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU -  Museum - Automation.wav",
+      "use": "museum",
+      "suggestedLocations": [
+        "museum",
+        "museum-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 182.8,
+      "sampleRate": 48000,
+      "lufsIntegrated": -15.9,
+      "truePeakDbtp": -3.3,
+      "loudnessRangeLu": 2.9,
+      "sizeBytes": 3367912,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission"
+    },
+    {
+      "file": "library-sleepless-night.ogg",
+      "output": "assets/audio/music/library-sleepless-night.ogg",
+      "title": "Sleepless Night",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU - Library - Sleepless Night.wav",
+      "use": "library",
+      "suggestedLocations": [
+        "library",
+        "library-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 194.4,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.0,
+      "truePeakDbtp": -3.3,
+      "loudnessRangeLu": 2.1,
+      "sizeBytes": 3675578,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission"
+    },
+    {
+      "file": "voidworks-future-of-automation-open-seas-mix.ogg",
+      "output": "assets/audio/music/voidworks-future-of-automation-open-seas-mix.ogg",
+      "title": "The Future of Automation (Open Seas Mix)",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU-VoidworksThe Future of Automation - Open Seas Mix.wav",
+      "use": "voidworks",
+      "suggestedLocations": [
+        "voidworks",
+        "voidworks-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 212.4,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.1,
+      "truePeakDbtp": -4.0,
+      "loudnessRangeLu": 3.2,
+      "sizeBytes": 4082643,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission"
+    },
+    {
+      "file": "slos-hq-like-father-like-son.ogg",
+      "output": "assets/audio/music/slos-hq-like-father-like-son.ogg",
+      "title": "Like Father Like Son",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU - SLOS - Like Father Like Son.wav",
+      "use": "slos-hq",
+      "suggestedLocations": [
+        "slos-hq",
+        "slos-hq-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 209.96,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.0,
+      "truePeakDbtp": -4.4,
+      "loudnessRangeLu": 2.1,
+      "sizeBytes": 4315692,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "SLOS HQ."
+    },
+    {
+      "file": "club-something-fun.ogg",
+      "output": "assets/audio/music/club-something-fun.ogg",
+      "title": "Something Fun",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU -  Club Suno - Something fun.wav",
+      "use": "club",
+      "suggestedLocations": [
+        "club",
+        "club-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 188.0,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.1,
+      "truePeakDbtp": -3.2,
+      "loudnessRangeLu": 3.8,
+      "sizeBytes": 3747280,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "The Suno Club."
+    },
+    {
+      "file": "bar-omaha.ogg",
+      "output": "assets/audio/music/bar-omaha.ogg",
+      "title": "Omaha",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU - The Bar - Omaha.wav",
+      "use": "bar",
+      "suggestedLocations": [
+        "bar"
+      ],
+      "loop": false,
+      "durationSeconds": 218.16,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.0,
+      "truePeakDbtp": -3.8,
+      "loudnessRangeLu": 4.6,
+      "sizeBytes": 4232120,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "The Bar."
+    },
+    {
+      "file": "studio-angelinos-v1.ogg",
+      "output": "assets/audio/music/studio-angelinos-v1.ogg",
+      "title": "Angelinos (Version 1)",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\Angelinos (Version 1).mp3",
+      "use": "studio-playlist",
+      "suggestedLocations": [
+        "studio-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 173.76,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.0,
+      "truePeakDbtp": -5.2,
+      "loudnessRangeLu": 14.4,
+      "sizeBytes": 2919211,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Studio playlist track."
+    },
+    {
+      "file": "studio-super-pop-savage-cat.ogg",
+      "output": "assets/audio/music/studio-super-pop-savage-cat.ogg",
+      "title": "Super Pop (Savage Cat Studio)",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU- Savage Cat Studio-Super pop.wav",
+      "use": "studio",
+      "suggestedLocations": [
+        "studio-interior"
+      ],
+      "loop": true,
+      "durationSeconds": 9.897,
+      "sampleRate": 44100,
+      "lufsIntegrated": -16.0,
+      "truePeakDbtp": -2.1,
+      "loudnessRangeLu": 2.0,
+      "sizeBytes": 183936,
+      "normalisation": "linear gain + peak limiter (loop-safe)",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Clean 4-bar loop (16 beats at about 97 BPM). Seamless: linear gain and a peak limiter run on three back-to-back copies, middle copy kept.",
+      "loopCheck": {
+        "rmsFirst50msDb": -10.36,
+        "rmsLast50msDb": -24.72,
+        "wrapStep": 0.06619,
+        "fileStepP99": 0.09859,
+        "samples": 436454,
+        "seamless": true
+      }
+    },
+    {
+      "file": "studio-window-super-pop.ogg",
+      "output": "assets/audio/music/studio-window-super-pop.ogg",
+      "title": "Super Pop (through the studio window)",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU- Savage Cat Studio-Super pop.wav",
+      "use": "studio-window",
+      "suggestedLocations": [
+        "studio"
+      ],
+      "loop": true,
+      "durationSeconds": 9.897,
+      "sampleRate": 44100,
+      "lufsIntegrated": -26.1,
+      "truePeakDbtp": -7.3,
+      "loudnessRangeLu": 1.8,
+      "sizeBytes": 140021,
+      "normalisation": "linear gain",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Heard through a sound-resistant window: small-room reverb (RT60 about 0.3 s, 30% wet), 2-pole high-pass 300 Hz, 2-pole low-pass 2.5 kHz, stereo narrowed to 40% side. Circularly processed so it loops seamlessly.",
+      "loopCheck": {
+        "rmsFirst50msDb": -19.05,
+        "rmsLast50msDb": -37.77,
+        "wrapStep": 0.00985,
+        "fileStepP99": 0.01495,
+        "samples": 436454,
+        "seamless": true
+      }
+    },
+    {
+      "file": "rooftop-our-youth-never-dies-taku.ogg",
+      "output": "assets/audio/music/rooftop-our-youth-never-dies-taku.ogg",
+      "title": "Our Youth Never Dies (Taku)",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU-Rooftop -Our Youth Never Dies- Taku.mp3",
+      "use": "rooftop",
+      "suggestedLocations": [
+        "rooftop"
+      ],
+      "loop": false,
+      "durationSeconds": 154.6,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.1,
+      "truePeakDbtp": -3.6,
+      "loudnessRangeLu": 4.7,
+      "sizeBytes": 2697579,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Clean version; rooftop-behind-wall.ogg is the same take, sample-aligned, for the stairwell."
+    },
+    {
+      "file": "rooftop-behind-wall.ogg",
+      "output": "assets/audio/music/rooftop-behind-wall.ogg",
+      "title": "Our Youth Never Dies (behind the stairwell wall)",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU-Rooftop -Our Youth Never Dies- Taku.mp3",
+      "use": "stairwell",
+      "suggestedLocations": [
+        "rooftop"
+      ],
+      "loop": false,
+      "durationSeconds": 154.6,
+      "sampleRate": 48000,
+      "lufsIntegrated": -26.1,
+      "truePeakDbtp": -10.7,
+      "loudnessRangeLu": 5.4,
+      "sizeBytes": 2165786,
+      "normalisation": "linear gain",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Same filter chain as studio-window-super-pop. Full song, same length and sample-aligned with rooftop-our-youth-never-dies-taku.ogg so the two can be crossfaded at the same position."
+    },
+    {
+      "file": "port-airport-ambience-loop.ogg",
+      "output": "assets/audio/music/port-airport-ambience-loop.ogg",
+      "title": "Airport ambience (Port Authority loop)",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\FCMU Sound Effects\\Airport Sounds - One Hour!!! The Most Complete Airport Ambience!.mp3",
+      "use": "port-ambience",
+      "suggestedLocations": [
+        "usb-port"
+      ],
+      "loop": true,
+      "durationSeconds": 180.0,
+      "sampleRate": 44100,
+      "lufsIntegrated": -30.1,
+      "truePeakDbtp": -9.5,
+      "loudnessRangeLu": 3.7,
+      "sizeBytes": 2808104,
+      "normalisation": "linear gain",
+      "licence": "UNKNOWN - open question, see SOURCES.md",
+      "notes": "Cut from 323 s to 500 s of the one-hour recording (busy, even section chosen by short-term loudness: mean -20.1 LUFS S, std 1.3 LU), plus an equal-power 3 s crossfade of 500-503 s into 320-323 s so the end blends into the start.",
+      "loopCheck": {
+        "rmsFirst50msDb": -32.89,
+        "rmsLast50msDb": -32.32,
+        "wrapStep": 0.00286,
+        "fileStepP99": 0.01212,
+        "samples": 7938000,
+        "seamless": true
+      },
+      "sourceWindowSeconds": [
+        320.0,
+        503.0
+      ]
+    },
+    {
+      "file": "studio-desk-gotta-get-high.ogg",
+      "output": "assets/audio/music/studio-desk-gotta-get-high.ogg",
+      "title": "Gotta Get High",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\Savage Cat Studios Songs\\Gotta get high.wav",
+      "use": "studio-listening-desk",
+      "suggestedLocations": [
+        "studio-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 131.8,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.07,
+      "truePeakDbtp": -1.45,
+      "loudnessRangeLu": 7.5,
+      "sizeBytes": 2278218,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Listening desk song (Skye, 2026-11-20)."
+    },
+    {
+      "file": "studio-desk-like-father-like-son.ogg",
+      "output": "assets/audio/music/studio-desk-like-father-like-son.ogg",
+      "title": "Like Father Like Son",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\Savage Cat Studios Songs\\Like Father Like Son.wav",
+      "use": "studio-listening-desk",
+      "suggestedLocations": [
+        "studio-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 246.76,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.2,
+      "truePeakDbtp": -6.36,
+      "loudnessRangeLu": 10.0,
+      "sizeBytes": 5002150,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Listening desk song (Skye, 2026-11-20)."
+    },
+    {
+      "file": "studio-desk-port-omento-triplicate-remix.ogg",
+      "output": "assets/audio/music/studio-desk-port-omento-triplicate-remix.ogg",
+      "title": "Port oMento (Triplicate ReMix)",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\Savage Cat Studios Songs\\Port oMento (Triplicate ReMix).mp3",
+      "use": "studio-listening-desk",
+      "suggestedLocations": [
+        "studio-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 274.34,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.09,
+      "truePeakDbtp": -4.93,
+      "loudnessRangeLu": 3.7,
+      "sizeBytes": 4349450,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned with Black Elvis and The Sicks), supplied by Skye for the listening desk",
+      "notes": "Listening desk song (Skye, 2026-11-20)."
+    },
+    {
+      "file": "studio-desk-tomorrow-never-forgets.ogg",
+      "output": "assets/audio/music/studio-desk-tomorrow-never-forgets.ogg",
+      "title": "Tomorrow Never Forgets",
+      "source": "C:\\Users\\ChaosDesigned\\Desktop\\FCMU - ChaosDesigned Songs\\Savage Cat Studios Songs\\Tomorrow Never Forgets.wav",
+      "use": "studio-listening-desk",
+      "suggestedLocations": [
+        "studio-interior"
+      ],
+      "loop": false,
+      "durationSeconds": 201.83,
+      "sampleRate": 48000,
+      "lufsIntegrated": -16.08,
+      "truePeakDbtp": -4.66,
+      "loudnessRangeLu": 14.2,
+      "sizeBytes": 4072187,
+      "normalisation": "linear",
+      "licence": "Skye's own music (ChaosDesigned), used with permission",
+      "notes": "Listening desk song (Skye, 2026-11-20)."
+    }
+  ]
+}

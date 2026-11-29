@@ -1,0 +1,446 @@
+{
+  "name": "Rooftop",
+  "castScale": 1,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Not scaled: the only agent here is Skye's own seated model, placed on the measured sofa cushion (glTF 70.35, 56.54, -3.24) for the reunion; her height (1.563) is fitted to that sofa.",
+  "subtitle": "Frequency Tower listening roof",
+  "mapName": "Rooftop",
+  "mapPin": {
+    "x": 50,
+    "y": 12,
+    "label": "right"
+  },
+  "unlockWhen": {
+    "flag": "board:solved"
+  },
+  "models": [
+    {
+      "url": "assets/city/rooftop.glb"
+    },
+    {
+      "url": "assets/city/band-tower.glb"
+    },
+    {
+      "url": "assets/city/band-tower-door.glb",
+      "swing": {
+        "node": "VIP_Door_Hinge",
+        "degrees": 94,
+        "when": {
+          "flag": "roof:open"
+        }
+      }
+    },
+    {
+      "url": "assets/props/listening-roof-picnic.glb",
+      "_hide": "Item 123: the knife and the sauce smear now lie on the stairwell treads (rooftop-stair-knife.glb, rooftop-stair-smear.glb). The carton and shirt stay as dressing, no longer clickable (item 122).",
+      "hide": [
+        "Sauce_smear",
+        "Rounded_butter_knife_blade",
+        "Walnut_knife_handle",
+        "Flush_rivet",
+        "Flush_rivet_1",
+        "Breadcrumb",
+        "Breadcrumb_1",
+        "Breadcrumb_2"
+      ]
+    },
+    {
+      "url": "assets/props/rooftop-stair-knife.glb",
+      "highlightFor": "knife"
+    },
+    {
+      "url": "assets/props/rooftop-stair-smear.glb",
+      "highlightFor": "stain"
+    },
+    {
+      "url": "assets/city/backdrop-port.glb",
+      "behindHorizon": true,
+      "outside": [
+        30,
+        -32,
+        82,
+        4
+      ]
+    },
+    {
+      "url": "assets/city/port-waterfront.glb",
+      "behindHorizon": true,
+      "outside": [
+        30,
+        -32,
+        82,
+        4
+      ]
+    },
+    {
+      "url": "assets/city/rooftop-lettering.glb"
+    }
+  ],
+  "env": {
+    "fogNear": 300,
+    "fogFar": 2400,
+    "exposureScale": 0.78
+  },
+  "startPosition": "stairs",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave building",
+    "_note": "Judge round 2: the stairwell had no way out but the Map. The corner button opens the map; the exit sits behind the stairs view, so the button shows at every stop."
+  },
+  "_measure": "Band Tower V2 listening roof (Skye's kit, Band Tower listening roof V2). Floors measured by raycast 2026-11-20: foot of the stairs 52.71, first-flight treads rise 0.16 every 0.28 m from z -5.0, half landing 54.31, upper landing and roof deck 55.91; every stop's eye is 1.25 m over its floor. The door leaf swings 94 degrees once roof:open is set. Rails (items 121, 124): after the keypad the camera walks through the door to the couch and Skye's conversation plays by itself. Music: the stairwell hears the band through the wall; through the door the same take plays clean.",
+  "positions": [
+    {
+      "id": "stairs",
+      "label": "Foot of the stairs",
+      "camera": {
+        "position": [
+          63.77,
+          53.96,
+          -6.45
+        ],
+        "target": [
+          63.77,
+          53.7,
+          -3.5
+        ],
+        "fov": 55,
+        "portrait": {
+          "target": [
+            63.77,
+            52.9,
+            -3.5
+          ],
+          "fov": 64
+        }
+      },
+      "music": "assets/audio/music/rooftop-behind-wall.ogg",
+      "links": [
+        {
+          "to": "landing",
+          "label": "Up the stairs",
+          "dir": "forward"
+        },
+        {
+          "to": "knife-step",
+          "label": "Knife on the step",
+          "dir": "forward",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "knife-step",
+      "label": "Knife on the step",
+      "_note": "2026-11-21 judge round 5: from the foot of the stairs the 23 cm knife on the sixth tread read as a stick. This close look frames it from a step below.",
+      "camera": {
+        "position": [
+          63.75,
+          54.12,
+          -4.9
+        ],
+        "target": [
+          63.6,
+          53.36,
+          -4.0
+        ],
+        "fov": 45,
+        "portrait": {
+          "target": [
+            63.6,
+            53.36,
+            -4.0
+          ],
+          "fov": 60
+        }
+      },
+      "music": "assets/audio/music/rooftop-behind-wall.ogg",
+      "links": [
+        {
+          "to": "stairs",
+          "label": "Foot of the stairs",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "label": "Roof door",
+      "camera": {
+        "position": [
+          63.6,
+          57.16,
+          -5.55
+        ],
+        "target": [
+          65.9,
+          57.05,
+          -4.8
+        ],
+        "_target": "Judge round 6: the keypad (the subject) sat right of centre with the door frame filling the left half; the aim now turns 0.2 m toward it so it sits at the centre (phone aim shifted the same way).",
+        "fov": 55,
+        "portrait": {
+          "target": [
+            65.95,
+            57.1,
+            -4.55
+          ],
+          "fov": 66
+        }
+      },
+      "music": "assets/audio/music/rooftop-behind-wall.ogg",
+      "links": [
+        {
+          "to": "stairs",
+          "label": "Foot of the stairs",
+          "dir": "back"
+        },
+        {
+          "to": "lounge",
+          "label": "Through the door",
+          "dir": "forward",
+          "when": {
+            "flag": "roof:open"
+          }
+        }
+      ],
+      "onArrive": [
+        {
+          "do": "if",
+          "when": {
+            "not": {
+              "flag": "roof:climbed"
+            }
+          },
+          "then": [
+            {
+              "do": "setFlag",
+              "flag": "roof:climbed"
+            },
+            {
+              "do": "cinematic",
+              "id": "rooftop_stairs"
+            },
+            {
+              "do": "moveTo",
+              "position": "landing"
+            }
+          ]
+        }
+      ],
+      "_onArrive": "Item 118: the first climb plays the rooftop_stairs cinematic. It starts on the foot-of-the-stairs view and ends on this one, so the cut before it is never seen. 2026-11-21 (fix 7d): pressing Skip left the camera frozen mid-stairs looking at the ceiling; the moveTo puts the landing view back after the cinematic, played or skipped."
+    },
+    {
+      "id": "lounge",
+      "label": "Rooftop couch",
+      "camera": {
+        "position": [
+          69.35,
+          57.16,
+          -6.37
+        ],
+        "target": [
+          70.35,
+          56.9,
+          -3.62
+        ],
+        "fov": 53,
+        "yawRange": 52,
+        "portrait": {
+          "target": [
+            70.35,
+            57.16,
+            -3.62
+          ],
+          "fov": 54
+        }
+      },
+      "music": "assets/audio/music/rooftop-our-youth-never-dies-taku.ogg",
+      "links": [
+        {
+          "to": "landing",
+          "label": "Roof door",
+          "dir": "back",
+          "when": {
+            "flag": "case:complete"
+          },
+          "_note": "Judge round 4 (rails, Skye item 121): no way back through the door while the reunion plays; it returns once the case is closed (Keep exploring)."
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        63.77,
+        53.3,
+        -7.6
+      ],
+      "positions": [
+        "stairs"
+      ],
+      "action": {
+        "do": "openMap"
+      }
+    },
+    {
+      "id": "keypad",
+      "kind": "inspect",
+      "label": "Roof door keypad",
+      "_when": "Once the door is open the keypad has nothing more to do; clicking it again would replay the rails.",
+      "when": {
+        "not": {
+          "flag": "roof:open"
+        }
+      },
+      "at": [
+        65.87,
+        57.27,
+        -4.69
+      ],
+      "positions": [
+        "landing"
+      ],
+      "doneWhen": {
+        "flag": "roof:open"
+      },
+      "action": [
+        {
+          "do": "narrate",
+          "line": "roof_locked"
+        },
+        {
+          "do": "keypad",
+          "title": "Roof door",
+          "text": "Four digits. Each of the four clues that led you here had a number on it. Read them in order.",
+          "codeKey": "roofCode",
+          "flag": "roof:open",
+          "then": [
+            {
+              "do": "narrate",
+              "line": "roof_open",
+              "auto": true
+            },
+            {
+              "do": "moveTo",
+              "position": "lounge"
+            },
+            {
+              "do": "dialogue",
+              "tree": "skye_finale",
+              "npc": "skye"
+            }
+          ],
+          "wrongText": "Not that one. Open your case file: the four essential clues each carry a number, first to fourth.",
+          "_then": "Items 121, 124: on rails from here. The door swings, the camera walks through it to the couch, and the conversation advances by itself.",
+          "_text": "[CANDIDATE] Skye 2026-11-20: the code is the four clue digits in order (replaces the 1987 dedication year)."
+        }
+      ],
+      "_at8": "Fix round 8 (judge 8d nit): the magnifier sat on the 2 and 3 keys; it now sits on the blank status window above the keys (measured 65.864..65.88, 57.244..57.296)."
+    },
+    {
+      "id": "stain",
+      "kind": "inspect",
+      "label": "Red stain",
+      "at": [
+        63.95,
+        53.035,
+        -4.585
+      ],
+      "positions": [
+        "stairs"
+      ],
+      "action": [
+        {
+          "do": "narrate",
+          "line": "rooftop_stain"
+        },
+        {
+          "do": "inspect",
+          "evidence": "roof_stain"
+        }
+      ],
+      "doneWhen": {
+        "evidence": "roof_stain"
+      }
+    },
+    {
+      "id": "knife",
+      "kind": "inspect",
+      "label": "Knife",
+      "at": [
+        63.6,
+        53.36,
+        -4
+      ],
+      "positions": [
+        "stairs",
+        "knife-step"
+      ],
+      "action": [
+        {
+          "do": "narrate",
+          "line": "rooftop_knife"
+        },
+        {
+          "do": "inspect",
+          "evidence": "roof_knife"
+        }
+      ],
+      "doneWhen": {
+        "evidence": "roof_knife"
+      }
+    }
+  ],
+  "screens": [
+    {
+      "id": "stair-dedication",
+      "style": "brass",
+      "at": [
+        65.924,
+        57.12,
+        -3.95
+      ],
+      "yaw": -90,
+      "size": [
+        0.5,
+        0.27
+      ],
+      "title": "FREQUENCY TOWER",
+      "inscription": "Built to carry the signal."
+    }
+  ],
+  "onFirstEnter": {
+    "do": "narrate",
+    "line": "rooftop_arrive"
+  },
+  "lights": "assets/city/band-tower.lights.json",
+  "lampScale": 0.45,
+  "outlines": "assets/outlines/rooftop.glb",
+  "npcs": [
+    {
+      "id": "skye",
+      "character": "skye",
+      "at": [
+        70.315,
+        56.185,
+        -3.564
+      ],
+      "facing": 180,
+      "seated": true,
+      "dialogue": "skye_finale",
+      "positions": [
+        "lounge"
+      ],
+      "when": {
+        "flag": "roof:open"
+      },
+      "talkMarkerHeight": 1.03,
+      "_talkMarkerHeight": "Judge round 6: at 1.12 the talk icon floated on the pendant lamp, about 65 px above her hair; 1.03 sits it just above her head."
+    }
+  ],
+  "maxWalkLength": 7,
+  "_maxWalkLength": "The rails walk from the roof door to the couch is 5.9 m. The stair route (12.4 m) stays a cut: going up, the rooftop_stairs cinematic covers it."
+}

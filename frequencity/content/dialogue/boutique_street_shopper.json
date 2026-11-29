@@ -1,0 +1,37 @@
+{
+  "_note": "Pre-round-9 (fix 9A): the shopper beside the left window print. Both lines moved out of the boutique greetings pool (flavour only, no clues).",
+  "start": "a",
+  "entries": [
+    {
+      "when": {
+        "seen": "boutique_street_shopper#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "boutique_street_shopper",
+      "text": "I come past just to see which print they put up.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "again": {
+      "speaker": "boutique_street_shopper",
+      "text": "The window changes faster than my wardrobe.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

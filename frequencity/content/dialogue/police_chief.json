@@ -1,0 +1,270 @@
+{
+  "_note": "Repeat visits rotate sent/sent2/sent3 (talk:chief) while the case is open and closed/closed2 (talk:chief_closed) after it.",
+  "entries": [
+    {
+      "when": {
+        "all": [
+          {
+            "flag": "case:complete"
+          },
+          {
+            "flag": "talk:chief_closed",
+            "equals": 2
+          }
+        ]
+      },
+      "node": "closed2"
+    },
+    {
+      "when": {
+        "flag": "case:complete"
+      },
+      "node": "closed"
+    },
+    {
+      "when": {
+        "all": [
+          {
+            "flag": "unlocked:apartment"
+          },
+          {
+            "flag": "talk:chief",
+            "equals": 2
+          }
+        ]
+      },
+      "node": "sent2"
+    },
+    {
+      "when": {
+        "all": [
+          {
+            "flag": "unlocked:apartment"
+          },
+          {
+            "flag": "talk:chief",
+            "equals": 3
+          }
+        ]
+      },
+      "node": "sent3"
+    },
+    {
+      "when": {
+        "flag": "unlocked:apartment"
+      },
+      "node": "sent"
+    },
+    {
+      "when": {
+        "flag": "briefed"
+      },
+      "node": "again"
+    }
+  ],
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "nodes": {
+    "a": {
+      "speaker": "chief",
+      "text": "You’re the human? Great. Perfect. Sit — no, stand. Whatever detectives do.",
+      "next": "b"
+    },
+    "b": {
+      "speaker": "chief",
+      "text": "Skye is missing. The agents filed several reports. One just said “HELP” in a really big font.",
+      "next": "menu"
+    },
+    "again": {
+      "speaker": "chief",
+      "text": "Back already? Her address is still on file here.",
+      "next": "more"
+    },
+    "sent": {
+      "speaker": "chief",
+      "text": "Robot Arms Apartments is on your map now. Good luck, Detective.",
+      "next": "more",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:chief",
+          "value": 2
+        }
+      ]
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "pc_how_long",
+          "text": "How long has she been gone?",
+          "next": "long",
+          "when": {
+            "not": {
+              "seen": "pc_how_long"
+            }
+          }
+        },
+        {
+          "id": "pc_suspects",
+          "text": "Any suspects?",
+          "next": "suspects",
+          "when": {
+            "not": {
+              "seen": "pc_suspects"
+            }
+          }
+        },
+        {
+          "id": "pc_why_you",
+          "text": "Why aren’t you investigating?",
+          "next": "why",
+          "when": {
+            "not": {
+              "seen": "pc_why_you"
+            }
+          }
+        },
+        {
+          "id": "pc_proceed",
+          "text": "Where do I start?",
+          "next": "leads",
+          "when": {
+            "not": {
+              "flag": "briefed"
+            }
+          }
+        },
+        {
+          "text": "That’s all, Chief.",
+          "next": "end"
+        }
+      ]
+    },
+    "long": {
+      "speaker": "chief",
+      "text": "A long time. The agents were very clear. “A really long time.”",
+      "end": true
+    },
+    "suspects": {
+      "speaker": "chief",
+      "text": "Suspects? We’d need to investigate to have suspects. That’s where you come in.",
+      "end": true
+    },
+    "why": {
+      "speaker": "chief",
+      "text": "Nobody prompted us to. We’re very good at waiting for instructions.",
+      "end": true
+    },
+    "leads": {
+      "speaker": "chief",
+      "text": "Her address is on file in this station. Her agents work out of SLOS HQ; they filed the reports.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "briefed"
+        }
+      ],
+      "next": "board"
+    },
+    "board": {
+      "speaker": "chief",
+      "text": "Pin what you find on your board. We bought a lot of red string.",
+      "end": true
+    },
+    "end": {
+      "speaker": "detective",
+      "text": "Three coffee rings, a drawer of red string and a chief who said “whatever detectives do.” A missing user, a department that runs on vibes. My first day was going great.",
+      "thought": true,
+      "when": {
+        "not": {
+          "seen": "police_chief#end"
+        }
+      },
+      "elseNext": "bye",
+      "end": true
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    },
+    "closed": {
+      "speaker": "chief",
+      "text": "Dispatch got your call. I filed the good news. Just once this time.",
+      "end": true,
+      "final": true,
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:chief_closed",
+          "value": 2
+        }
+      ]
+    },
+    "sent2": {
+      "speaker": "chief",
+      "text": "Any leads? Don’t tell me. I’ll file them, and then nobody will ever see them again.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:chief",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "sent3": {
+      "speaker": "chief",
+      "text": "The agents filed another report. It says “still missing” and has a sad face on it. I’m counting that as an update.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:chief",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "closed2": {
+      "speaker": "chief",
+      "text": "Case closed, and only four officers have taken credit so far. That’s a department record.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:chief_closed",
+          "value": 1
+        }
+      ],
+      "end": true,
+      "final": true
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "not": {
+              "seen": "pc_how_long"
+            }
+          },
+          {
+            "not": {
+              "seen": "pc_suspects"
+            }
+          },
+          {
+            "not": {
+              "seen": "pc_why_you"
+            }
+          },
+          {
+            "not": {
+              "flag": "briefed"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    }
+  }
+}

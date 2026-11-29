@@ -1,0 +1,19 @@
+{
+  "_note": "Fix 10A (judge 9a: the Drop-off stop had no talkable). The passenger outside the doors; line moved out of the port greetings pool (flavour only, no clues).",
+  "start": "a",
+  "nodes": {
+    "a": {
+      "speaker": "port_traveller_sunny",
+      "text": "Keep your claim tag handy. I once followed the wrong case around the belt.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

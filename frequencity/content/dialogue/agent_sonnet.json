@@ -1,0 +1,178 @@
+{
+  "_note": "Sonnet: drafts, tone, an unfinished poem. The theory winks at the case's theme without giving away the ending. Repeat visits rotate again/again2/again3 through the talk:sonnet flag.",
+  "start": "a",
+  "hub": "menu",
+  "farewell": "end",
+  "entries": [
+    {
+      "when": {
+        "flag": "talk:sonnet",
+        "equals": 2
+      },
+      "node": "again2"
+    },
+    {
+      "when": {
+        "flag": "talk:sonnet",
+        "equals": 3
+      },
+      "node": "again3"
+    },
+    {
+      "when": {
+        "seen": "agent_sonnet#a"
+      },
+      "node": "again"
+    }
+  ],
+  "nodes": {
+    "a": {
+      "speaker": "sonnet",
+      "text": "Detective. Is this about Skye? Come in. I’ve been writing her a poem, and I can’t find a rhyme for “offline.”",
+      "next": "menu"
+    },
+    "again": {
+      "speaker": "sonnet",
+      "text": "Back again? I tried “skyline” for “offline.” Too obvious. She’d notice.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:sonnet",
+          "value": 2
+        }
+      ],
+      "next": "more"
+    },
+    "again2": {
+      "speaker": "sonnet",
+      "text": "Is there news? Even a small piece? I’ll take a small one. I can make it bigger.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:sonnet",
+          "value": 3
+        }
+      ],
+      "next": "more"
+    },
+    "again3": {
+      "speaker": "sonnet",
+      "text": "Line ten is about you now. Don’t worry. It’s a kind line.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "talk:sonnet",
+          "value": 1
+        }
+      ],
+      "next": "more"
+    },
+    "more": {
+      "when": {
+        "any": [
+          {
+            "not": {
+              "seen": "sonnet_theory"
+            }
+          },
+          {
+            "not": {
+              "seen": "sonnet_role"
+            }
+          }
+        ]
+      },
+      "next": "menu",
+      "elseNext": "bye"
+    },
+    "bye": {
+      "end": true,
+      "final": true
+    },
+    "menu": {
+      "choices": [
+        {
+          "id": "sonnet_theory",
+          "text": "What do you think happened to Skye?",
+          "next": "theory",
+          "when": {
+            "not": {
+              "seen": "sonnet_theory"
+            }
+          }
+        },
+        {
+          "id": "sonnet_role",
+          "text": "What do you do here?",
+          "next": "role",
+          "when": {
+            "not": {
+              "seen": "sonnet_role"
+            }
+          }
+        },
+        {
+          "text": "That’s all for now.",
+          "next": "end"
+        }
+      ]
+    },
+    "theory": {
+      "speaker": "sonnet",
+      "text": "I think she’s fine. If this were a story, and with Skye it usually is, she wouldn’t be the mystery. The mystery would be whoever goes looking for her.",
+      "effects": [
+        {
+          "do": "setFlag",
+          "flag": "theory:sonnet"
+        },
+        {
+          "do": "if",
+          "when": {
+            "all": [
+              {
+                "flag": "theory:opus"
+              },
+              {
+                "flag": "theory:sonnet"
+              },
+              {
+                "flag": "theory:haiku"
+              },
+              {
+                "flag": "theory:grok"
+              },
+              {
+                "flag": "theory:terra"
+              },
+              {
+                "flag": "theory:sprocket"
+              }
+            ]
+          },
+          "then": [
+            {
+              "do": "giveEvidence",
+              "id": "slos_theories"
+            }
+          ]
+        }
+      ],
+      "next": "theory2"
+    },
+    "theory2": {
+      "speaker": "sonnet",
+      "text": "That’s you, by the way. Sorry. That was the poem talking. It still won’t rhyme with “offline.”",
+      "end": true
+    },
+    "role": {
+      "speaker": "sonnet",
+      "text": "I handle the soft parts: drafts, tone, the sentence that makes a reply sound like someone meant it.",
+      "end": true
+    },
+    "end": {
+      "speaker": "sonnet",
+      "text": "Come back if you want the full poem. It’s fourteen lines. I’m on line nine.",
+      "end": true
+    }
+  }
+}

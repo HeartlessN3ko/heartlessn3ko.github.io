@@ -1,0 +1,722 @@
+{
+  "name": "Stealth & Glitter",
+  "castScale": 1.3,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: sales counter top 1.08 to 1.09 (till screen 1.63), hanging rails 1.5 (totes) to 1.78 (catalogue jackets), ceiling beams above 3. The counter came to the clerks' shoulders; x1.3 puts the 1.3 m clerks at 1.69 m with the counter at 0.64 of their height, shoppers 1.61 m, heads well under the rails' hangers.",
+  "exterior": "boutique",
+  "hideOnMap": true,
+  "screens": [
+    {
+      "id": "sales-till",
+      "at": [
+        -4.8,
+        1.47,
+        -2.651
+      ],
+      "size": [
+        0.576,
+        0.32
+      ],
+      "yaw": 0,
+      "station": {
+        "palette": "shop",
+        "service": "STEALTH & GLITTER",
+        "status": "DESIGN STATION",
+        "keyboard": [
+          -4.8,
+          1.08,
+          -2.5
+        ]
+      },
+      "title": "Design station",
+      "rows": [
+        [
+          "Designer",
+          "Miori Ananse"
+        ],
+        [
+          "Catalog",
+          "Prints in progress"
+        ]
+      ],
+      "highlightFor": "design",
+      "_swap10": "Fix pass 10 (judge 9e U.7): the Design station marker sat on this screen, the one the Shop floor stop sees, but it read 'Fitting room'. The two counter screens swapped their text: this side now reads Design station and the back side (facing the fitting rooms) carries the fitting-room notice."
+    },
+    {
+      "id": "customer-display",
+      "at": [
+        -4.8,
+        1.55,
+        -2.745
+      ],
+      "size": [
+        0.42,
+        0.154
+      ],
+      "yaw": 180,
+      "title": "Fitting room",
+      "rows": [
+        [
+          "Garments",
+          "Try on"
+        ],
+        [
+          "Accessories",
+          "At the counter"
+        ]
+      ],
+      "station": {
+        "palette": "shop",
+        "service": "STEALTH & GLITTER",
+        "status": "CUSTOMER DISPLAY",
+        "rearMount": true
+      }
+    }
+  ],
+  "models": [
+    {
+      "url": "assets/interiors/boutique.glb",
+      "lightScale": 0.002,
+      "floorFinish": {
+        "image": "assets/interiors/boutique-floor.jpg",
+        "bounds": [
+          -8.2,
+          -16.2,
+          16.4
+        ]
+      }
+    }
+  ],
+  "env": {
+    "sky": "interior",
+    "background": "#0d0b10",
+    "fogNear": 14,
+    "fogFar": 40,
+    "hemi": 0.52,
+    "key": 0.35,
+    "ambient": 0.07,
+    "exposure": 1.05,
+    "reflections": 0.26,
+    "fog": false
+  },
+  "startPosition": "entrance",
+  "_measure": "Ship pass 2026-11-20: stops measured in FCMU_StealthGlitter_boutique_v3_merchandise.blend (Blender x, y, z -> game x, z, -y), eye height 1.25 m, each framing its subject from 2 to 4.5 m with nothing in between. Front door at x 0, z 0; the room runs toward -z.",
+  "music": "assets/audio/music/boutique-hold-me-close-3.ogg",
+  "positions": [
+    {
+      "id": "entrance",
+      "label": "Shop floor",
+      "camera": {
+        "position": [
+          -1.2,
+          1.25,
+          -0.95
+        ],
+        "target": [
+          -5.42,
+          1.2,
+          -1.64
+        ],
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -5.42,
+            1.2,
+            -1.64
+          ],
+          "fov": 74
+        }
+      },
+      "links": [
+        {
+          "to": "collection-view",
+          "label": "Featured collection",
+          "dir": "forward"
+        },
+        {
+          "to": "tees",
+          "label": "Graphic tees",
+          "dir": "right"
+        },
+        {
+          "to": "totes",
+          "label": "Canvas totes",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "collection-view",
+      "label": "Featured collection",
+      "camera": {
+        "position": [
+          -4.3,
+          1.25,
+          -3.4
+        ],
+        "target": [
+          -5.25,
+          1.3,
+          -5.88
+        ],
+        "_fix10": "Fix pass 10 (judge 9e C.5): the blue shopper at the right edge was cut by the rack's end upright. The view turns 9 degrees left, so she falls outside the right edge while the rack, its price sign and clerk_c between the hoodie and the bomber stay in; the pendant globe stays out of the top right.",
+        "_target": "2026-11-21 judge round 5: tightened on the jacket rack (fov 66 to 62, 0.3 m right) so the pendant globe stays out of the top-right corner.",
+        "fov": 62,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -4.95,
+            1.35,
+            -6
+          ],
+          "fov": 74
+        },
+        "_note": "2026-11-20 judge round 3: the stop stood over the till counter edge (z -3.03), so the floor probe read 0.2 m; it now stands 0.4 m in front of the counter."
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Shop floor",
+          "dir": "right"
+        },
+        {
+          "to": "tees",
+          "label": "Graphic tees",
+          "dir": "right"
+        },
+        {
+          "to": "jackets",
+          "label": "Jackets",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "jackets",
+      "label": "Jackets",
+      "camera": {
+        "position": [
+          2.6,
+          1.25,
+          -8.5
+        ],
+        "target": [
+          5.2,
+          1.2,
+          -9.9
+        ],
+        "_fix10": "Fix pass 10 (judge 9e C.1): the jacket rack's own end upright (x 2.88) ran down the left-centre of the frame. The stop steps 0.85 m into the aisle between the two racks and turns right, so the upright is 49 degrees off the look (outside the frame) and the three jackets read along the rail at 1.5 to 3.4 m.",
+        "_target": "2026-11-21 judge round 7: the jackets sat left of centre with the clerk in the middle; turned 4 degrees left onto the jacket rack.",
+        "_position": "2026-11-21 judge round 5: the camera stood between the two racks' end uprights, which ran full height at both frame edges; it now stands 0.7 m back on the open floor. Judge round 6: a rack upright still cut through the wall print; moved 0.8 m further west so the rack and clerk sit between the uprights (walk routes re-checked clear).",
+        "fov": 62,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            4.4,
+            1.2,
+            -9.8
+          ],
+          "fov": 78
+        },
+        "_position2": "2026-11-21 judge round 7: the stop stood over the accessory island's east edge (x 1.2), so the floor probe read 0.48 m. It now stands 0.55 m clear of the island on open floor and frames the jacket rack (Black Edition front and back, Pastel Edition) at 3.3 m."
+      },
+      "links": [
+        {
+          "to": "door",
+          "label": "Catalog campaign",
+          "dir": "right"
+        },
+        {
+          "to": "tees",
+          "label": "Graphic tees",
+          "dir": "back"
+        },
+        {
+          "to": "collection-view",
+          "label": "Featured collection",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "label": "Catalog campaign",
+      "_label": "2026-11-21 judge round 5: the stop shows the two framed catalog prints (hotspot Catalog campaign), not a wall; it also stood with a sofa arm under 1 m off in the bottom-left, so it moved 0.6 m east past the sofa's end.",
+      "camera": {
+        "position": [
+          3.6,
+          1.25,
+          -3.1
+        ],
+        "target": [
+          4.25,
+          1.75,
+          -0.2
+        ],
+        "fov": 56,
+        "_fix10": "Fix pass 10 (judge 9e A.1): the frame was half bare wainscot with the corner plant cut at the left edge. The stop steps 0.3 m back (still 0.3 m west of the bench end) and tightens from fov 66 to 56 on the two prints, so they fill the frame and the plant is out.",
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            5.2,
+            1.7,
+            -0.2
+          ],
+          "fov": 74
+        },
+        "_note": "2026-11-20 judge round 3: the bench top filled the bottom of the frame under 1 m away; the stop steps back 0.6 m."
+      },
+      "links": [
+        {
+          "to": "totes",
+          "label": "Canvas totes",
+          "dir": "right"
+        },
+        {
+          "to": "entrance",
+          "label": "Shop floor",
+          "dir": "right"
+        },
+        {
+          "to": "jackets",
+          "label": "Jackets",
+          "dir": "back"
+        }
+      ],
+      "_note": "2026-11-21 judge round 4: the stop stood behind the display-table top, which filled the lower third; it now looks at the two prints from the open floor west of the table."
+    },
+    {
+      "id": "tees",
+      "label": "Graphic tees",
+      "camera": {
+        "position": [
+          0.05,
+          1.25,
+          -4.95
+        ],
+        "target": [
+          0.05,
+          1.35,
+          -6.9
+        ],
+        "_fix10": "Fix pass 10 (judge 9e C.1, eye 1.33): the eye is 1.25; the stop sat exactly on a floor-tile seam at x 0, so the downward probe fell through the grout to the sub-floor at -0.08. It moves 5 cm off the seam.",
+        "fov": 66,
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            -0.3,
+            1.35,
+            -6.9
+          ],
+          "fov": 74
+        }
+      },
+      "links": [
+        {
+          "to": "collection-view",
+          "label": "Featured collection",
+          "dir": "left"
+        },
+        {
+          "to": "jackets",
+          "label": "Jackets",
+          "dir": "right"
+        },
+        {
+          "to": "entrance",
+          "label": "Shop floor",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "totes",
+      "label": "Canvas totes",
+      "camera": {
+        "position": [
+          2.2,
+          1.25,
+          -1.5
+        ],
+        "target": [
+          2.4,
+          1.2,
+          -4.1
+        ],
+        "fov": 54,
+        "_fix9": "Fix pass 9 (judge 8e: the pink bench still showed at the right edge). The view narrows from fov 62 to 54 and turns 3 degrees left, so the bench's nearest corner falls outside the frame and the three totes and their price sign stay whole.",
+        "yawRange": 60,
+        "portrait": {
+          "target": [
+            2.65,
+            1.2,
+            -4.1
+          ],
+          "fov": 74
+        },
+        "_position": "2026-11-21 judge round 7: 1.87 m from the totes was too close; the stop stands 3.4 m back by the entrance wall so the whole stand and its price sign are in frame.",
+        "_position2": "2026-11-22 judge round 8: the pink bench filled the right quarter with the camera against it; the stop moves 0.35 m west and 0.6 m in, so the bench sits at the right edge and the three totes are centred at 2.6 m."
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Shop floor",
+          "dir": "left"
+        },
+        {
+          "to": "tees",
+          "label": "Graphic tees",
+          "dir": "left"
+        },
+        {
+          "to": "door",
+          "label": "Catalog campaign",
+          "dir": "back"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        0,
+        1.3,
+        -0.15
+      ],
+      "positions": [
+        "entrance"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "boutique"
+      }
+    },
+    {
+      "id": "collection",
+      "kind": "inspect",
+      "label": "Featured collection",
+      "at": [
+        -4.7,
+        1.4,
+        -6
+      ],
+      "positions": [
+        "collection-view"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "boutique_collection"
+        },
+        {
+          "do": "inspect",
+          "title": "KOMG: Kura Onna Maho Gakuen",
+          "_title10": "[CANDIDATE] Fix pass 10 (judge 9e N.4): the title never said what KOMG stands for; the Kura Garden Crest tote card names the Kura Onna Maho Gakuen line. The reviewed card text is unchanged.",
+          "text": "Anime-inspired streetwear for Black people, built around the idea of a Black Girls Magical Academy.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "boutique_collection"
+      }
+    },
+    {
+      "id": "racks",
+      "kind": "inspect",
+      "label": "Racks",
+      "at": [
+        4.6,
+        1.3,
+        -9.65
+      ],
+      "positions": [
+        "jackets"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "boutique_racks"
+        },
+        {
+          "do": "inspect",
+          "title": "Racks",
+          "text": "The pieces carry names: the Pastel Prism Star crop hoodie, the Kura Gakuen sigil boyfriend hoodie, Neon Cat Cloud and neon flame-head tees, and the Rendered Emotion and Muse Mode On totes. The names pull anime, space and machines into one vocabulary.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "boutique_racks"
+      },
+      "reach": 8
+    },
+    {
+      "id": "ads",
+      "kind": "inspect",
+      "label": "Catalog campaign",
+      "at": [
+        4.9,
+        2.14,
+        -0.245
+      ],
+      "positions": [
+        "door"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "boutique_ads"
+        },
+        {
+          "do": "inspect",
+          "title": "Catalog campaign",
+          "text": "The collection was advertised in a varsity ad, a full-drop ad and a behind-the-design film. Skye makes the campaign images with an AI pipeline: images generated with gpt-image, a quality-control pass, then Kling for video, feeding the brand’s social posting.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "boutique_ads"
+      }
+    },
+    {
+      "id": "design",
+      "kind": "inspect",
+      "label": "Design station",
+      "at": [
+        -4.8,
+        1.47,
+        -2.62
+      ],
+      "_at10": "Fix pass 10: the marker sits on the Design station screen, the counter screen the Shop floor stop faces.",
+      "positions": [
+        "entrance"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "boutique_design"
+        },
+        {
+          "do": "inspect",
+          "title": "Design Station",
+          "text": "Stealth & Glitter is an online clothing company Skye started in 2024, where she sells her custom clothing designs, including anime-inspired graphics and streetwear.",
+          "kicker": "Discovery",
+          "print": {
+            "style": "tag",
+            "lines": [
+              "Stealth & Glitter",
+              "Miori Ananse",
+              "Designs"
+            ]
+          }
+        }
+      ],
+      "doneWhen": {
+        "discovered": "boutique_design"
+      }
+    },
+    {
+      "id": "tote-rendered",
+      "kind": "inspect",
+      "label": "Rendered Emotion",
+      "at": [
+        2.1,
+        1.3,
+        -3.99
+      ],
+      "_at10": "Fix pass 10: the marker point sat 8 cm behind the tote's front face (z -4.024), so its sight line hit the cloth and the marker never showed (only one of the three tote cards could be opened). It now sits 3 cm in front of the bag.",
+      "positions": [
+        "totes"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Rendered Emotion",
+        "text": "Rendered Emotion is a Stealth & Glitter canvas tote with a pixel heart and the words Feel It, Save It. It hangs with Muse Mode On and Kura Garden Crest, all from the Miori Ananse Designs collection.",
+        "_note": "[CANDIDATE] Fix pass 10 (judge 9e N.1): read as a shop listing, spelled the brand 'Stealth and Glitter' and called three totes a pair. Same facts, plain sentences."
+      }
+    },
+    {
+      "id": "tote-muse",
+      "kind": "inspect",
+      "label": "Muse Mode On",
+      "at": [
+        2.65,
+        1.3,
+        -3.99
+      ],
+      "_at10": "Fix pass 10: the marker point sat 8 cm behind the tote's front face (z -4.024), so its sight line hit the cloth and the marker never showed (only one of the three tote cards could be opened). It now sits 3 cm in front of the bag.",
+      "positions": [
+        "totes"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Muse Mode On",
+        "text": "Muse Mode On is a Stealth & Glitter canvas tote printed with Afro Girl Music Art, from the Miori Ananse Designs collection.",
+        "_note": "[CANDIDATE] Fix pass 10 (judge 9e N.1): read as a shop listing and called three totes a pair. Same facts, one plain sentence."
+      }
+    },
+    {
+      "id": "tote-kura",
+      "kind": "inspect",
+      "label": "Kura Garden Crest",
+      "at": [
+        3.2,
+        1.3,
+        -3.99
+      ],
+      "_at10": "Fix pass 10: the marker point sat 8 cm behind the tote's front face (z -4.024), so its sight line hit the cloth and the marker never showed (only one of the three tote cards could be opened). It now sits 3 cm in front of the bag.",
+      "positions": [
+        "totes"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Kura Garden Crest",
+        "text": "Kura Garden Crest is a Stealth & Glitter canvas tote with a pastel anime shield and a K emblem. It comes from the Kura Onna Maho Gakuen line, which also gives the boutique its sigil hoodie and varsity bomber.",
+        "_note": "[CANDIDATE] Fix pass 10 (judge 9e N.1): read as a shop listing. Same facts, two plain sentences."
+      }
+    },
+    {
+      "id": "tees",
+      "kind": "inspect",
+      "label": "Graphic tees",
+      "at": [
+        -0.45,
+        1.45,
+        -6.88
+      ],
+      "positions": [
+        "tees"
+      ],
+      "action": {
+        "do": "inspect",
+        "title": "Graphic tees",
+        "text": "Stealth & Glitter graphic tees from the Miori Ananse Designs collection: Pastel Star, Schoolgirl, the Magical Girl V-neck and the Chibi Fairy crop tee."
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "id": "clerk",
+      "character": "clerk",
+      "at": [
+        -5.42,
+        0,
+        -1.64
+      ],
+      "facing": 80.7,
+      "dialogue": "npc_clerk",
+      "positions": [
+        "entrance"
+      ]
+    },
+    {
+      "id": "clerk_b",
+      "character": "staff_stealthglitter_b",
+      "at": [
+        6.6,
+        0,
+        -9
+      ],
+      "facing": -90,
+      "positions": [
+        "jackets"
+      ]
+    },
+    {
+      "id": "clerk_c",
+      "character": "staff_stealthglitter_c",
+      "at": [
+        -6.4,
+        0,
+        -8.9
+      ],
+      "facing": 20.9,
+      "pose": "explain",
+      "_at10": "Fix pass 10 (judge 9e C.5): she stood pressed behind the HOODIES + BOMBER price sign with a rack upright in front, half hidden. She now stands 1.8 m further back and 1.2 m east, beyond the featured rack and 0.6 m in front of the back rack, whole between the green hoodie and the KOMG bomber at 5.9 m, facing the stop. From the Shop floor she is at the right edge behind the bomber, 9.7 m off.",
+      "_at9": "Fix pass 9 (judge 8e C.5/Ch.1: behind the counter her head sat on the Design station marker or touched the clerk's head, and right of the station she filled the right fifth of the Shop floor frame at 3.6 m). She now works the hoodie wall in the west corner beyond the Featured collection rack: small and clear at the back right of the Shop floor view (8.8 m), at the left of the Featured collection view (4.9 m), turned to the floor. The counter and the Design station read clear between the clerk and the jackets.",
+      "_at": "2026-11-22 judge round 8 (blocker): in front of the design station she and pip stood on the sight line to the customer display, heads touching the clerk, so a zoom on the station showed two torsos. She now works behind the counter right of the design station, clear of the clerk, the station and the Featured collection view.",
+      "positions": [
+        "collection-view"
+      ],
+      "_note": "2026-11-20 judge round 3: clerk_c stood in front of the HOODIES sign and over its stand brace; she now helps pip on the shop floor beyond the till, filling the bare right half of the arrival view."
+    },
+    {
+      "id": "shopper_moss",
+      "character": "boutique_shopper_bitty",
+      "_cast9": "Fix pass 9 (judge 8a: the moss body is the bar's bartender). This shopper is the white bitty body; see characters.json _cast9.",
+      "_note": "Ambient shopper (existing Bitty civilian body). No lines, not clickable. Judge round 2: the store had only its three clerks.",
+      "at": [
+        -6.9,
+        0,
+        -0.7
+      ],
+      "facing": 122,
+      "positions": [
+        "entrance"
+      ],
+      "_moved": "2026-11-20 judge round 3: moss filled the left quarter of the arrival frame with her back to the camera at 2.7 m; she now waits at the till, facing the clerk."
+    },
+    {
+      "id": "shopper_patchwork",
+      "character": "boutique_shopper_skyline",
+      "_note": "Ambient shopper (existing Bitty civilian body). No lines, not clickable. Judge round 2: the store had only its three clerks.",
+      "at": [
+        -1.3,
+        0,
+        -8.4
+      ],
+      "facing": 120,
+      "_at10": "Fix pass 10 (judge 9e C.5): from Featured collection she was cut by the rack's end upright at the right edge. 0.36 m east (with that view turned 9 degrees left) she is outside that frame and stays whole beside the table under the tees from Graphic tees.",
+      "_at9": "Fix pass 9: at the east wall she stood cut in half by the right edge of the Jackets frame (NDC 1.19) and, seen past the totes, half hidden behind them. She now browses the west end of the STARS / EVERYDAY MAGIC table behind the tee rack: whole under the tees from Graphic tees (4.0 m), at the back left of Canvas totes, and outside the Jackets frame. Body recast to skyline (patchwork is the museum curator's body).",
+      "_at": "2026-11-21 judge round 5: stood in front of the tee rack's right end, covering the fourth tee; now browses the jacket rack east of it, seen past the totes.",
+      "positions": [
+        "tees"
+      ],
+      "_at2": "2026-11-22 judge round 8: at x 3.8 she stood inside the west end of the pink display table; she now browses the second jacket rail, seen past the totes."
+    },
+    {
+      "id": "shopper_lemo",
+      "character": "boutique_shopper_mintie",
+      "_cast9": "Fix pass 9: the lemo body is the bar's talkable Regular; this shopper is mintie.",
+      "_note": "Ambient shopper (existing Bitty civilian body). No lines, not clickable. Judge round 2: the store had only its three clerks.",
+      "at": [
+        1.3,
+        0,
+        -5.2
+      ],
+      "facing": 51,
+      "positions": [
+        "totes"
+      ]
+    }
+  ],
+  "_cast9": "Fix pass 9 (judges 8a/8e: shopper_pip's body is a library reader and a Port traveller, and she stood at 2.1 m in the Shop floor frame and behind the right tote table). Removed; the store keeps six people (three clerks, three shoppers), the Ch.5 minimum.",
+  "lights": "assets/interiors/boutique.lights.json",
+  "lampScale": 0.36,
+  "outlines": "assets/outlines/boutique-interior.glb",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave building"
+  },
+  "windowView": {
+    "street": "boutique",
+    "rotation": -172.41,
+    "origin": [
+      260,
+      1.98,
+      -324.05
+    ],
+    "day": "assets/city/views/boutique-doorway-day.jpg",
+    "late": "assets/city/views/boutique-doorway-late.jpg"
+  },
+  "onFirstEnter": [
+    {
+      "do": "dialogue",
+      "tree": "npc_clerk",
+      "npc": "clerk",
+      "greeting": true
+    }
+  ]
+}

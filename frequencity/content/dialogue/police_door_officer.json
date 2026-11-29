@@ -1,0 +1,19 @@
+{
+  "_note": "Fix 10A (judge 9a: the door officer at the Front doors looked talkable but was not). Line moved out of the police street greetings pool, which is now empty (flavour only, no clues).",
+  "start": "a",
+  "nodes": {
+    "a": {
+      "speaker": "staff_policeofficer_c",
+      "text": "We weren't programmed with very many dialogue options. That was one of them.",
+      "choices": [
+        {
+          "text": "See you around.",
+          "next": "bye"
+        }
+      ]
+    },
+    "bye": {
+      "end": true
+    }
+  }
+}

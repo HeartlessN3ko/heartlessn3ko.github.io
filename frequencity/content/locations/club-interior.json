@@ -1,0 +1,634 @@
+{
+  "name": "The Suno Club",
+  "castScale": 1.2,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: DJ booth top 0.62, crescent bar top 1.11 over the bartender's 0.46 service deck (0.65 above her feet), bar stool seat 0.71, lounge cushions 0.51 to 0.52, cafe table 0.6, stage deck 0.48 with the drum riser 0.8 and the band instruments fitted to the 1.45 m cast. x1.2: the DJ (1.56 m) types on the booth, the bartender (1.63 m) has the counter at 0.4 of her height, and the band (1.74 m) still plays the fitted instruments; a larger scale overfills the stage.",
+  "exterior": "club",
+  "hideOnMap": true,
+  "env": {
+    "sky": "interior",
+    "background": "#0c0a12",
+    "fogNear": 14,
+    "fogFar": 40,
+    "hemi": 0.53,
+    "key": 0.7,
+    "ambient": 0.17,
+    "exposure": 1.1
+  },
+  "startPosition": "entrance",
+  "music": "assets/audio/music/club-something-fun.ogg",
+  "positions": [
+    {
+      "id": "entrance",
+      "label": "Doorway",
+      "camera": {
+        "position": [
+          0.6,
+          1.28,
+          5.8
+        ],
+        "target": [
+          1.7,
+          1.1,
+          -1.8
+        ],
+        "fov": 62,
+        "yawRange": 55,
+        "portrait": {
+          "target": [
+            1.7,
+            1.1,
+            -1.8
+          ],
+          "fov": 72
+        },
+        "_eye8": "Fix round 8: eye 1.25 above the 0.03 floor (audit read 1.27)."
+      },
+      "maxLinks": 3,
+      "links": [
+        {
+          "to": "dj",
+          "label": "DJ booth",
+          "dir": "forward"
+        },
+        {
+          "to": "bar",
+          "label": "Bar",
+          "dir": "left"
+        },
+        {
+          "to": "lounge",
+          "label": "Lounge bays",
+          "dir": "right"
+        }
+      ],
+      "_links": "2026-11-21 judge round 4: every stop offered all four others; each now offers three, always including the Doorway, and every walking route is still used."
+    },
+    {
+      "id": "dj",
+      "label": "DJ booth",
+      "camera": {
+        "position": [
+          -0.3,
+          1.28,
+          0.9
+        ],
+        "target": [
+          2.1,
+          1,
+          -1.35
+        ],
+        "fov": 58,
+        "yawRange": 55,
+        "portrait": {
+          "target": [
+            2.1,
+            0.35,
+            -1.35
+          ],
+          "fov": 68,
+          "_note": "Fix round 8: tilted down so the DJ and his decks sit above the phone caption box."
+        },
+        "_note": "2026-11-20 judge round 3: foreground crowded by dancers within about 1 m and a bitty cut off at the left edge; the stop steps onto the aisle 3.1 m from the DJ.",
+        "_fix8": "Fix round 8: moved from (1.2, 1.6) to (-0.3, 0.9), 3.3 m from the DJ, so the Bandstand stop can stand right of centre without two stops on one spot facing the same way."
+      },
+      "onArrive": [
+        {
+          "do": "dialogue",
+          "tree": "npc_dj",
+          "npc": "dj",
+          "greeting": true,
+          "when": {
+            "not": {
+              "flag": "club:dj_greeted"
+            }
+          }
+        },
+        {
+          "do": "setFlag",
+          "flag": "club:dj_greeted"
+        }
+      ],
+      "_onArrive": "2026-11-21 judge round 7: the DJ's hello played at the Doorway with him 9 m away and out of that stop's speakers; it now plays the first time the player reaches the DJ booth, 3.1 m from him.",
+      "maxLinks": 3,
+      "links": [
+        {
+          "to": "stage",
+          "label": "Bandstand",
+          "dir": "forward"
+        },
+        {
+          "to": "bar",
+          "label": "Bar",
+          "dir": "left"
+        },
+        {
+          "to": "entrance",
+          "label": "Doorway",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "label": "Bandstand",
+      "camera": {
+        "position": [
+          0.3,
+          1.28,
+          -0.5
+        ],
+        "target": [
+          1.3,
+          1.45,
+          -5.4
+        ],
+        "_note": "2026-11-21 judge round 6: the DJ and his booth filled the bottom-right quarter and the stop repeated the DJ booth view. It steps 0.8 m nearer the bandstand, left of the booth, and turns onto the band so the DJ falls outside the desktop frame (whole band centred, both guitarists inside the frame). A further 4 degree turn left keeps a sliver of the DJ off the right edge.",
+        "fov": 56,
+        "yawRange": 55,
+        "portrait": {
+          "target": [
+            1.74,
+            1.05,
+            -5.29
+          ],
+          "fov": 94
+        },
+        "_portrait_note": "2026-11-20 judge round 3: phone frame held only the singer and the drummer; it now takes the whole band, aimed low so the nav row sits over the dance floor. Judge round 6: on phone both guitarists were cut by the frame edges; the phone view stands 1.8 m further back on the floor (all six players in frame, the DJ at the right edge).",
+        "_fix8": "Fix round 8 (judge 8d): from (-0.2, -0.2) Fable stood 2.8 m off and hid Luna and the drum kit, and the band marker sat behind her. Seen from the left of the floor the DJ hides Astra (they line up radially), so the stop stands right of centre (1.9, 1.8), where the DJ comes between Fable and Luna and every player stands clear: Sol, K3, K2, Fable, Luna on the riser, Astra. The DJ booth stop moved to (-0.3, 0.9) so the two stops are 2.4 m apart. Phone: tilted down so the band sits above the caption box.",
+        "_fix10": "Fix pass 10 (judge 9d): from (1.9, 1.8) the DJ and his booth stood dead centre between the lens and the band. The booth (club-dj-booth.glb, one merged mesh with the bartender's deck) cannot move, so the stop steps down front-left of the booth, 1.2 m from its west end: all six players stand clear (Sol, K3, K2, Fable, Luna on the riser right of Fable, Astra) and the DJ falls just outside the right edge of the desktop frame. From further left Fable hides Luna; from further right the DJ hides Astra. Phone: aimed at Fable, K2 and Luna; the two guitarists sit outside the phone frame rather than half in it."
+      },
+      "maxLinks": 3,
+      "links": [
+        {
+          "to": "bar",
+          "label": "Bar",
+          "dir": "left"
+        },
+        {
+          "to": "lounge",
+          "label": "Lounge bays",
+          "dir": "right"
+        },
+        {
+          "to": "entrance",
+          "label": "Doorway",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "label": "Bar",
+      "_label": "2026-11-21 judge round 5: the stop was named for the drinks card, not for what you see (U.7); it is the bar and its bartender.",
+      "camera": {
+        "position": [
+          -1.5,
+          1.28,
+          2.6
+        ],
+        "target": [
+          -4.38,
+          1.9,
+          0.8
+        ],
+        "fov": 46,
+        "yawRange": 55,
+        "portrait": {
+          "target": [
+            -4.2,
+            1.2,
+            0.85
+          ],
+          "fov": 70
+        },
+        "_note": "2026-11-21 judge round 5: from (-0.6, 1.6) the bartender read small and boxed in by a stool and a standing bitty. The stop steps up to the crescent, 3.1 m from the bartender, between two stools; the drinker who filled the right edge moved to the dance floor.",
+        "_fix8": "Fix round 8 (judge 8d: bottom half of the frame was balusters and rope light, a chair back in the corner): aimed up at the bartender and the SC Reserve taps with a slightly tighter lens, so the counter front is a thin band at the bottom.",
+        "_fix10": "Fix pass 10 (judge 9d): the drinker seated on the stool at (-2.62, -1.09) was cut in half by the right edge. The aim turns 5 degrees onto the now-talkable bartender, who stands centred, and the drinker falls outside the frame; the Sideband Reserve shelf stays in the left third."
+      },
+      "maxLinks": 3,
+      "links": [
+        {
+          "to": "stage",
+          "label": "Bandstand",
+          "dir": "right"
+        },
+        {
+          "to": "lounge",
+          "label": "Lounge bays",
+          "dir": "back"
+        },
+        {
+          "to": "entrance",
+          "label": "Doorway",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "lounge",
+      "label": "Lounge bays",
+      "camera": {
+        "position": [
+          2.9,
+          1.28,
+          2.6
+        ],
+        "target": [
+          6.76,
+          0.85,
+          1.56
+        ],
+        "_target": "2026-11-21 judge round 5: turned 12 degrees toward the entrance so the seated guest at z 4.2 is inside the frame instead of cut by its right edge.",
+        "fov": 58,
+        "yawRange": 55,
+        "portrait": {
+          "target": [
+            6.6,
+            0.8,
+            0.55
+          ],
+          "fov": 86
+        },
+        "_note": "2026-11-20 judge round 3: patron_a stood 2.4 m away against the arch trim; the stop steps back to 3.35 m.",
+        "_eye8": "Fix round 8: eye 1.25 above the 0.03 floor (audit read 1.22).",
+        "_portrait10": "Fix pass 10 (judge 9d nit): phone showed two of the guests with the left one cut; the phone view turns and widens so the standing regular, the booth regular and the seated guest at z -0.8 stand whole."
+      },
+      "maxLinks": 3,
+      "links": [
+        {
+          "to": "stage",
+          "label": "Bandstand",
+          "dir": "left"
+        },
+        {
+          "to": "dj",
+          "label": "DJ booth",
+          "dir": "left"
+        },
+        {
+          "to": "entrance",
+          "label": "Doorway",
+          "dir": "back"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        0,
+        1.3,
+        7.2
+      ],
+      "positions": [
+        "entrance"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "club",
+        "position": "street"
+      }
+    },
+    {
+      "id": "booth",
+      "kind": "inspect",
+      "label": "Request slip",
+      "at": [
+        1.76,
+        0.42,
+        -0.42
+      ],
+      "_at": "2026-11-21 judge round 7: on phone the marker sat on the DJ's chest; it sits on the booth's front-left corner.",
+      "positions": [
+        "dj"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "club_booth"
+        },
+        {
+          "do": "inspect",
+          "title": "A request for the band",
+          "text": "Someone has requested “Cold Hearted Machine,” one of Skye’s earliest releases. Her method is to keep an old song’s melody and give it new lyrics, which is how “Hold Me Close” became the Taku song “Never Let Go.”",
+          "kicker": "Discovery",
+          "print": {
+            "style": "request",
+            "lines": [
+              "The Suno Club · Requests",
+              "Cold Hearted Machine",
+              "ChaosDesigned"
+            ]
+          }
+        }
+      ],
+      "doneWhen": {
+        "discovered": "club_booth"
+      },
+      "_at10": "Fix pass 10 (judge 9d nit): the marker sat on the turntable and no slip was visible. The request slip is now a paper card taped to the booth's fluted front (screen request_slip) and the marker sits on it."
+    },
+    {
+      "id": "dancefloor",
+      "kind": "inspect",
+      "label": "Poster",
+      "at": [
+        -5.6,
+        3.3,
+        -6.97
+      ],
+      "_at": "2026-11-21 judge round 7: the marker sat on an empty tile and was offered below the frame at the DJ booth. It sits among the dancers (Sunny, Lavi), offered at the Doorway only.",
+      "positions": [
+        "entrance"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "club_floor"
+        },
+        {
+          "do": "inspect",
+          "title": "School House Bangers",
+          "text": "School House Bangers are Skye’s educational songs, each chorus teaching one lesson in the retro style of 1970s educational jazz-funk, with sung exchanges between two characters, Sister Girl and Chatty. They are made with Suno from her own lyrics and style prompts.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "club_floor"
+      },
+      "reach": 15,
+      "_at10": "Fix pass 10 (judge 9d): the School House Bangers card sat on a bare floor tile with nothing to explain it, and the teal wall left of the stage was bare. It now opens from a printed poster on that wall (screen shb_poster), seen whole from the Doorway 14 m off; reach widened deliberately."
+    },
+    {
+      "id": "drinks",
+      "kind": "inspect",
+      "label": "House drinks",
+      "at": [
+        -7.66,
+        1.18,
+        -0.01
+      ],
+      "positions": [
+        "bar"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "club_posters"
+        },
+        {
+          "do": "inspect",
+          "title": "House drinks",
+          "text": "House Current, Soft Reset and Sideband Reserve were designed as Art Deco robot-coolant cocktail labels for the Sideband Club, the jazz nightclub that became The Suno Club. The room changed, but the Sideband Reserve label stayed on its own shelf.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "club_posters"
+      },
+      "reach": 7.5,
+      "_reach": "2026-11-20 judge round 3: the tap tower is read across the counter from the bar stop (7 m), deliberately beyond the 5.5 m indoor reach.",
+      "_at10": "Fix pass 10 (judge 9d): the marker sat on the beer-tap tower, not on the Sideband Reserve label the card describes. It sits on that label (AOC_CLUB_ImageGen_label_|_Sideband_Reserve002, measured x -7.72..-7.68, y 1.10..1.25, z -0.08..0.06)."
+    },
+    {
+      "id": "band",
+      "kind": "inspect",
+      "label": "The house band",
+      "at": [
+        3.63,
+        1.1,
+        -4.78
+      ],
+      "positions": [
+        "stage"
+      ],
+      "action": [
+        {
+          "do": "inspect",
+          "title": "Tonight: the house band",
+          "text": "Fable sings, Astra plays guitar, Sol plays bass and Luna keeps time on the drums. K2 has the keyboard tonight, and K3 is still arguing for the left hand. Ask the DJ and they go on.",
+          "kicker": "The Suno Club",
+          "_note": "[CANDIDATE] Fix pass 9 (judge 8d Ch.6/N.1): the card said K2 and K3 share one keyboard, but only K2 plays it; K3 stands at its left end arguing. Reworded to what the stage shows; needs Skye's approval."
+        }
+      ],
+      "reach": 7.5,
+      "_at8": "Fix round 8 (judge 8d): the marker sat behind Fable at (1.6, 1.4, -3.9) and drew none. It now sits on the front head of Luna's bass drum (measured 3.63, 1.1, -4.82), 6.8 m from the Bandstand lens, which sees it clear right of the DJ; reach widened deliberately."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "dj",
+      "character": "dj",
+      "at": [
+        2.1,
+        0,
+        -1.35
+      ],
+      "facing": 0,
+      "dialogue": "npc_dj",
+      "positions": [
+        "dj"
+      ],
+      "pose": "type",
+      "talkMarkerHeight": 1.06,
+      "_talkMarker": "2026-11-21 judge round 4: the talk bubble at the default height (+0.25 m) sat in front of the drummer's cymbal and read as nobody's; it now sits just over the DJ's head.",
+      "_note": "2026-11-20 judge round 3: stands behind the booth with his hands on the decks. Not offered at the doorway: he was 7.3 m away there.",
+      "_positions8": "Fix round 8 (judge 8d): he was talkable at the Bandstand while off-screen there. The new Bandstand lens has him centred in front of the band, 3.3 m off, so he stays talkable there (\"Ask the DJ and they go on\").",
+      "_positions10": "Fix pass 10 (judge 9d): the Bandstand lens no longer sees the DJ, so he is talked to at his booth only (the band card's \"Ask the DJ\" points there; the DJ booth is one link from the Bandstand)."
+    },
+    {
+      "id": "bartender",
+      "character": "club_bartender",
+      "at": [
+        -4.15,
+        0.46,
+        0.93
+      ],
+      "facing": 90,
+      "dialogue": "club_bartender",
+      "positions": [
+        "bar"
+      ],
+      "pose": "explain",
+      "_note": "Fix pass 10 (judge 9d): the DJ's farewell sends the player to the bar for a Sideband Reserve, but the bartender was a background extra who could not be talked to. She now stands where the extra stood (on the raised service deck, top 0.46) and answers with one line from the club_posters card."
+    },
+    {
+      "id": "patron_a",
+      "character": "club_patron_a",
+      "at": [
+        6.1,
+        0,
+        1.6
+      ],
+      "facing": -70,
+      "dialogue": "npc_club_patron_a",
+      "positions": [
+        "lounge"
+      ]
+    },
+    {
+      "id": "patron_b",
+      "character": "club_patron_b",
+      "at": [
+        6.85,
+        0.27,
+        0.42
+      ],
+      "facing": -90,
+      "dialogue": "npc_club_patron_b",
+      "positions": [
+        "lounge"
+      ],
+      "pose": "sit"
+    },
+    {
+      "id": "band_fable",
+      "character": "fable",
+      "at": [
+        1.18,
+        0.48,
+        -2.62
+      ],
+      "facing": -6.0,
+      "pose": "sing",
+      "_at": "2026-11-21 judge round 7: at the 1.2 cast scale the mic head touched the bottom of her face screen; she stands 8 cm back and centred on the stand, the mic head just in front of her face.",
+      "_perform": "Skye's band-kit performance (sing, Bot performance rehearsal.blend): stands where the rehearsal performer stood (tools/export_band_performance.py); was x 1.2, z -2.93, facing 8."
+    },
+    {
+      "id": "band_astra",
+      "character": "astra",
+      "at": [
+        3.935,
+        0.48,
+        -3.624
+      ],
+      "facing": -12.0,
+      "pose": "guitar",
+      "_perform": "Skye's band-kit performance (guitar, Bot performance rehearsal.blend): stands where the rehearsal performer stood (tools/export_band_performance.py); was x 3.71, z -3.57, facing -18."
+    },
+    {
+      "id": "band_sol",
+      "character": "sol",
+      "at": [
+        -1.213,
+        0.48,
+        -4.112
+      ],
+      "facing": 14.9,
+      "pose": "bass",
+      "_perform": "Skye's band-kit performance (bass, Bot performance rehearsal.blend): stands where the rehearsal performer stood (tools/export_band_performance.py); was x -1.3, z -3.96, facing 18."
+    },
+    {
+      "id": "band_luna",
+      "character": "luna",
+      "at": [
+        3.75,
+        0.8,
+        -5.5
+      ],
+      "facing": -10.0,
+      "pose": "drums",
+      "_perform": "Skye's band-kit performance (drums, Bot performance rehearsal.blend): stands where the rehearsal performer stood (tools/export_band_performance.py); was x 3.75, z -5.55, facing 0."
+    },
+    {
+      "id": "band_k2",
+      "character": "k2",
+      "at": [
+        -0.2,
+        0.48,
+        -5.55
+      ],
+      "facing": 12.0,
+      "pose": "keys",
+      "_at": "2026-11-21 judge round 7: K2 stood at the left end of the keyboard (top 1.19, x -0.6..0.34, turned 11 degrees) with his hands under it. He is centred behind the keys, square to them, at his twin's height; the keys pose lifts both hands onto the keys.",
+      "_perform": "Skye's band-kit performance (keys, Bot performance rehearsal.blend): stands where the rehearsal performer stood (tools/export_band_performance.py); was x -0.13, z -5.58, facing 11."
+    },
+    {
+      "id": "band_k3",
+      "character": "k3",
+      "at": [
+        -0.8,
+        0.48,
+        -4.85
+      ],
+      "facing": 90,
+      "pose": "explain",
+      "_note": "2026-11-20 judge round 3: K2 and K3 were idle twins at one keyboard; K3 now turns to K2 mid-argument over the left hand. 2026-11-21 judge round 7: the keyboard ran through his chest; he stands clear of its right end (x 0.34).",
+      "_fix8": "Fix round 8 (judge 8d): he stood right of the keyboard, behind Fable from the new Bandstand lens, arguing with empty hands. He now stands at the keyboard's left end (x -0.6) turned to K2, arguing for the left hand, which is what the band card says."
+    }
+  ],
+  "models": [
+    {
+      "url": "assets/interiors/club.glb",
+      "lightScale": 0.002
+    },
+    {
+      "url": "assets/interiors/club-service.glb"
+    },
+    {
+      "url": "assets/interiors/club-band.glb"
+    },
+    {
+      "url": "assets/interiors/club-dj-booth.glb",
+      "_note": "2026-11-20 judge round 3: there was no DJ booth and no bartender. Freestanding DJ booth with two turntables and a mixer on the dance-floor glass, x 1.5..2.7, z -1.05..-0.45, top 0.62; the bartender's oak deck inside the crescent bar, x -5.05..-3.95, z 0.25..1.65, top 0.22 (tools/build-club-dj-booth.py). 2026-11-21 judge round 4 (v4): booth in the club palette (oxblood lacquer, brass flutes, teal lip); the deck is a raised service deck, top 0.46, with a step at its south end."
+    }
+  ],
+  "_measure": "The Suno Club.blend, exported read-only (2026-11-20 re-export, no stand-in performers). Game coordinates: room x -8..8, z -7.1 (stage wall) .. 7.1 (entry wall), vestibule to z 9.5. Stage deck x -3.4..7.1, z -6.5..-1.5, top y 0.48; drum riser top 0.80. Dance floor glass tiles x -1.8..4.8, z -1.2..6.2, top 0.03. DJ booth (club-dj-booth.glb) x 1.5..2.7, z -1.05..-0.45, top 0.62; bartender service deck top 0.46 with a 0.23 step (v4). Crescent bar counter top 1.11 (west), back bar x -7.8. Lounge seats x 6.3..7.6, cushion top 0.51.",
+  "outlines": "assets/outlines/club-interior.glb",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave The Suno Club"
+  },
+  "concert": true,
+  "screens": [
+    {
+      "id": "request_slip",
+      "style": "marquee",
+      "title": "Request",
+      "subtitle": "Cold Hearted Machine",
+      "bg": "#efe6d2",
+      "ink": "#3a2a24",
+      "lit": true,
+      "size": [
+        0.17,
+        0.11
+      ],
+      "at": [
+        1.76,
+        0.42,
+        -0.429
+      ],
+      "yaw": 0,
+      "highlightFor": "booth",
+      "_note": "Fix pass 10: the paper request slip the booth card describes, taped across the booth's front flutes (front face measured z -0.434). Text from the card's own print lines."
+    },
+    {
+      "id": "shb_poster",
+      "style": "marquee",
+      "title": "School House Bangers",
+      "subtitle": "Sister Girl and Chatty",
+      "bg": "#e9b44c",
+      "ink": "#2b1a2e",
+      "lit": true,
+      "size": [
+        1.9,
+        1.0
+      ],
+      "at": [
+        -5.6,
+        3.3,
+        -6.965
+      ],
+      "yaw": 0,
+      "frame": {
+        "color": "#3a2418",
+        "border": 0.04,
+        "depth": 0.03
+      },
+      "highlightFor": "dancefloor",
+      "_note": "Fix pass 10: a printed poster for Skye's School House Bangers on the bare petrol wall left of the stage (wall face z -7.0); the dance-floor card now opens from it. Title and names from the card text."
+    }
+  ]
+}

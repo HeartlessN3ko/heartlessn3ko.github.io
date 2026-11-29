@@ -1,0 +1,1033 @@
+{
+  "name": "Savage Cat Productions",
+  "castScale": 1.25,
+  "_castScale": "Skye 2026-11-21: agents sized to the set. Measured: mixing desk front about 0.8, keyboard top 0.70, drum stool 0.55, lounge sofa cushion 0.596 (arms 0.82, back 1.04 to 1.11), listening desk about 0.75. x1.25: engineers 1.63 m at the console, the keyboardist (1.58 m) has the keys at 0.44 of her height, sofa guests keep their seat contact.",
+  "music": "assets/audio/music/studio-window-super-pop.ogg",
+  "exterior": "studio",
+  "hideOnMap": true,
+  "continuousInterior": true,
+  "maxWalkLength": 10.5,
+  "models": [
+    {
+      "url": "assets/interiors/studio.glb",
+      "lightScale": 0.002,
+      "floorFinish": {
+        "image": "assets/interiors/studio-floor-repair.jpg",
+        "bounds": [
+          -8.2,
+          -15.2,
+          16.4
+        ]
+      }
+    },
+    {
+      "url": "assets/interiors/studio-furniture.glb"
+    },
+    {
+      "url": "assets/interiors/studio-inspection.glb"
+    },
+    {
+      "url": "assets/interiors/studio-construction.glb"
+    },
+    {
+      "url": "assets/interiors/studio-hardware.glb"
+    },
+    {
+      "url": "assets/interiors/studio-makeover.glb",
+      "hide": [
+        "FCMU_studio_desk_center_album_name",
+        "FCMU_studio_desk_center_album_nameplate",
+        "FCMU_studio_desk_center_album_face",
+        "FCMU_studio_desk_album_1"
+      ],
+      "_fix10": "Fix 10B: FCMU_studio_desk_album_1 (the baked, smeared Adventures in Weirdness face) is hidden; screen desk-cover-art-right replaces it."
+    }
+  ],
+  "env": {
+    "sky": "interior",
+    "background": "#100c0b",
+    "fogNear": 14,
+    "fogFar": 40,
+    "hemi": 0.38,
+    "key": 0.35,
+    "ambient": 0.07,
+    "exposure": 1.05,
+    "reflections": 0.26,
+    "fog": false
+  },
+  "startPosition": "entrance",
+  "_measure": "Positions come from the gameplay cameras in ChaosDesigned Recording Studio.blend (LOC_ChaosDesignedRecordingStudio), converted to game axes (x, z, -y). Front door at x 0, z 0; the room runs toward -z.",
+  "positions": [
+    {
+      "id": "entrance",
+      "label": "Entry",
+      "maxLinks": 4,
+      "camera": {
+        "position": [
+          -4.35,
+          1.25,
+          -1.246
+        ],
+        "target": [
+          1.2,
+          0.8,
+          -4.55
+        ],
+        "fov": 58,
+        "yawRange": 85,
+        "portrait": {
+          "_note": "Judge round 2: the talkable engineer was half out of frame on phone. Centred 5 degrees right of the engineer so the console stays in view.",
+          "_note7b": "Fix round 7b (judge 7f: on phone the stop buttons covered the engineer's feet). Tipped down and wider: the engineer stands whole with his boots clear above the buttons, the console behind him.",
+          "fov": 78,
+          "target": [
+            -1.6,
+            0.55,
+            -4.03
+          ]
+        }
+      },
+      "links": [
+        {
+          "to": "patches",
+          "label": "Instrument room",
+          "dir": "left",
+          "transition": "cut"
+        },
+        {
+          "to": "console",
+          "label": "Mixing console",
+          "dir": "forward"
+        },
+        {
+          "to": "look-albums",
+          "label": "Album wall",
+          "dir": "forward"
+        },
+        {
+          "to": "lounge",
+          "label": "Studio lounge",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "console",
+      "label": "Mixing console",
+      "camera": {
+        "_note": "Judge round 2: the office chair back filled the lower centre of the frame. The stop stands 0.65 m right of the chair and 0.5 m nearer the desk, so only a sliver of the chair shows in the corner and engineer_b is fully in frame. Phone keeps its own wider framing below.",
+        "_note7b": "Fix round 7b: the engineer now sits at the console in the chair at x 0, which filled the left third of the old frame from (1.02, -2.05). The stop steps 1.1 m right so he works at the left of the frame, in profile, and the cue sheet and the Monitor returns screen sit in the centre.",
+        "_fix10": "Fix 10B (judge 9f: the seated engineer's head and torso filled the left third from 2.4 m and were cut by the edge, crowding the cue sheet). Steps 0.6 m back and right and aims a little left with a tighter lens: the engineer sits whole at the console left of centre, the cue sheet and both session screens to his right. Walk to Headphones checked clear (walk-routes console|headphones).",
+        "position": [
+          2.6,
+          1.25,
+          -1.5
+        ],
+        "target": [
+          0.615,
+          1.0,
+          -4.443
+        ],
+        "_fix10b": "Turned 5 degrees further left so the entry engineer behind the console stands whole instead of cut by the left edge.",
+        "fov": 62,
+        "yawRange": 66,
+        "portrait": {
+          "_note": "Judge round 5: on phone the cue sheet was cut to \"PETPET PA\" and the left session monitor was cropped. Phone stands 1.15 m further back, aimed between the two monitors, so the cue sheet and both monitors fit.",
+          "position": [
+            1,
+            1.25,
+            -0.9
+          ],
+          "target": [
+            0.55,
+            1,
+            -4.6
+          ],
+          "fov": 96
+        }
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Entry",
+          "dir": "left"
+        },
+        {
+          "to": "archive",
+          "label": "Listening desk",
+          "dir": "right"
+        },
+        {
+          "to": "headphones",
+          "label": "Headphones",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "label": "Listening desk",
+      "camera": {
+        "position": [
+          5.8,
+          1.25,
+          -6.22
+        ],
+        "target": [
+          7.22,
+          1.05,
+          -5.9
+        ],
+        "fov": 60,
+        "yawRange": 62,
+        "portrait": {
+          "_note": "Judge round 5: on phone the right cover (Tomorrow Never Forgets) was cut by the right edge. Centred on the middle cover with a wider lens so all three covers fit.",
+          "position": [
+            5.49,
+            1.25,
+            -6.22
+          ],
+          "target": [
+            7.2,
+            1.12,
+            -5.9
+          ],
+          "fov": 100,
+          "_fix9": "Fix 9B: at 92 the phone still cut the Gotta Get High frame at the left and Tomorrow Never Forgets at the right; 100 aimed at the centre of the three keeps all three frames whole."
+        }
+      },
+      "links": [
+        {
+          "to": "console",
+          "label": "Mixing console",
+          "dir": "right"
+        },
+        {
+          "to": "look-albums",
+          "label": "Album wall",
+          "dir": "right"
+        },
+        {
+          "to": "entrance",
+          "label": "Entry",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "look-albums",
+      "label": "Album wall",
+      "camera": {
+        "position": [
+          5.8,
+          1.25,
+          -1.27
+        ],
+        "_fix10": "Fix 10B (judge 9f nit: pitched up, the bottom third bare wainscot). Aimed a little lower with a tighter lens: the sleeve archive fills the frame.",
+        "target": [
+          7.73,
+          1.72,
+          -1.43
+        ],
+        "fov": 58,
+        "yawRange": 60,
+        "portrait": {
+          "position": [
+            5.18,
+            1.25,
+            -1.27
+          ],
+          "fov": 83,
+          "target": [
+            7.73,
+            1.737,
+            -1.27
+          ]
+        }
+      },
+      "links": [
+        {
+          "to": "archive",
+          "label": "Listening desk",
+          "dir": "left"
+        },
+        {
+          "to": "entrance",
+          "label": "Entry",
+          "dir": "back"
+        }
+      ]
+    },
+    {
+      "id": "headphones",
+      "label": "Headphones",
+      "camera": {
+        "_note": "Judge round 3: a monitor speaker stood straight behind the headphones and read as stacked on them. Seen from 1 m further right the speaker sits to the left of the stand, against the console.",
+        "position": [
+          5,
+          1.25,
+          -3.4
+        ],
+        "target": [
+          3.3,
+          0.95,
+          -4.5
+        ],
+        "fov": 57,
+        "yawRange": 53
+      },
+      "links": [
+        {
+          "to": "console",
+          "label": "Mixing console",
+          "dir": "left"
+        },
+        {
+          "to": "patches",
+          "label": "Instrument room",
+          "dir": "forward",
+          "transition": "cut"
+        },
+        {
+          "to": "archive",
+          "label": "Listening desk",
+          "dir": "right"
+        }
+      ]
+    },
+    {
+      "id": "patches",
+      "label": "Instrument room",
+      "camera": {
+        "_note": "Judge round 2: the old view framed only the drum kit and amp. Now from the doorway side so the drums, the vocal mic and the keyboard (all in the set) are in one view.",
+        "position": [
+          -2.02,
+          1.25,
+          -8.4
+        ],
+        "_fix10": "Fix 10B (judge 9f: the near half of the frame was bare floor). Same spot, aimed 0.2 m higher with a tighter lens: drums, singer at the mic and keyboard fill the frame.",
+        "target": [
+          -2.3,
+          0.95,
+          -11.3
+        ],
+        "fov": 60,
+        "yawRange": 60,
+        "portrait": {
+          "_fix8": "Fix round 8 (judge 8f: on phone the keyboard player and keyboard were out of frame and the mic stand cut). The room is wider than a portrait frame from the doorway, so phone stands in the front-right corner (wall x 1.94, z -8.0) and looks along the band: drums, drummer, mic, keyboard and keyboardist all in frame.",
+          "position": [
+            1.6,
+            1.25,
+            -8.3
+          ],
+          "target": [
+            -1.7,
+            0.85,
+            -11.3
+          ],
+          "fov": 98
+        }
+      },
+      "links": [
+        {
+          "to": "headphones",
+          "label": "Headphones",
+          "dir": "right",
+          "transition": "cut"
+        },
+        {
+          "to": "entrance",
+          "label": "Entry",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "lounge",
+          "label": "Studio lounge",
+          "dir": "back",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "lounge",
+      "label": "Studio lounge",
+      "camera": {
+        "position": [
+          -3.7,
+          1.25,
+          -5.55
+        ],
+        "target": [
+          -7.1,
+          1,
+          -5.55
+        ],
+        "fov": 72,
+        "yawRange": 55,
+        "portrait": {
+          "_note": "Judge round 3: on phone the talkable engineer was at the right edge with a road case in the centre. engineer_c now stands in front of the case; phone centres him with the sofa guests to the left.",
+          "_fix8": "Fix round 8 (judge 8f: on phone engineer_c was cut by the right edge and the left guest by the left edge). Phone steps 0.8 m back toward the console (still clear of it, console x from -2.3) and aims between the engineer and the two guests, so all three stand whole in frame.",
+          "position": [
+            -2.9,
+            1.25,
+            -5.8
+          ],
+          "target": [
+            -6.6,
+            0.95,
+            -5.05
+          ],
+          "fov": 88
+        }
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "label": "Entry",
+          "dir": "left"
+        },
+        {
+          "to": "patches",
+          "label": "Instrument room",
+          "dir": "right",
+          "transition": "cut"
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "exit",
+      "kind": "door",
+      "label": "Leave",
+      "at": [
+        0,
+        1.3,
+        -0.15
+      ],
+      "positions": [
+        "console"
+      ],
+      "action": {
+        "do": "travel",
+        "location": "studio",
+        "position": "door"
+      },
+      "_note": "Item 85: leaving puts you back at the Chaos Design Studios (Crown tower) Front doors stop, not across the street. Judge round 3: the Front door stop (a flat door filling 90% of the frame, duplicating Leave building) is removed. Leave building in the corner still runs this exit; the door marker is offered from the Entry stop, 4.5 m away. Ship round 1 (judge 4f): the door sat 45 degrees right of the Entry stop's look, off the edge of the frame and out of reach, yet the HUD counted it as clickable there and hid the Leave building button, so Entry showed no way out. Every stop in this room faces away from the street door, so the door is now listed only at the Mixing console stop (the content check needs one viewpoint), where it sits behind the camera: the HUD then keeps Leave building at every stop, Entry included. Cleaner fix for src/ui/hud.js: test whether the door is inside the camera's horizontal field of view instead of within 81 degrees of the look."
+    },
+    {
+      "id": "desk-cover-left",
+      "kind": "inspect",
+      "label": "Gotta Get High · The Old and The New",
+      "_note": "Skye items 90 and 91 (2026-11-20): the desk plays the five songs in her Savage Cat Studios Songs folder. Each cover starts with its own song; the other four are in the station list.",
+      "at": [
+        7.4,
+        1.3,
+        -6.52
+      ],
+      "positions": [
+        "archive"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "studio_listening"
+        },
+        {
+          "do": "listeningStation",
+          "title": "Listening desk",
+          "kicker": "The Old and The New",
+          "tracks": [
+            "gotta",
+            "father",
+            "tomorrow",
+            "omento",
+            "angelinos"
+          ],
+          "autoplay": true
+        }
+      ],
+      "_note2": "Judge round 5 nit: the magnifiers sat on the cover titles; all three now sit mid-cover, clear of the titles and the artist lines."
+    },
+    {
+      "id": "desk-cover-centre",
+      "kind": "inspect",
+      "label": "Like Father Like Son · Trippin Through Time",
+      "_note": "Skye items 90 and 91 (2026-11-20): the desk plays the five songs in her Savage Cat Studios Songs folder. Each cover starts with its own song; the other four are in the station list.",
+      "at": [
+        7.37,
+        1.3,
+        -5.9
+      ],
+      "positions": [
+        "archive"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "studio_listening"
+        },
+        {
+          "do": "listeningStation",
+          "title": "Listening desk",
+          "kicker": "Trippin Through Time",
+          "tracks": [
+            "father",
+            "gotta",
+            "tomorrow",
+            "omento",
+            "angelinos"
+          ],
+          "autoplay": true
+        }
+      ]
+    },
+    {
+      "id": "desk-cover-right",
+      "kind": "inspect",
+      "label": "Tomorrow Never Forgets · Adventures in Weirdness",
+      "_note": "Skye items 90 and 91 (2026-11-20): the desk plays the five songs in her Savage Cat Studios Songs folder. Each cover starts with its own song; the other four are in the station list.",
+      "at": [
+        7.4,
+        1.3,
+        -5.28
+      ],
+      "positions": [
+        "archive"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "studio_listening"
+        },
+        {
+          "do": "listeningStation",
+          "title": "Listening desk",
+          "kicker": "Adventures in Weirdness",
+          "tracks": [
+            "tomorrow",
+            "gotta",
+            "father",
+            "omento",
+            "angelinos"
+          ],
+          "autoplay": true
+        }
+      ]
+    },
+    {
+      "id": "instruments",
+      "kind": "inspect",
+      "label": "Studio instrument patches",
+      "_fix8": "Fix round 8 (judge 8f: the card is about Skye's Reason software patch archive but its hotspot sat on the acoustic drum kit). Moved to the keyboard, the instrument that plays those patches (top 0.70 at x -0.66..0.18, z -11.27..-10.98); marker on the front of the keys.",
+      "at": [
+        -0.24,
+        0.74,
+        -11.0
+      ],
+      "positions": [
+        "patches"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "studio_instruments"
+        },
+        {
+          "do": "inspect",
+          "title": "Custom instruments",
+          "text": "Skye produced for years in Reason, and this is its patch archive: about 189 instruments, among them The Rave Master, Atari Arp, Angel Rhodes and 808 Destruction. A separate folder holds eleven more she was still developing, including Toy Machine.",
+          "kicker": "Discovery"
+        }
+      ],
+      "doneWhen": {
+        "discovered": "studio_instruments"
+      }
+    },
+    {
+      "id": "console",
+      "kind": "inspect",
+      "label": "Petpet Park cue sheet",
+      "at": [
+        1.7,
+        1.04,
+        -3.753
+      ],
+      "positions": [
+        "console"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "studio_console"
+        },
+        {
+          "do": "inspect",
+          "title": "Petpet Park",
+          "text": "Skye composed two songs and several sound effects for Nickelodeon's Petpet Park. The songs include “Mystimar Glenn” and “Pukapuka Island.”",
+          "kicker": "Discovery",
+          "print": {
+            "style": "cue",
+            "lines": [
+              "PETPET PARK — NICKELODEON",
+              "Music and sound effects by Skye",
+              "Mystimar Glenn / Pukapuka Island"
+            ]
+          }
+        }
+      ],
+      "doneWhen": {
+        "discovered": "studio_console"
+      }
+    },
+    {
+      "id": "taku-session",
+      "kind": "inspect",
+      "label": "Play Taku session",
+      "at": [
+        -0.23,
+        1.61,
+        -5.03
+      ],
+      "positions": [
+        "console"
+      ],
+      "action": {
+        "do": "listeningStation",
+        "title": "Taku / Session 01",
+        "tracks": [
+          "youth"
+        ],
+        "autoplay": false
+      }
+    },
+    {
+      "id": "headphones",
+      "kind": "inspect",
+      "label": "Studio headphones",
+      "at": [
+        3.3,
+        1.17,
+        -4.5
+      ],
+      "positions": [
+        "headphones"
+      ],
+      "action": [
+        {
+          "do": "discover",
+          "id": "studio_listening"
+        },
+        {
+          "do": "listeningStation",
+          "title": "Listening desk",
+          "tracks": [
+            "gotta",
+            "father",
+            "tomorrow",
+            "omento",
+            "angelinos"
+          ],
+          "autoplay": false
+        }
+      ]
+    },
+    {
+      "id": "albums",
+      "kind": "inspect",
+      "label": "Adventures in Weirdness",
+      "at": [
+        7.727,
+        2.067,
+        -0.45
+      ],
+      "positions": [
+        "look-albums"
+      ],
+      "doneWhen": {
+        "discovered": "studio_albums"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "studio_albums"
+        },
+        {
+          "do": "inspect",
+          "title": "Adventures in Weirdness",
+          "kicker": "ChaosDesigned discography",
+          "image": "assets/discoveries/approved/adventures-in-weirdness.png",
+          "text": "ChaosDesigned’s 2016 chiptune drum and bass album includes “Mushroom Land.”",
+          "listening": {
+            "do": "listeningStation",
+            "title": "Listen to Mushroom Land",
+            "kicker": "Adventures in Weirdness",
+            "tracks": [
+              "mushroom"
+            ],
+            "autoplay": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "album-2",
+      "kind": "inspect",
+      "label": "Audio Chaos",
+      "at": [
+        7.727,
+        2.067,
+        -1.07
+      ],
+      "positions": [
+        "look-albums"
+      ],
+      "doneWhen": {
+        "discovered": "studio_audiochaos"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "studio_audiochaos"
+        },
+        {
+          "do": "inspect",
+          "title": "Audio Chaos",
+          "kicker": "ChaosDesigned discography",
+          "image": "assets/discoveries/approved/audio-chaos.png",
+          "text": "Skye’s Audio Chaos archive spans three volumes from 2009 to 2011. The first includes “Designing Chaos.”"
+        }
+      ]
+    },
+    {
+      "id": "album-3",
+      "kind": "inspect",
+      "label": "B-Sides",
+      "at": [
+        7.727,
+        2.067,
+        -1.69
+      ],
+      "positions": [
+        "look-albums"
+      ],
+      "doneWhen": {
+        "discovered": "studio_bsides"
+      },
+      "action": [
+        {
+          "do": "discover",
+          "id": "studio_bsides"
+        },
+        {
+          "do": "inspect",
+          "title": "B-Sides",
+          "kicker": "ChaosDesigned discography",
+          "image": "assets/discoveries/approved/b-sides.png",
+          "text": "A collection of unfinished ChaosDesigned tracks."
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "engineer",
+      "character": "engineer",
+      "talkMarkerHeight": 0.99,
+      "_fix8": "Fix round 8 (judge 8f: at 2.4 m he filled the centre of the Entry frame and hid the console and album wall). Moved 0.65 m further along the same sight line (3.05 m, C.1 asks 3 to 5 m), still facing the stop.",
+      "at": [
+        -1.95,
+        0,
+        -3.15
+      ],
+      "facing": -52,
+      "dialogue": "npc_engineer",
+      "positions": [
+        "entrance"
+      ],
+      "_note2": "Judge round 5 nits: the talk icon sat at the left edge of his head (offset removed), and from the Headphones stop his head merged with the sofa guest's behind him. Moved 0.6 m nearer the Lobby stop (2.4 m, facing it) so the two separate in that view."
+    },
+    {
+      "id": "engineer_b",
+      "character": "staff_audioengineer_b",
+      "_note": "Moved 2026-11-20 from (2.35, -6.05), where it stood straight behind the headphones (the Playback equipment stop's subject) and its head poked over the console. Now on open floor by the listening wall, looking at the console. Judge round 3: moved 0.4 m back to (4.6, -6.6) so he is fully out of the new Headphones view (he was cut by its right edge) and still in the Mixing console view.",
+      "_seat": "Fix round 7b (judge 7f: the mixing-console chair stood empty with the engineer standing by the wall). Seated in the console chair (seat top 0.50 at x -0.25..0.25, z -3.25..-2.8, console top 0.89 from z -3.75), facing the desk, hands on the faders (pose mouse + sit). Seated y = seat - 0.2 x authored height 1.3, + 0.05 so the hands clear the console.",
+      "at": [
+        0,
+        0.29,
+        -3.08
+      ],
+      "facing": 180,
+      "pose": "mouse",
+      "sit": true,
+      "positions": [
+        "console"
+      ]
+    },
+    {
+      "id": "engineer_c",
+      "character": "staff_audioengineer_c",
+      "_note": "Talkable (Skye item 87): [CANDIDATE] lines in dialogue/npc_studio_lounge.json. Judge round 3: moved from the corner (-6.2, -7.05) to the open floor in front of the road case, facing the Studio lounge stop, so he is centred on desktop and phone.",
+      "dialogue": "npc_studio_lounge",
+      "at": [
+        -6,
+        0,
+        -5.9
+      ],
+      "facing": 81,
+      "positions": [
+        "lounge"
+      ],
+      "talkMarkerHeight": 0.98,
+      "_note2": "Judge round 5 nit: the talk icon hung well above and left of him; now set on his head."
+    },
+    {
+      "id": "guest",
+      "character": "studio_guest",
+      "_note": "Ambient (N6e): a client waiting on the right-hand lounge cushion (top 0.596, z -4.985..-4.275), same seat line as the crowd guest on the left cushion. Judge round 2 blocker: `seated: true` is the pre-posed Skye rig flag and froze this Bitty's legs straight through the cushion; the plain `sit` pose bends hips and knees. No lines, not clickable.",
+      "at": [
+        -6.745,
+        0.349,
+        -4.63
+      ],
+      "facing": 90,
+      "pose": "sit",
+      "positions": [
+        "lounge"
+      ]
+    },
+    {
+      "id": "visitor",
+      "_note": "Judge round 3: the right half of the Entry view was 4 m x 4 m of bare floor. An ambient visitor (no lines, not clickable) looks at the album wall there, clear of every stop sight line.",
+      "character": "studio_visitor",
+      "_fix9": "Fix 9B (judge 8f nit: bar_patron_sunny stood here and in the museum, and sunny is also the lounge guest's body): a studio-owned visitor on the lavi body.",
+      "at": [
+        4.6,
+        0,
+        -2.1
+      ],
+      "facing": 75
+    },
+    {
+      "id": "keyboardist",
+      "character": "studio_keyboardist",
+      "dialogue": "studio_keyboardist",
+      "_fix9": "Fix 9B (judge 8f: each interior had one voice; the band was mute). The keyboard player moves from the crowd extras (src/data/tunables-crowd.js) to a talkable NPC at the same spot: standing at the keys (top 0.70 at x -0.66..0.18, z -11.27..-10.98), facing the room, 3.7 m from the Instrument room stop and on its right, clear of the drums and the vocal mic. The Custom instruments hotspot sits on this keyboard.",
+      "at": [
+        -0.3,
+        0,
+        -11.62
+      ],
+      "facing": 0,
+      "pose": "type",
+      "positions": [
+        "patches"
+      ]
+    }
+  ],
+  "lights": "assets/interiors/studio.lights.json",
+  "lampScale": 0.36,
+  "outlines": "assets/outlines/studio-interior.glb",
+  "crossing": {
+    "hotspot": "exit",
+    "label": "Leave building"
+  },
+  "windowView": {
+    "street": "studio",
+    "rotation": -23.89,
+    "origin": [
+      68.4,
+      1.98,
+      3.25
+    ],
+    "day": "assets/city/views/studio-doorway-day.jpg",
+    "late": "assets/city/views/studio-doorway-late.jpg"
+  },
+  "onFirstEnter": {
+    "do": "dialogue",
+    "tree": "npc_engineer",
+    "npc": "engineer",
+    "greeting": true
+  },
+  "photoOccluders": [
+    {
+      "center": [
+        0,
+        0.725,
+        -4.4
+      ],
+      "size": [
+        4.6,
+        0.07,
+        1.45
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.8,
+        -4.4
+      ],
+      "size": [
+        4.25,
+        0.08,
+        1.12
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "desk-cover-art-left",
+      "_ship": "Skye 2026-11-21 ('Make album art using the gpt api. It's okay this once.'): the left placard names Gotta Get High from The Old and The New, but the baked cover (FCMU_studio_desk_album_3) was The Start of Yesterday. Generated cover (tools/prompts/fcmu-album-covers-v1.json, gpt-image-2) laid 1.5 mm proud of the measured 0.32 m face (x 7.423, y 1.18-1.5, z -6.68 to -6.36).",
+      "style": "picture",
+      "image": "assets/discoveries/collection/the-old-and-the-new.webp",
+      "density": 1600,
+      "size": [0.32, 0.32],
+      "at": [7.4215, 1.34, -6.52],
+      "yaw": -90,
+      "highlightFor": "desk-cover-left"
+    },
+    {
+      "id": "desk-cover-art-centre",
+      "_ship": "Skye 2026-11-21: the centre placard names Like Father Like Son from Trippin Through Time; the baked face showed Shadows of Nothing and is 0.32 wide by 0.287 tall, so it is hidden and the square generated cover sits centred on the walnut back (x 7.378) with the walnut showing either side.",
+      "style": "picture",
+      "image": "assets/discoveries/collection/trippin-through-time.webp",
+      "density": 1600,
+      "size": [0.287, 0.287],
+      "at": [7.3765, 1.3795, -5.9],
+      "yaw": -90,
+      "highlightFor": "desk-cover-centre"
+    },
+    {
+      "id": "desk-cover-art-right",
+      "_fix10": "Fix 10B (judge 9f: the baked Adventures in Weirdness face was soft and smeared next to the other two covers, and cropped CHAOS off the top). The full 768 px cover replaces the hidden baked face (x 7.423). The frame's top rail covers the face above y 1.46, which is what cut CHAOS off, so the square cover is 0.28 m and sits in the open window (y 1.18 to 1.46), like the centre cover.",
+      "style": "picture",
+      "image": "assets/discoveries/adventures-in-weirdness.jpg",
+      "density": 1600,
+      "size": [0.28, 0.28],
+      "at": [7.4215, 1.32, -5.28],
+      "yaw": -90,
+      "highlightFor": "desk-cover-right"
+    },
+    {
+      "id": "album-wall-adventures",
+      "_fix10": "Fix 10B (judge 9f: the baked Adventures in Weirdness sleeve on the album wall was soft and its title smeared). The full 768 px cover as a picture 1.5 mm proud of the baked face Album_art_1 (x 7.733, y 1.556..2.079, z -0.911..-0.388).",
+      "style": "picture",
+      "image": "assets/discoveries/adventures-in-weirdness.jpg",
+      "density": 1600,
+      "size": [0.523, 0.523],
+      "at": [7.7315, 1.8175, -0.6495],
+      "yaw": -90,
+      "highlightFor": "albums"
+    },
+    {
+      "id": "plate-desk-cover-left",
+      "_note": "Song and album nameplate under the cover (Skye items 90 and 91)",
+      "style": "marquee",
+      "title": "Gotta Get High",
+      "subtitle": "The Old and The New",
+      "bg": "#242024",
+      "ink": "#f7ecd1",
+      "lit": true,
+      "brightness": 1,
+      "density": 4000,
+      "size": [
+        0.4,
+        0.075
+      ],
+      "frame": {
+        "color": "#bd9a5a",
+        "border": 0.005,
+        "depth": 0.012
+      },
+      "at": [
+        7.297,
+        1.1425,
+        -6.52
+      ],
+      "yaw": -90,
+      "highlightFor": "desk-cover-left"
+    },
+    {
+      "id": "plate-desk-cover-centre",
+      "_note": "Song and album nameplate under the cover (Skye items 90 and 91)",
+      "style": "marquee",
+      "title": "Like Father Like Son",
+      "subtitle": "Trippin Through Time",
+      "bg": "#242024",
+      "ink": "#f7ecd1",
+      "lit": true,
+      "brightness": 1,
+      "density": 4000,
+      "size": [
+        0.4,
+        0.075
+      ],
+      "frame": {
+        "color": "#bd9a5a",
+        "border": 0.005,
+        "depth": 0.012
+      },
+      "at": [
+        7.297,
+        1.1425,
+        -5.9
+      ],
+      "yaw": -90,
+      "highlightFor": "desk-cover-centre"
+    },
+    {
+      "id": "plate-desk-cover-right",
+      "_note": "Song and album nameplate under the cover (Skye items 90 and 91)",
+      "style": "marquee",
+      "title": "Tomorrow Never Forgets",
+      "subtitle": "Adventures in Weirdness",
+      "bg": "#242024",
+      "ink": "#f7ecd1",
+      "lit": true,
+      "brightness": 1,
+      "density": 4000,
+      "size": [
+        0.4,
+        0.075
+      ],
+      "frame": {
+        "color": "#bd9a5a",
+        "border": 0.005,
+        "depth": 0.012
+      },
+      "at": [
+        7.297,
+        1.1425,
+        -5.28
+      ],
+      "yaw": -90,
+      "highlightFor": "desk-cover-right"
+    },
+    {
+      "id": "savage-cat-badge",
+      "_note": "Skye 2026-11-20: Savage Cat Productions is the studio (Chaos Designed is her artist name). The Savage Cat Entertainment badge (Skye-supplied, assets/posters/savage-cat-entertainment-badge.webp) hangs in the plain wall bay between the two slatted diffusers on the east wall (measured z -4.56..-5.59, wall face x 7.9), seen from the Entry and Listening desk stops. No ChaosDesigned mark is replaced.",
+      "at": [
+        7.869,
+        2.15,
+        -5.07
+      ],
+      "size": [
+        0.6,
+        0.6
+      ],
+      "yaw": -90,
+      "image": "assets/posters/savage-cat-entertainment-badge.webp",
+      "style": "picture",
+      "lit": true,
+      "frame": {
+        "color": "#1f1a1d",
+        "border": 0.03,
+        "depth": 0.03
+      },
+      "density": 900
+    }
+  ],
+  "_shipRound1": "Judge 4f: the Coffee table stop (logbook) is removed. Its hotspot (E4) moved to the studio street in item 86, so the stop had nothing to inspect; the coffee table and the sofa are seen from the Studio lounge stop. Entry now links straight to the Studio lounge (walk route entrance|lounge)."
+}
