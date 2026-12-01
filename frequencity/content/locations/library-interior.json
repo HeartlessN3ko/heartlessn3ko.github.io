@@ -845,6 +845,7 @@
     },
     {
       "id": "reader_tables",
+      "dialogue": "crowd_library-interior#reader_tables",
       "character": "library_reader_peachy",
       "_cast9": "Fix pass 9 (judge 8e Ch.1/Ch.5: the five readers were the bar's patrons). The library's readers are now its own bodies (peachy, pip, patchwork, dusk); see characters.json _cast9.",
       "_note": "[N6e] Ambient reader (existing bitty body). No lines, not clickable. Round 2: seated at the atlas table, facing the front door. Library chair seat 0.46 m; the hips sit over the seat centre, facing the reading table and the front door.",
@@ -861,6 +862,7 @@
     },
     {
       "id": "reader_front",
+      "dialogue": "crowd_library-interior#reader_front",
       "character": "library_reader_pip",
       "_note": "[N6e] Ambient reader (existing bitty body). No lines, not clickable. Round 2: seated across the atlas table from reader_tables, facing the front door. Library chair seat 0.46 m; the hips sit over the seat centre, facing the reading table and the front door.",
       "at": [
@@ -876,6 +878,7 @@
     },
     {
       "id": "reader_shelves",
+      "dialogue": "crowd_library-interior#reader_shelves",
       "character": "library_reader_patchwork",
       "_note": "[N6e] Ambient reader (existing bitty body). No lines, not clickable. Round 2: at the card catalog beside the Blogs shelf, turned toward the room; out of the Circulation desk and Front door frames (library minimum of five bitties).",
       "at": [
@@ -892,6 +895,7 @@
     },
     {
       "id": "reader_aisle",
+      "dialogue": "crowd_library-interior#reader_aisle",
       "character": "library_reader_dusk",
       "_note": "[N6e] Ambient reader (existing bitty body). No lines, not clickable. Round 2: browsing at the end of The Life of Skye shelf, turned toward the room (library minimum of five bitties).",
       "at": [

@@ -134,51 +134,6 @@
         "_note8": "2026-11-22 judge round 8: from 7.3 m the canopy fascia crossed the top of the frame as a soft gold band. The stop steps 1.8 m in, under the canopy, 5.5 m from the doors: the fascia is behind the lens and the doors, the two pairs and the windows fill the frame."
       },
       "links": [
-        {
-          "to": "across",
-          "transition": "cut",
-          "label": "Across the street",
-          "dir": "back"
-        }
-      ]
-    },
-    {
-      "id": "across",
-      "label": "Across the street",
-      "camera": {
-        "position": [
-          -134.6,
-          1.623,
-          -305
-        ],
-        "target": [
-          -152.7,
-          3.8,
-          -305
-        ],
-        "fov": 48,
-        "yawRange": 70,
-        "portrait": {
-          "target": [
-            -152.7,
-            4.9,
-            -305
-          ],
-          "fov": 72,
-          "_note8": "2026-11-22 judge round 8: the lamp-lit road still showed as a gold band under the travel buttons; tilted up (5.9 to 7.6) and 4 degrees tighter, the frame ends at the far kerb and the facade and its name read larger.",
-          "_fix10": "Fix pass 10 (judge 9c: on phone about 55% of the frame was sky, the facade sat low and the Front doors button covered a visitor's legs and the door base). Tilted down (7.6 to 4.9) and a little wider: the facade fills the middle of the frame above the travel button, and the lamp-lit near pavement (the round 6 and 8 gold band) stays under the travel button and nav bar."
-        },
-        "_note6": "Judge round 6: the bottom of the frame showed the lamp-lit road right under the lens as a flat beige-to-gold band (phone bottom 17%). The view tilts up (desktop 4.9, phone 5.9) so the frame ends at the far kerb and the facade sits below the phone title card.",
-        "_note": "Judge round 5: the canopy fascia covered the bottom of the name panel; 1.7 m further back on the far pavement (the arcade columns start at x -133) the panel clears the canopy.",
-        "_note8": "2026-11-22 judge round 8: the building sat in a thin band with 40% sky; a tighter lens (54 to 48) aimed lower fills the frame with the facade."
-      },
-      "links": [
-        {
-          "to": "street",
-          "transition": "cut",
-          "label": "Front doors",
-          "dir": "forward"
-        }
       ]
     }
   ],
@@ -204,12 +159,9 @@
   "npcs": [
     {
       "id": "door_chat_a",
+      "dialogue": "crowd_library#door_chat_a",
       "character": "library_street_lemo",
-      "at": [
-        -151.9,
-        0.361,
-        -303.3
-      ],
+      "at": [-152.026, 0.361, -303.417],
       "facing": 47,
       "_fix9": "Pre-round-9: own library character keys (judge 8c: the bar's patron bodies stood here too; the library's readers inside are sunny, pip, lavi, mintie and peachy, so the street uses other bodies). The pair shifts 0.2 m toward the doors so door_chat_b is whole on phone.",
       "_note7": "Judge round 7 (Skye: Front doors needs 4 bitties, readable on phone): the phone frame leaves tangent 0.23 to 0.51 each side of the doors, so the four agents stand 5.6 to 6.3 m from the stop at tangents 0.30 and 0.44 each side: whole on phone, clear of the door leaves, no agent hiding another. This pair talks left of the doors.",
@@ -220,12 +172,9 @@
     },
     {
       "id": "door_chat_b",
+      "dialogue": "crowd_library#door_chat_b",
       "character": "library_street_skyline",
-      "at": [
-        -151.2,
-        0.361,
-        -302.65
-      ],
+      "at": [-151.074, 0.361, -302.533],
       "facing": -133,
       "pose": "explain",
       "floorContact": true,
@@ -251,6 +200,7 @@
     },
     {
       "id": "door_waiter",
+      "dialogue": "crowd_library#door_waiter",
       "character": "library_street_moss",
       "at": [
         -152.0,
@@ -265,6 +215,7 @@
     },
     {
       "id": "poster_viewer",
+      "dialogue": "crowd_library#poster_viewer",
       "character": "library_street_nox",
       "at": [
         -150.6,

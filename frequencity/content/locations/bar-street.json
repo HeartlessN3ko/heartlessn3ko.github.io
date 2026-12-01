@@ -71,6 +71,7 @@
   "npcs": [
     {
       "id": "patio_a",
+      "dialogue": "crowd_bar-street#patio_a",
       "character": "bar_street_lemo",
       "at": [
         200,
@@ -85,6 +86,7 @@
     },
     {
       "id": "patio_b",
+      "dialogue": "crowd_bar-street#patio_b",
       "character": "bar_street_patchwork",
       "at": [
         208.85,
@@ -99,6 +101,7 @@
     },
     {
       "id": "patio_c",
+      "dialogue": "crowd_bar-street#patio_c",
       "character": "bar_street_dusk",
       "at": [
         210,
@@ -113,6 +116,7 @@
     },
     {
       "id": "patio_d",
+      "dialogue": "crowd_bar-street#patio_d",
       "character": "bar_street_pip",
       "at": [
         208.4,
@@ -128,12 +132,9 @@
     },
     {
       "id": "door_a",
+      "dialogue": "crowd_bar-street#door_a",
       "character": "bar_street_moss",
-      "at": [
-        202.35,
-        0.68,
-        -51.6
-      ],
+      "at": [202.103, 0.68, -51.706],
       "facing": 67,
       "pose": "talk",
       "floorContact": true,
@@ -143,12 +144,9 @@
     },
     {
       "id": "door_b",
+      "dialogue": "crowd_bar-street#door_b",
       "character": "bar_street_skyline",
-      "at": [
-        203.05,
-        0.68,
-        -51.3
-      ],
+      "at": [203.297, 0.68, -51.194],
       "facing": -113,
       "pose": "explain",
       "floorContact": true,
@@ -157,6 +155,7 @@
     },
     {
       "id": "door_c",
+      "dialogue": "crowd_bar-street#door_c",
       "character": "bar_street_bitty",
       "at": [
         206.25,

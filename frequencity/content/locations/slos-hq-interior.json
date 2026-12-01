@@ -104,12 +104,6 @@
           "label": "Break room",
           "dir": "right",
           "transition": "cut"
-        },
-        {
-          "to": "opus-office",
-          "label": "Opus's office",
-          "dir": "back",
-          "transition": "cut"
         }
       ]
     },
@@ -146,12 +140,6 @@
           "to": "entrance",
           "label": "Lobby",
           "dir": "left",
-          "transition": "cut"
-        },
-        {
-          "to": "fable-office",
-          "label": "Fable's office",
-          "dir": "back",
           "transition": "cut"
         },
         {
@@ -195,12 +183,6 @@
           "to": "entrance",
           "label": "Lobby",
           "dir": "right",
-          "transition": "cut"
-        },
-        {
-          "to": "astra-office",
-          "label": "Astra's office",
-          "dir": "left",
           "transition": "cut"
         },
         {
@@ -296,169 +278,8 @@
           "transition": "cut"
         },
         {
-          "to": "opus-office",
-          "label": "Opus's office",
-          "dir": "right",
-          "transition": "cut"
-        },
-        {
           "to": "planning-view",
           "label": "Planning display",
-          "dir": "back",
-          "transition": "cut"
-        }
-      ]
-    },
-    {
-      "id": "opus-office",
-      "label": "Opus's office",
-      "_note": "Item 50: seen from outside through its glass front. Judge round 5 (C.1, C.6): the door mullions and handle ran down the middle of the frame. The stop now stands 0.95 m from the glass door, looking straight through the door leaf, so the desk, the occupant and the room signs are framed between the stiles.",
-      "camera": {
-        "position": [
-          19.5,
-          1.25,
-          -26.6
-        ],
-        "target": [
-          23.4,
-          1.45,
-          -29.0
-        ],
-        "fov": 66,
-        "yawRange": 60,
-        "portrait": {
-          "target": [
-            23.4,
-            1.3,
-            -27.9
-          ],
-          "fov": 100
-        },
-        "_round7": "Judge round 7 (A.1): the view through the glass was still cut by the door frame and the frosted band. The stop now stands just inside the glass front at the south corner, eye 1.25, looking diagonally across the desk to the OPUS in OPUS and RIDER posters and the shelves, with the staff bot right of the desk; it keeps clear of the elevator-door panel that pokes into this office's north-east corner (reported for the Blender session).",
-        "_round6": "Judge round 6 (A.1): the frosted glass band (y 1.42-1.48, 0.95 m away) crossed the poster on the back wall (y 2.0-3.1). The stop stands 3 m back from the glass with a longer lens (66 to 40 degrees, phone keeps 84, looking up 7 degrees so the whole door sign sits under the HUD), so the band sits under the poster and the door still frames the room. Opus's stop also slides 0.85 m south so the OPUS in OPUS poster sits whole between the door stiles.",
-        "_fix10": "Fix 10A (judge 9b C.1: the desk filled the lower half and the gold vase was cut by the left edge): raised and turned a little left, so less desk and the vase stands whole."
-      },
-      "links": [
-        {
-          "to": "prompt",
-          "label": "Prompt board",
-          "dir": "back",
-          "transition": "cut"
-        },
-        {
-          "to": "fable-office",
-          "label": "Fable's office",
-          "dir": "right",
-          "transition": "cut"
-        },
-        {
-          "to": "elevators",
-          "label": "Elevators",
-          "dir": "right",
-          "transition": "cut"
-        }
-      ]
-    },
-    {
-      "id": "fable-office",
-      "label": "Fable's office",
-      "_note": "Item 50: seen from outside through its glass front. Judge round 4 (U.7): straight on to the door (was yawed 18 degrees, the storefront verticals leaned and the next office's lettering sat under the HUD title). Judge round 5 (C.1, C.6): the door mullions and handle ran down the middle of the frame. The stop now stands 0.95 m from the glass door, looking straight through the door leaf, so the desk, the occupant and the room signs are framed between the stiles.",
-      "camera": {
-        "position": [
-          19.6,
-          1.25,
-          -15.3
-        ],
-        "target": [
-          22.3,
-          1.3,
-          -14.2
-        ],
-        "fov": 66,
-        "_round8": "Fix round 8 (judges 8a/8b C.1: the back of a red armchair filled the bottom-left quarter, 0.5 m from the lens). The stop steps 0.7 m along the office front, clear of the armchair; Fable, the desk and the Treatise print share the frame.",
-        "_fix9": "Fix pass 9 (C.1: from the north corner the sight line to Fable crossed her desk and monitor, which hid her legs and side). The stop moves 1.9 m south along the office front, so the line to her passes 0.6 m south of the desk end: she stands whole in front of her shelves with the desk at the lower left and the Treatise print above. Phone keeps her whole above the movement buttons.",
-        "yawRange": 60,
-        "portrait": {
-          "target": [
-            22.1,
-            1.3,
-            -14.3
-          ],
-          "fov": 92
-        },
-        "_round7": "Judge round 7 (A.1): the view through the glass was still cut by the door frame and the frosted band. The stop now stands just inside the glass front at the south corner, eye 1.25, looking diagonally past the armchair to the kerning poster, the shelves and the globe, with Fable right of her desk (clear of the monitor back).",
-        "_round6": "Judge round 6 (A.1): the frosted glass band (y 1.42-1.48, 0.95 m away) crossed the poster on the back wall (y 2.0-3.1). The stop stands 3 m back from the glass with a longer lens (66 to 40 degrees, phone keeps 84, looking up 7 degrees so the whole door sign sits under the HUD), so the band sits under the poster and the door still frames the room.",
-        "_fix10": "Fix 10A (judge 9b: the HUD panel covered the top-left poster, “...Treatise ... by Fable”): turned left and raised, so the poster moves right and down, clear of the HUD."
-      },
-      "links": [
-        {
-          "to": "opus-office",
-          "label": "Opus's office",
-          "dir": "left",
-          "transition": "cut"
-        },
-        {
-          "to": "astra-office",
-          "label": "Astra's office",
-          "dir": "right",
-          "transition": "cut"
-        },
-        {
-          "to": "terminal",
-          "label": "Activity log",
-          "dir": "back",
-          "transition": "cut"
-        }
-      ]
-    },
-    {
-      "id": "astra-office",
-      "label": "Astra's office",
-      "_note": "Item 50: seen from outside through its glass front. Judge round 5 (C.1, C.6): the door mullions and handle ran down the middle of the frame. The stop now stands 0.95 m from the glass door, looking straight through the door leaf, so the desk, the occupant and the room signs are framed between the stiles.",
-      "camera": {
-        "position": [
-          19.5,
-          1.25,
-          -12
-        ],
-        "target": [
-          23.6,
-          1.6,
-          -10.5
-        ],
-        "fov": 62,
-        "_round8": "Fix round 8 (judges 8a/8b C.1: a pink seat filled the bottom-left foreground; the HUD title covered the MOD DROP poster). The stop steps 0.3 m along the office front and looks a little higher and further right: the seat leaves the frame, MOD DROP reads whole right of the HUD, Astra and the desk stay centred.",
-        "yawRange": 60,
-        "portrait": {
-          "target": [
-            22.9,
-            1.6,
-            -10.6
-          ],
-          "fov": 80,
-          "_fix9": "Fix pass 9: at fov 100 the pink seat 1.2 m ahead filled the bottom-left quarter of the phone frame. A narrower look a little higher keeps Astra whole beside her desk under MOD DROP, and the seat drops out of frame.",
-          "_fix10b": "Fix 10A (judge 9a C.2: a pink seat corner showed at the bottom left on phone): aimed a little higher so the seat stays out of frame."
-        },
-        "_round7": "Judge round 7 (A.1): the view through the glass was still cut by the door frame and the frosted band. The stop now stands just inside the glass front at the north corner, eye 1.25, looking diagonally across the desk to the SPEEDRUN poster, the shelves and the arcade cabinet, with Astra at her shelves left of the desk.",
-        "_round6": "Judge round 6 (A.1): the frosted glass band (y 1.42-1.48, 0.95 m away) crossed the poster on the back wall (y 2.0-3.1). The stop stands 3 m back from the glass with a longer lens (66 to 40 degrees, phone keeps 84, looking up 7 degrees so the whole door sign sits under the HUD), so the band sits under the poster and the door still frames the room.",
-        "_fix10": "Fix 10A (judges 9a/9b C.1: Astra stood in the left third and the HUD cut the MOD DROP poster's first word): turned right toward Astra and raised, so she stands near the centre and the poster drops below the HUD panel."
-      },
-      "links": [
-        {
-          "to": "fable-office",
-          "label": "Fable's office",
-          "dir": "left",
-          "transition": "cut"
-        },
-        {
-          "to": "planning-view",
-          "label": "Planning display",
-          "dir": "back",
-          "transition": "cut"
-        },
-        {
-          "to": "break-room",
-          "label": "Break room",
           "dir": "back",
           "transition": "cut"
         }
@@ -501,12 +322,6 @@
           "to": "floor",
           "label": "Agent workstations",
           "dir": "right",
-          "transition": "cut"
-        },
-        {
-          "to": "astra-office",
-          "label": "Astra's office",
-          "dir": "back",
           "transition": "cut"
         }
       ]
@@ -781,6 +596,8 @@
     },
     {
       "id": "bg_luna",
+      "positions": ["prompt"],
+      "dialogue": "crowd_slos-hq-interior#bg_luna",
       "character": "luna",
       "at": [
         -0.31,
@@ -795,6 +612,8 @@
     },
     {
       "id": "bg_sol",
+      "positions": ["break-room"],
+      "dialogue": "crowd_slos-hq-interior#bg_sol",
       "character": "sol",
       "at": [
         -8.9,
@@ -811,6 +630,8 @@
     },
     {
       "id": "bg_k3",
+      "positions": ["elevators"],
+      "dialogue": "crowd_slos-hq-interior#bg_k3",
       "character": "k3",
       "at": [
         3.6,
@@ -826,6 +647,8 @@
     },
     {
       "id": "bg_k2",
+      "positions": ["elevators"],
+      "dialogue": "crowd_slos-hq-interior#bg_k2",
       "character": "k2",
       "at": [
         1.7,
@@ -841,6 +664,8 @@
     },
     {
       "id": "bg_gemini",
+      "positions": ["floor"],
+      "dialogue": "crowd_slos-hq-interior#bg_gemini",
       "character": "gemini",
       "at": [
         12.9,
@@ -855,6 +680,8 @@
     },
     {
       "id": "bg_fable_office",
+      "positions": ["planning-view"],
+      "dialogue": "crowd_slos-hq-interior#bg_fable_office",
       "character": "fable",
       "at": [
         21.95,
@@ -870,6 +697,8 @@
     },
     {
       "id": "bg_astra_office",
+      "positions": ["planning-view"],
+      "dialogue": "crowd_slos-hq-interior#bg_astra_office",
       "character": "astra",
       "at": [
         22.75,

@@ -323,8 +323,8 @@
           "dir": "forward"
         },
         {
-          "to": "records",
-          "label": "Record case",
+          "to": "kitchen",
+          "label": "Kitchen",
           "dir": "forward",
           "transition": "cut"
         },
@@ -365,14 +365,15 @@
       "_links": "2026-11-21 judge round 6 (Skye's clock-arrow note): arrows follow the way the view turns. The clocks lie 30 degrees to the left of this view, so Clocks is left.",
       "links": [
         {
-          "to": "shelf",
-          "label": "Clocks",
-          "dir": "left"
-        },
-        {
           "to": "bedroom",
           "label": "Workstation",
           "dir": "forward"
+        },
+        {
+          "to": "hall",
+          "label": "Sofa",
+          "dir": "right",
+          "transition": "cut"
         }
       ]
     },
@@ -416,51 +417,10 @@
           "transition": "cut"
         },
         {
-          "to": "hallway",
-          "label": "Hallway",
-          "dir": "left",
+          "to": "hall",
+          "label": "Sofa",
+          "dir": "right",
           "transition": "cut"
-        }
-      ]
-    },
-    {
-      "id": "shelf",
-      "label": "Clocks",
-      "camera": {
-        "position": [
-          15.3,
-          1.27,
-          14.35
-        ],
-        "target": [
-          17.0,
-          1.3,
-          17.3
-        ],
-        "_fix10": "Fix pass 10 (judge 9e C.2): the leaf blades of the floor plant at (17.9, 14.1) crossed the left fifth of the frame from 1.6 m. The lens steps 0.55 m forward and 0.3 m right, so the plant is behind the left edge and the flag, clocks and bookcase stay in frame.",
-        "fov": 64,
-        "yawRange": 60,
-        "portrait": {
-          "target": [
-            16.33,
-            1.44,
-            17.33
-          ],
-          "fov": 74
-        },
-        "_note": "2026-11-21 judge round 5: a metre to the left of the old spot and turned toward the flag and the clocks, so the plant at (17.9, 14.1) is out of frame and Clocks no longer repeats the Bookcase view."
-      },
-      "_links": "2026-11-21 judge round 6 (Skye's clock-arrow note): the bookcase lies 36 degrees to the right of this view and the move turns you right, so Bookcase is right.",
-      "links": [
-        {
-          "to": "flag",
-          "label": "Bookcase",
-          "dir": "right"
-        },
-        {
-          "to": "desk-prints",
-          "label": "Tapestry wall",
-          "dir": "back"
         }
       ]
     },
@@ -582,11 +542,6 @@
           "transition": "cut"
         },
         {
-          "to": "shelf",
-          "label": "Clocks",
-          "dir": "left"
-        },
-        {
           "to": "bedroom",
           "label": "Workstation",
           "dir": "back",
@@ -627,13 +582,14 @@
           "dir": "back"
         },
         {
-          "to": "maru",
-          "label": "Maru’s spot",
-          "dir": "left"
+          "to": "bedroom",
+          "label": "Workstation",
+          "dir": "back",
+          "transition": "cut"
         },
         {
-          "to": "hallway",
-          "label": "Hallway",
+          "to": "flag",
+          "label": "Bookcase",
           "dir": "back",
           "transition": "cut"
         }
@@ -762,20 +718,20 @@
       },
       "links": [
         {
-          "to": "records",
-          "label": "Record case",
-          "dir": "left",
+          "to": "door",
+          "label": "Entryway",
+          "dir": "back",
+          "transition": "cut"
+        },
+        {
+          "to": "maru",
+          "label": "Maru’s spot",
+          "dir": "right",
           "transition": "cut"
         },
         {
           "to": "pantry-view",
           "label": "Pantry",
-          "dir": "forward",
-          "transition": "cut"
-        },
-        {
-          "to": "bathroom",
-          "label": "Bathroom",
           "dir": "forward",
           "transition": "cut"
         }
@@ -1193,7 +1149,7 @@
         15.93
       ],
       "positions": [
-        "shelf"
+        "flag"
       ],
       "action": [
         {
@@ -1209,7 +1165,8 @@
       ],
       "doneWhen": {
         "discovered": "apt_flag"
-      }
+      },
+      "_playtest2": "Was on the Clocks stop (cut 2026-11-30, 0.8 m from the Bookcase stop); in view from the Bookcase at about 4.3 m."
     },
     {
       "id": "clothes",
@@ -1249,7 +1206,7 @@
         17.33
       ],
       "positions": [
-        "shelf"
+        "flag"
       ],
       "action": [
         {
@@ -1265,7 +1222,8 @@
       ],
       "doneWhen": {
         "discovered": "apt_clocks"
-      }
+      },
+      "_playtest2": "Was on the Clocks stop (cut 2026-11-30, 0.8 m from the Bookcase stop); in view from the Bookcase at about 4.3 m."
     },
     {
       "id": "pantry",
@@ -1654,5 +1612,6 @@
   "crossing": {
     "hotspot": "exit",
     "label": "Leave apartment"
-  }
+  },
+  "_playtest2": "Playtest 2026-11-30 (Skye): the kitchen (pickup slip, spill, Leevee) is one step from the door; the sofa links to the workstation and the bookcase, so the bedroom side is two steps away. The Clocks stop merged into the Bookcase. Records, tapestry wall, sitting room, bathroom and hallway stops stay until Skye reviews the discoverables cut list."
 }

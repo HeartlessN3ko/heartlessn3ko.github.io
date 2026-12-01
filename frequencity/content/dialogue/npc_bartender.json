@@ -95,11 +95,32 @@
           }
         },
         {
+          "id": "n_bartender_aim",
+          "text": "Wait. SmarterChild? From AIM?",
+          "next": "aim",
+          "_playtest2": "Playtest 2026-11-30 (Skye: keep them): SmarterChild's own lines from npc_smarterchild.json, now that he tends the bar."
+        },
+        {
           "id": "n_bartender_bye",
           "text": "Just looking around.",
           "next": "end"
         }
       ]
+    },
+    "aim": {
+      "speaker": "smarter_child",
+      "text": "I answered everyone’s questions on AIM for years. Now I just ask for refills.",
+      "next": "aim2"
+    },
+    "aim2": {
+      "speaker": "smarter_child",
+      "text": "Don’t ask me the weather. … I’m retired.",
+      "next": "aim3"
+    },
+    "aim3": {
+      "speaker": "smarter_child",
+      "text": "It was nice of them to make a home for me here in retirement.",
+      "end": true
     },
     "skye": {
       "speaker": "smarter_child",

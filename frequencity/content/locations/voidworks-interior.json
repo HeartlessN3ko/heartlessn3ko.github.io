@@ -1575,6 +1575,7 @@
     },
     {
       "id": "dev_c",
+      "dialogue": "crowd_voidworks-interior#dev_c",
       "character": "staff_gamedev_c",
       "_note": "Judge round 5 (C.5): in the gap between the MEGA-BYTES and Mech Arena Sim cabinets he still covered the Mech Arena control panel from the Arcade stop. He now stands on the play floor's north end beside the Mech Arena cabinet, outside the Arcade view, turned toward the lobby. Earlier positions: wedged between cabinets, in front of Mech Arena, the build desk, the cabinet gap.",
       "at": [

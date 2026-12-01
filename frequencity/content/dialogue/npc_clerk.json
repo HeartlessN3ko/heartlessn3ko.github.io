@@ -60,7 +60,13 @@
     "skye": {
       "speaker": "clerk",
       "text": "Obviously she went to Tokyo Fashion Week. Didn’t tell anyone. Iconic. I’d do the same.",
-      "_note": "[CANDIDATE] Round 7 (judge N.7): the Tokyo joke no longer files sg_tokyo; a joke is not evidence. The sg_tokyo card stays in evidence.json, unused.",
+      "_note": "Round 7 (judge N.7) stopped filing sg_tokyo. Playtest 2026-11-30 (Skye): theory cards are guesses, not facts, but each one points the player at a place to go and check. It is filed again as an optional theory card that sends the player to the Port.",
+      "effects": [
+        {
+          "do": "giveEvidence",
+          "id": "sg_tokyo"
+        }
+      ],
       "end": true
     },
     "about": {

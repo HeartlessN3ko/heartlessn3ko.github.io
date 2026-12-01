@@ -613,6 +613,7 @@
     },
     {
       "id": "clerk_b",
+      "dialogue": "crowd_boutique-interior#clerk_b",
       "character": "staff_stealthglitter_b",
       "at": [
         6.6,
@@ -626,6 +627,7 @@
     },
     {
       "id": "clerk_c",
+      "dialogue": "crowd_boutique-interior#clerk_c",
       "character": "staff_stealthglitter_c",
       "at": [
         -6.4,
@@ -644,6 +646,7 @@
     },
     {
       "id": "shopper_moss",
+      "dialogue": "crowd_boutique-interior#shopper_moss",
       "character": "boutique_shopper_bitty",
       "_cast9": "Fix pass 9 (judge 8a: the moss body is the bar's bartender). This shopper is the white bitty body; see characters.json _cast9.",
       "_note": "Ambient shopper (existing Bitty civilian body). No lines, not clickable. Judge round 2: the store had only its three clerks.",
@@ -660,6 +663,7 @@
     },
     {
       "id": "shopper_patchwork",
+      "dialogue": "crowd_boutique-interior#shopper_patchwork",
       "character": "boutique_shopper_skyline",
       "_note": "Ambient shopper (existing Bitty civilian body). No lines, not clickable. Judge round 2: the store had only its three clerks.",
       "at": [
@@ -678,6 +682,7 @@
     },
     {
       "id": "shopper_lemo",
+      "dialogue": "crowd_boutique-interior#shopper_lemo",
       "character": "boutique_shopper_mintie",
       "_cast9": "Fix pass 9: the lemo body is the bar's talkable Regular; this shopper is mintie.",
       "_note": "Ambient shopper (existing Bitty civilian body). No lines, not clickable. Judge round 2: the store had only its three clerks.",

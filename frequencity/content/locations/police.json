@@ -94,8 +94,7 @@
       ]
     ],
     "talkPositions": [
-      "curb",
-      "street"
+      "curb"
     ],
     "greetings": [],
     "_greetings10": "Fix 10A: “We weren't programmed with very many dialogue options. That was one of them.” moved to the talkable door officer (dialogue/police_door_officer.json), so the pool is empty.",
@@ -132,47 +131,8 @@
         }
       },
       "links": [
-        {
-          "to": "street",
-          "label": "Across the street",
-          "dir": "back"
-        }
       ],
       "_note": "Judge round 3 (C.1): 5.6 m from the door plane (was 8.5), 3.6 m from the porch agents, just outside the canopy posts, doors centred; the walker lanes run behind this stop so nobody crosses the lens. Judge round 5 (A.8): lens 60 to 66 degrees so the whole PUBLIC HELP kiosk sign is inside the left edge (it read BLIC HELP), doors still centred."
-    },
-    {
-      "id": "street",
-      "label": "Across the street",
-      "camera": {
-        "position": [
-          100.9,
-          1.658,
-          -304.0
-        ],
-        "target": [
-          72,
-          4.2,
-          -305.2
-        ],
-        "fov": 36,
-        "yawRange": 70,
-        "portrait": {
-          "target": [
-            72,
-            5.6,
-            -305.2
-          ],
-          "fov": 54
-        }
-      },
-      "links": [
-        {
-          "to": "curb",
-          "label": "Front doors",
-          "dir": "forward"
-        }
-      ],
-      "_note": "Judge round 3 (C.1, A.1): narrower lens from the far kerb, so the station fills the frame, the pavement agents read and the road is a thin strip (the crooked lane bar is out of frame). Judge round 5 (A.8): 4 m along the far kerb, so the canopy column (x 75.2) no longer lines up with the end of the PUBLIC HELP sign (it read PUBLIC HEL)."
     }
   ],
   "hotspots": [
@@ -198,6 +158,7 @@
   "npcs": [
     {
       "id": "help_reader",
+      "dialogue": "crowd_police#help_reader",
       "character": "police_street_reader",
       "at": [
         72.6,

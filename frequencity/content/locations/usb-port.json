@@ -601,6 +601,8 @@
     },
     {
       "id": "arr_queue_a",
+      "positions": ["desk"],
+      "dialogue": "crowd_usb-port#arr_queue_a",
       "character": "port_traveller_lavi",
       "_cast9": "Judge round 8: was the bar's mintie patron; now a Port-only traveller body so the Port extras are not the bar and boutique cast.",
       "at": [
@@ -650,6 +652,8 @@
     },
     {
       "id": "claim_pass_a",
+      "positions": ["claim"],
+      "dialogue": "crowd_usb-port#claim_pass_a",
       "character": "port_traveller_nox",
       "_cast9": "Judge round 8: was the boutique's moss shopper; now a Port-only traveller.",
       "at": [

@@ -317,6 +317,7 @@
   "npcs": [
     {
       "id": "window_viewer_a",
+      "dialogue": "crowd_museum#window_viewer_a",
       "character": "museum_street_lemo",
       "at": [
         -307,
@@ -332,6 +333,8 @@
     },
     {
       "id": "door_visitor_c",
+      "positions": ["street"],
+      "dialogue": "crowd_museum#door_visitor_c",
       "character": "museum_street_bitty",
       "at": [
         -302.2,
@@ -345,6 +348,7 @@
     },
     {
       "id": "window_viewer_b",
+      "dialogue": "crowd_museum#window_viewer_b",
       "character": "museum_street_skyline",
       "at": [
         -296.5,

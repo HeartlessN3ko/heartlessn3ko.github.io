@@ -750,6 +750,7 @@
     },
     {
       "id": "engineer_b",
+      "dialogue": "crowd_studio-interior#engineer_b",
       "character": "staff_audioengineer_b",
       "_note": "Moved 2026-11-20 from (2.35, -6.05), where it stood straight behind the headphones (the Playback equipment stop's subject) and its head poked over the console. Now on open floor by the listening wall, looking at the console. Judge round 3: moved 0.4 m back to (4.6, -6.6) so he is fully out of the new Headphones view (he was cut by its right edge) and still in the Mixing console view.",
       "_seat": "Fix round 7b (judge 7f: the mixing-console chair stood empty with the engineer standing by the wall). Seated in the console chair (seat top 0.50 at x -0.25..0.25, z -3.25..-2.8, console top 0.89 from z -3.75), facing the desk, hands on the faders (pose mouse + sit). Seated y = seat - 0.2 x authored height 1.3, + 0.05 so the hands clear the console.",
@@ -784,6 +785,7 @@
     },
     {
       "id": "guest",
+      "dialogue": "crowd_studio-interior#guest",
       "character": "studio_guest",
       "_note": "Ambient (N6e): a client waiting on the right-hand lounge cushion (top 0.596, z -4.985..-4.275), same seat line as the crowd guest on the left cushion. Judge round 2 blocker: `seated: true` is the pre-posed Skye rig flag and froze this Bitty's legs straight through the cushion; the plain `sit` pose bends hips and knees. No lines, not clickable.",
       "at": [
@@ -799,6 +801,8 @@
     },
     {
       "id": "visitor",
+      "positions": ["headphones"],
+      "dialogue": "crowd_studio-interior#visitor",
       "_note": "Judge round 3: the right half of the Entry view was 4 m x 4 m of bare floor. An ambient visitor (no lines, not clickable) looks at the album wall there, clear of every stop sight line.",
       "character": "studio_visitor",
       "_fix9": "Fix 9B (judge 8f nit: bar_patron_sunny stood here and in the museum, and sunny is also the lounge guest's body): a studio-owned visitor on the lavi body.",

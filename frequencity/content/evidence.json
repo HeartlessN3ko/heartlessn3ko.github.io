@@ -132,7 +132,8 @@
   "vw_rival": {
     "kind": "theory",
     "title": "Rival publisher theory",
-    "description": "The Voidworks developer is sure a rival publisher poached Skye. Evidence offered: “vibes”, and a competitor’s logo he finds suspicious.",
+    "description": "The Voidworks developer is sure a rival publisher poached Skye. Evidence offered: “vibes”, and a competitor’s logo he finds suspicious. Worth checking: Savage Cat Productions by the studio, where her last render batch went.",
+    "_playtest2": "Playtest 2026-11-30 (Skye): theory cards are guesses, not facts, but each one points the player at a place to go and check.",
     "source": "Voidworks Game Labs",
     "boardImage": "assets/evidence/vw_rival.jpg",
     "image": "assets/evidence/vw_rival.jpg"
@@ -140,7 +141,8 @@
   "sg_tokyo": {
     "kind": "theory",
     "title": "Tokyo Fashion Week theory",
-    "description": "The boutique clerk thinks Skye flew to Tokyo Fashion Week without telling anyone. The clerk would have.",
+    "description": "The boutique clerk thinks Skye flew to Tokyo Fashion Week without telling anyone. The clerk would have. Worth checking: the Port. If she flew anywhere, someone there saw her go.",
+    "_playtest2": "Playtest 2026-11-30 (Skye): theory cards are guesses, not facts, but each one points the player at a place to go and check.",
     "source": "Stealth & Glitter",
     "boardImage": "assets/evidence/sg_tokyo.jpg",
     "image": "assets/evidence/sg_tokyo.jpg"

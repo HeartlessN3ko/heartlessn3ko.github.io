@@ -117,7 +117,13 @@
     "proof": {
       "speaker": "dev",
       "text": "Proof? Their logo changed last week. Nobody changes a logo unless they’re hiding something. Or rebranding. Which is hiding something.",
-      "_note": "[CANDIDATE] Round 7 (judge N.7): the rival-publisher joke no longer files vw_rival; a joke is not evidence. The vw_rival card stays in evidence.json, unused.",
+      "_note": "Round 7 (judge N.7) stopped filing vw_rival. Playtest 2026-11-30 (Skye): theory cards are guesses, not facts, but each one points the player at a place to go and check. It is filed again as an optional theory card that sends the player to Savage Cat Productions.",
+      "effects": [
+        {
+          "do": "giveEvidence",
+          "id": "vw_rival"
+        }
+      ],
       "end": true
     },
     "renders": {

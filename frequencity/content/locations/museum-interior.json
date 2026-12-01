@@ -1138,6 +1138,7 @@
     },
     {
       "id": "visitor_generals",
+      "dialogue": "crowd_museum-interior#visitor_generals",
       "character": "museum_visitor_mintie",
       "_fix9": "Fix 9B (judges 8c/8f: the museum stood the bar's bar_patron_* models): every museum visitor now uses a museum-owned character key, and the duplicate dusk body (visitor_codex, also the AI Pages reader) is now moss.",
       "_note": "Ambient visitor by the notes wall, looking toward the Melaninated case. Seen from Front desk, The AI Pages and Melaninated, never in front of an exhibit. No lines, not clickable.",
@@ -1154,6 +1155,7 @@
     },
     {
       "id": "visitor_tv",
+      "dialogue": "crowd_museum-interior#visitor_tv",
       "character": "museum_visitor_lavi",
       "_note": "Ambient visitor watching the Agents of Chaos TV (judge round 6: at the notes wall it stood behind visitor_generals and the two read as one figure, and the TV stop showed nobody). Right of the screen against the wainscot, half turned to it, 2.6 m from the stop so it does not cover the lens. No lines, not clickable.",
       "_fix8": "Fix round 8 (judge 8f: 3.1 m from the TV stop with its back turned, it filled the right 20% of that frame and was cut by the edge; the TV wall is only 3.1 m from the stop, so anyone there is a cut foreground figure). Moved right of the TV stop's frame, turned to the screen; seen watching from the Codex stop.",
@@ -1171,6 +1173,7 @@
     },
     {
       "id": "visitor_studies",
+      "dialogue": "crowd_museum-interior#visitor_studies",
       "character": "museum_visitor_pip",
       "at": [
         -4.4,
@@ -1188,6 +1191,7 @@
     },
     {
       "id": "visitor_pages",
+      "dialogue": "crowd_museum-interior#visitor_pages",
       "character": "museum_visitor_sunny",
       "_note": "Ambient visitor between the Codex and case 03, waving to visitor_print 0.85 m away. Judge round 5: at (-1.4, -4.6) she covered the \"01 / THE CODEX OF HUMANITY\" plinth band from The AI Pages. Seen left of case 03 from Second Brain and right of the Codex plinth from The AI Pages, outside the Codex stop's frame and 0.9 m off its walk to Oracle. No lines, not clickable.",
       "at": [
@@ -1205,6 +1209,7 @@
     },
     {
       "id": "visitor_print",
+      "dialogue": "crowd_museum-interior#visitor_print",
       "character": "museum_visitor_skyline",
       "at": [
         2.0,
@@ -1222,6 +1227,7 @@
     },
     {
       "id": "visitor_realm_a",
+      "dialogue": "crowd_museum-interior#visitor_realm_a",
       "character": "museum_visitor_peachy",
       "at": [
         -1.8,
@@ -1277,6 +1283,7 @@
     },
     {
       "id": "visitor_codex",
+      "dialogue": "crowd_museum-interior#visitor_codex",
       "character": "museum_visitor_moss",
       "_note": "[N6e] Ambient visitor (existing bitty body). No lines, not clickable.",
       "_fix8": "Fix round 8 (judge 8f: at the counter's left end, 2.7 to 3 m from The Realm stop, it took the left quarter of the frame and was cut by its edge). Moved to the east wall past the plant, outside that frame, turned to the map; seen from the Oracle stop.",

@@ -80,7 +80,7 @@
       ]
     ],
     "talkPositions": [
-      "street"
+      "door"
     ],
     "_greetings9": "Pre-round-9: “Sometimes you can hear the bass from this pavement.” moved to the talkable resident right of the studio doors (dialogue/studio_street_resident.json).",
     "greetings": [
@@ -128,58 +128,11 @@
       },
       "links": [
         {
-          "to": "street",
+          "to": "door",
           "label": "Chaos Design Studios",
           "dir": "left",
-          "transition": "cut"
-        },
-        {
-          "to": "savage",
-          "label": "Savage Cat Productions",
-          "dir": "right",
-          "transition": "cut"
-        }
-      ]
-    },
-    {
-      "id": "street",
-      "label": "Chaos Design Studios",
-      "camera": {
-        "_note": "Crown tower (FD_13) from the pavement, 16 m back: the entrance block, the ChaosDesigned screens either side of the doors and the tower rising out of the top. Eye 1.556 = sidewalk 0.306 + 1.25 (fix round 6b: raised from 1.15 to the 1.25 eye rule). Ship round 1: tipped up (target y 3.6 to 4.4) so less empty paving fills the bottom of the frame.",
-        "position": [
-          -15,
-          1.556,
-          3
-        ],
-        "target": [
-          -15,
-          4.4,
-          -13
-        ],
-        "fov": 60,
-        "yawRange": 60,
-        "portrait": {
-          "target": [
-            -16.0,
-            4.4,
-            -13
-          ],
-          "fov": 70,
-          "_fix9": "Pre-round-9: 0.4 m left so the visitor on the Crown side stands wholly outside the right edge instead of half cut by it; the sign keeps its margins.",
-          "_note": "Phone (ship round 1): the ChaosDesigned canopy sign was cut by the right edge. Now centred on the sign with the doors and the left screen below it; the Audio Chaos screen falls outside a portrait frame at this distance."
-        }
-      },
-      "links": [
-        {
-          "to": "door",
-          "label": "Front doors",
-          "dir": "forward"
-        },
-        {
-          "to": "towers",
-          "label": "EQ towers",
-          "dir": "back",
-          "transition": "cut"
+          "transition": "cut",
+          "_playtest2": "Playtest 2026-11-30: the street stop is cut (approved by Skye), so this links straight to the next stop."
         },
         {
           "to": "savage",
@@ -220,9 +173,11 @@
       },
       "links": [
         {
-          "to": "street",
-          "label": "Chaos Design Studios",
-          "dir": "back"
+          "to": "towers",
+          "label": "EQ towers",
+          "dir": "back",
+          "transition": "cut",
+          "_playtest2": "Playtest 2026-11-30: the street stop is cut (approved by Skye), so this links straight to the next stop."
         },
         {
           "to": "savage",
@@ -265,10 +220,11 @@
       },
       "links": [
         {
-          "to": "street",
+          "to": "door",
           "label": "Chaos Design Studios",
-          "dir": "left",
-          "transition": "cut"
+          "dir": "forward",
+          "transition": "cut",
+          "_playtest2": "Playtest 2026-11-30: the street stop is cut (approved by Skye), so this links straight to the next stop."
         },
         {
           "to": "towers",
@@ -330,13 +286,11 @@
   "npcs": [
     {
       "id": "door_a",
+      "positions": ["door"],
+      "dialogue": "crowd_studio#door_a",
       "_note": "Two neighbours chatting under the Crown canopy in front of the left album bay. Judge round 5 (Ch.5): moved in from the forecourt corner so the Front doors stop has its people in frame.",
       "character": "studio_street_dusk",
-      "at": [
-        -18.0,
-        0.7,
-        -12.5
-      ],
+      "at": [-18.074, 0.7, -12.497],
       "facing": 110,
       "_at": "Fix round 7b (judge 7b: the two door bitties overlapped and were cut by the frame). On the entrance landing (top 0.70, z -12.25..-12.8) in front of the left bay, 0.9 m apart and turned to each other, so both stand whole in the Front doors frame.",
       "pose": "explain",
@@ -344,12 +298,10 @@
     },
     {
       "id": "door_b",
+      "positions": ["door"],
+      "dialogue": "crowd_studio#door_b",
       "character": "studio_street_peachy",
-      "at": [
-        -16.85,
-        0.7,
-        -12.55
-      ],
+      "at": [-16.776, 0.7, -12.553],
       "facing": -110,
       "floorContact": true,
       "_fix9": "Pre-round-9: 0.25 m toward the doors so the phone frame at Front doors holds it whole (its arm was cut at the left edge)."
@@ -374,13 +326,11 @@
     },
     {
       "id": "chat_a",
+      "positions": ["savage"],
+      "dialogue": "crowd_studio#chat_a",
       "_note": "Two neighbours on the Silver forecourt in front of the right-hand bay, inside the frame and clear of the line from the stop to the entry log panel. Ship round 1: 1 m left, so the right-hand one is no longer cut by the frame edge.",
       "character": "studio_street_nox",
-      "at": [
-        20.0,
-        0.3,
-        -11.8
-      ],
+      "at": [20.22, 0.3, -11.731],
       "facing": -120,
       "_at": "Fix round 7b (judge 7b: on the Savage Cat stop this pair was cut by the bottom edge, heads and shoulders only). 1.3 m further back, on the pavement just short of the entrance steps (z -12.2), so both stand whole right of the entry log.",
       "pose": "explain",
@@ -388,17 +338,17 @@
     },
     {
       "id": "chat_b",
+      "positions": ["savage"],
+      "dialogue": "crowd_studio#chat_b",
       "character": "studio_street_bitty",
-      "at": [
-        19.2,
-        0.3,
-        -12.05
-      ],
+      "at": [18.98, 0.3, -12.119],
       "facing": 60,
       "floorContact": true
     },
     {
       "id": "crown_a",
+      "positions": ["door"],
+      "dialogue": "crowd_studio#crown_a",
       "character": "studio_street_mintie",
       "at": [
         -10.5,
@@ -412,6 +362,8 @@
     },
     {
       "id": "crown_b",
+      "positions": ["door"],
+      "dialogue": "crowd_studio#crown_b",
       "character": "staff_audioengineer_c",
       "at": [
         -11.7,
@@ -423,6 +375,8 @@
     },
     {
       "id": "silver_a",
+      "positions": ["savage"],
+      "dialogue": "crowd_studio#silver_a",
       "character": "staff_audioengineer_b",
       "_fix8": "Fix round 8 (judge 8b: all nine bystanders were bar-patron bodies). This one and crown_b are now studio engineers (staff_audioengineer_b, _c) outside their own building.",
       "at": [
@@ -439,6 +393,8 @@
     },
     {
       "id": "silver_b",
+      "positions": ["savage"],
+      "dialogue": "crowd_studio#silver_b",
       "character": "studio_street_lavi",
       "at": [
         13.7,

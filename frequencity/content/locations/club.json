@@ -53,47 +53,6 @@
         "_portrait_note": "2026-11-20 judge round 3: the phone frame cut the marquee to \"THE SUN\". 2026-11-21 judge round 4: still cropped; no phone frame holds the 20 m facade square on, so the phone stop stands on the far pavement east of the beacon and looks along the facade: the whole fascia name, the doors and the three posters in one frame. Judge round 5: the facade sat small in the middle third behind a lamp post with 40% empty road below. The phone stop stands 1.5 m further along the far pavement, clear of the lamp, with a tighter lens: the whole name, the doors and the three posters fill the middle of the frame."
       },
       "links": [
-        {
-          "to": "doors",
-          "label": "Club doors",
-          "dir": "forward",
-          "transition": "cut"
-        }
-      ]
-    },
-    {
-      "id": "doors",
-      "label": "Club doors",
-      "camera": {
-        "position": [
-          402.4,
-          1.61,
-          -271.0
-        ],
-        "target": [
-          403.0,
-          2.3,
-          -266.4
-        ],
-        "fov": 62,
-        "yawRange": 60,
-        "portrait": {
-          "target": [
-            402.75,
-            2.0,
-            -266.4
-          ],
-          "fov": 80
-        },
-        "_note": "Fix pass 10 (judge 9d: the only talkable, the regular by the doors, was 8.3 m away across the road and about 40 px tall on phone). A second stop on the club pavement at the kerb (pavement 0.36, kerb z -271.3), 3.2 m from the regular and 4.8 m from the doors, facing the arched doors with the regular beside them."
-      },
-      "links": [
-        {
-          "to": "street",
-          "label": "Across the street",
-          "dir": "back",
-          "transition": "cut"
-        }
       ]
     }
   ],
@@ -108,8 +67,7 @@
         -265.62
       ],
       "positions": [
-        "street",
-        "doors"
+        "street"
       ],
       "action": {
         "do": "travel",
@@ -159,8 +117,7 @@
       "floorContact": true,
       "dialogue": "club_street_regular",
       "positions": [
-        "street",
-        "doors"
+        "street"
       ],
       "_fix9": "Pre-round-9 (judge 8d: the street's only interaction was the door). A regular waits on the club pavement just right of the doors (clear of their leaves and the Enter marker), facing you, 1.5 m from the walker lane. The stop stands in the far lane to hold the whole facade, so the nearest pavement is 8.3 m away. Speaks the greetings-pool line about one more song (moved out of the pool)."
     }

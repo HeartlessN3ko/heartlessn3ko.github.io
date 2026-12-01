@@ -166,52 +166,8 @@
         }
       },
       "links": [
-        {
-          "to": "tower",
-          "transition": "cut",
-          "label": "The tower",
-          "dir": "back"
-        }
       ],
       "_note": "Judge round 3: doors centred at 4.15 m with the look lowered to the door middle (less bare soffit); three agents on the landing (two left of the doors, one at the rail), none closer than 2.8 m or crossing another; walkers climb the stair to the doors."
-    },
-    {
-      "id": "tower",
-      "label": "The tower",
-      "camera": {
-        "position": [
-          -125,
-          1.631,
-          -185
-        ],
-        "target": [
-          -46,
-          46,
-          -183
-        ],
-        "fov": 78,
-        "yawRange": 60,
-        "_round7": "Judge round 7 (C.1): the stop stood in the carriageway and the crown was cut. It now stands on the plaza paving (0.381) at the far end of the tree avenue west of the tower, 79 m from its axis, eye 1.25: the whole tower, crown to plinth, is centred between the avenue's trees. The Front doors link stays a cut.",
-        "_round5": "Judge round 5 (C.1): the tower top was out of frame. The tower is about 218 m tall and the street is narrow, so its crown cannot fit from street level without looking almost straight up; the lens widens 4 degrees and lifts to about 18 degrees of pitch so more of the drum rises above the canopy while the verticals stay near upright.",
-        "portrait": {
-          "target": [
-            -46,
-            70,
-            -183
-          ],
-          "fov": 96
-        },
-        "_fix10": "Fix 10A (judge 9a Ch.5: no bitty in frame): aimed 5 degrees lower with a 6 degree wider lens, so the crown stays whole and the plaza paving in front shows the two pairs of residents up the avenue."
-      },
-      "links": [
-        {
-          "to": "approach",
-          "transition": "cut",
-          "label": "Front doors",
-          "dir": "forward"
-        }
-      ],
-      "_note": "Judge round 3 (C.1): pitch cut from about 30 to 14 degrees, so verticals stay upright; the plinth, stair, entrance canopy and lower tower fill the frame and the tower rises out of the top, no grazing facade in the corner."
     }
   ],
   "hotspots": [

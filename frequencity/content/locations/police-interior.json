@@ -772,6 +772,7 @@
     },
     {
       "id": "officer_c",
+      "dialogue": "crowd_police-interior#officer_c",
       "character": "staff_policeofficer_c",
       "at": [
         9.05,
@@ -779,9 +780,7 @@
         -6.95
       ],
       "facing": -105,
-      "positions": [
-        "evidence-board"
-      ],
+      "positions": ["notices"],
       "pose": "explain",
       "_note": "Judge round 5: two officers stood under the middle of the evidence board, cropped at the shins, and outweighed the board. Neither speaks, so both are hidden at the Evidence board stop (board_officer and officer_c) and the board has the frame to itself.",
       "hideAt": [
@@ -790,15 +789,12 @@
     },
     {
       "id": "desk_officer",
+      "dialogue": "crowd_police-interior#desk_officer",
       "character": "staff_policeofficer_c",
       "height": 1.24,
       "_fix9": "Fix 9B (2026-11-22, judge 8f: police read as cloned from five bodies, 13 bitties and 2 voices): the lobby now shows all three officer uniforms (chief, rookie, this desk officer) instead of two navy twins.",
       "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
-      "at": [
-        -6.6,
-        0,
-        -5.3
-      ],
+      "at": [-6.835, 0, -5.047],
       "facing": -15,
       "pose": "explain",
       "positions": [
@@ -811,6 +807,7 @@
     },
     {
       "id": "records_officer",
+      "dialogue": "crowd_police-interior#records_officer",
       "character": "police_officer_a",
       "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
       "at": [
@@ -829,6 +826,7 @@
     },
     {
       "id": "intake_clerk",
+      "dialogue": "crowd_police-interior#intake_clerk",
       "character": "police_records_clerk",
       "_fix9": "Fix 9B (2026-11-22, judge 8f: police read as cloned from five bodies, 13 bitties and 2 voices): a civilian records clerk (lemo body), so the same white-cap officer no longer repeats at the desks and the dispatch desk.",
       "_note": "Fix round 7b (judge 7f Ch.6: the second records chair was empty). Ambient officer, no lines, not clickable. Typing at the front records desk (the Shift handover terminal): seated in its chair (seat top 0.49, centre (-5.2, -5.95)), hands on the keyboard (top 0.77, x -5.8..-5.5, z -6.55). Same seat and hand fit as the records officer behind him.",
@@ -840,9 +838,7 @@
       "facing": 180,
       "pose": "idle",
       "_round8": "Fix round 8 (judges 8a/8f A.3 blocker: hovering over the chair, the left armrest through the thigh, boots in the air). Seated at the 1.25 cast size a Bitty's boots hang 0.2 m above the floor on these 0.50 m chairs, so he now stands and types at the Shift handover keyboard (x -5.8..-5.5, front desk edge z -6.34), beside the chair on its free side (left armrest x -5.51), clear of it.",
-      "positions": [
-        "desks"
-      ],
+      "positions": ["entrance"],
       "_fix10": "Fix 10A (judge 9a A.3 blocker: from the Records desks stop the chair at (-5.2, -5.95) stood in front of him, so his legs read through its seat and his typing hands stopped short of the keyboard). Standing clear of the chair (seat x -5.45..-4.95; his body x -6.32..-5.58), no longer typing, and hidden at the Records desks stop: the chair stands between that stop and any spot at this keyboard, and on the chair's other side he filled a third of the frame 1.9 m from the lens. Seen at the desk from the Lobby.",
       "hideAt": [
         "desks"
@@ -850,6 +846,7 @@
     },
     {
       "id": "visitor",
+      "dialogue": "crowd_police-interior#visitor",
       "character": "police_visitor",
       "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
       "at": [
@@ -864,6 +861,7 @@
     },
     {
       "id": "waiting_visitor",
+      "dialogue": "crowd_police-interior#waiting_visitor",
       "character": "police_visitor_b",
       "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
       "at": [
@@ -882,6 +880,7 @@
     },
     {
       "id": "dispatcher",
+      "dialogue": "crowd_police-interior#dispatcher",
       "character": "police_officer_b",
       "_note": "Judge round 4 (A.2, Ch.6): the police desks are not refitted to Bitty proportions (keyboard top 0.81 m), so a seated or standing Bitty cannot type at them. He stands at the far side of the dispatch console, beside its monitor, turned to the room and talking it through, so no hand floats over a keyboard.",
       "at": [
@@ -903,6 +902,7 @@
     },
     {
       "id": "board_officer",
+      "dialogue": "crowd_police-interior#board_officer",
       "character": "police_officer_b",
       "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
       "at": [
@@ -915,9 +915,7 @@
       "_fix9": "Fix 9B (2026-11-22, judge 8f: police read as cloned from five bodies, 13 bitties and 2 voices): at (9.25, -10.4) he was cut by the left frame edge. 0.3 m along each wall into the corner past the board's left end, he stands whole at the left of the frame; every card stays clear.",
       "pose": "explain",
       "_round8": "Fix round 8 (judges 8a/8f: in front of the board his head covered the ROUTE TRACE card). He stands in the corner past the board's left end (cards z -9.4..-6.5; walls x 9.88 and z -10.9), beside the potted plant (at 9.1, -9.8, not in it), turned three-quarters to the stop; every card and label stays clear.",
-      "positions": [
-        "evidence-board"
-      ],
+      "positions": ["investigations"],
       "_note2": "Fix round 6b (judge 6f: nobody was visible at the Evidence board stop). Shown again, now at the board's left end below the Lost packets panel, turned to the stop and talking it through; the three case panels above stay clear.",
       "_note3": "Fix round 6b check: at (8.75, -9.45) the officer stood 2.6 m from the lens in front of the plant, cut at the bottom-left. Now at the board itself under its left card, in profile, reading toward the Missing user card; the head stays below the board.",
       "hideAt": [
@@ -927,6 +925,7 @@
     },
     {
       "id": "investigator_a",
+      "dialogue": "crowd_police-interior#investigator_a",
       "character": "police_officer_a",
       "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",
       "at": [
@@ -962,6 +961,7 @@
     },
     {
       "id": "interview_officer",
+      "dialogue": "crowd_police-interior#interview_officer",
       "character": "police_officer_b",
       "height": 1.22,
       "_note": "[N6e] Ambient officer or visitor (existing staff and civilian bodies). No lines, not clickable.",

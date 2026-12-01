@@ -145,54 +145,6 @@
         }
       },
       "links": [
-        {
-          "to": "approach",
-          "label": "Across the street",
-          "dir": "back"
-        }
-      ]
-    },
-    {
-      "id": "approach",
-      "label": "Across the street",
-      "camera": {
-        "_note": "Judge round 3: moved 2.2 m nearer and tipped down so the frontage fills the frame instead of the bottom third of empty asphalt.",
-        "position": [
-          330,
-          1.52,
-          -152.6
-        ],
-        "_target": "Fix round 7b (judge 7b: the bottom 12% was a bare dark road band). Tipped up 5 degrees: the frontage drops into the middle of the frame and the near road band leaves the bottom edge.",
-        "target": [
-          330,
-          5.6,
-          -167.7
-        ],
-        "fov": 58,
-        "yawRange": 75,
-        "portrait": {
-          "_note": "Fix round 6b (judge 6b: on phone the F-22 statue and both facade screens were lost). Phone steps back 2 m to the far pavement (floor 0.374) and widens so the statue and its label, the Squad Dungeon board, the doors and the Mech Arena screen all fit.",
-          "_fix8": "Fix round 8 (judge 8b: on phone the building filled only the middle third and half the screen was bare asphalt). Phone stands on the near side of the road (road 0.27, eye 1.52) 2.6 m nearer, tipped up with a narrower lens: the frontage fills the width, the road is a band at the bottom.",
-          "position": [
-            329.8,
-            1.52,
-            -153.2
-          ],
-          "target": [
-            329.8,
-            4.6,
-            -167
-          ],
-          "fov": 88,
-          "_fov": "Fix round 6b check: at fov 100 the plinth's west end and the start of its label were still cut on a 375x812 phone; the pavement ends at z -150.5 (an awning behind), so the view widens instead of stepping back."
-        }
-      },
-      "links": [
-        {
-          "to": "street",
-          "label": "Front doors",
-          "dir": "forward"
-        }
       ]
     }
   ],
@@ -218,13 +170,10 @@
   "npcs": [
     {
       "id": "chat_a",
+      "dialogue": "crowd_voidworks#chat_a",
       "character": "staff_gamedev_b",
       "_fix8": "Fix round 8 (judge 8b: every bystander here was a bar-patron body, the same set as outside the EQ towers). Two of the door bitties are now Voidworks developers on a break (staff_gamedev_b, staff_gamedev_c); the outer bitty of each group moved 0.4 m inward so the phone frame holds both groups.",
-      "at": [
-        332.5,
-        0.362,
-        -167.3
-      ],
+      "at": [332.817, 0.362, -167.406],
       "facing": -35,
       "_note5": "Fix round 7b: the Front doors stop moved to 4.9 m. All four door bitties now stand against the facade (z -167.0..-167.3, facade z -167.6), the nearest 4.2 m from the lens so they show head to foot, outside the doors and clear of the canopy posts (x 327.4 and 332.6, z -165.5) on every sight line.",
       "pose": "wave",
@@ -235,12 +184,9 @@
     },
     {
       "id": "chat_b",
+      "dialogue": "crowd_voidworks#chat_b",
       "character": "voidworks_street_mintie",
-      "at": [
-        331.9,
-        0.362,
-        -167.1
-      ],
+      "at": [331.583, 0.362, -166.994],
       "facing": -100,
       "floorContact": true,
       "pose": "talk",
@@ -248,6 +194,7 @@
     },
     {
       "id": "pair_a",
+      "dialogue": "crowd_voidworks#pair_a",
       "_fix8": "See chat_a (fix round 8).",
       "_note": "See chat_a (ship round 1).",
       "character": "staff_gamedev_c",
@@ -281,6 +228,7 @@
     },
     {
       "id": "bench_a",
+      "dialogue": "crowd_voidworks#bench_a",
       "character": "voidworks_street_patchwork",
       "at": [
         336.4,
@@ -295,6 +243,7 @@
     },
     {
       "id": "bench_b",
+      "dialogue": "crowd_voidworks#bench_b",
       "character": "voidworks_street_lemo",
       "at": [
         337.7,
@@ -307,6 +256,7 @@
     },
     {
       "id": "plane_fan",
+      "dialogue": "crowd_voidworks#plane_fan",
       "character": "voidworks_street_pip",
       "at": [
         326.3,

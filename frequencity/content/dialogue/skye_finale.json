@@ -1,6 +1,8 @@
 {
   "_note": "Rooftop reunion, on rails (items 121, 126, 130): once the roof door opens the conversation plays by itself. autoAdvance holds each line for its reading time plus `hold` seconds (tree default, or the node's own); the player can still click ahead. Everything the player says is a detective line in the dialogue box; the opening scene-setter is the only narration. The ketchup and Petpet Park branches are gone (items 123, 125): the stain is now found on the stairs, and 'We thought you were missing' is the one thing the player says first. The finale effect on `end` starts the credits. Nodes marked [CANDIDATE] wait for Skye's approval.",
   "autoAdvance": true,
+  "thoughtPlacement": "center",
+  "_playtest2": "Playtest 2026-11-30 (Skye): the detective's thoughts here are internal, never said to Skye, and sit centred on screen for the ending.",
   "hold": 0.4,
   "start": "a",
   "nodes": {
