@@ -47,7 +47,9 @@
       "speaker": "detective",
       "text": "I looked at my coat. Then at her.",
       "hold": 0.8,
-      "next": "know"
+      "next": "know",
+      "thought": true,
+      "_playtest": "Playtest 2026-11-30 item 1.3: internal monologue, so it uses the brown monologue caption (it rendered as the detective speaking)."
     },
     "know": {
       "speaker": "skye",
@@ -96,7 +98,9 @@
           "do": "finale"
         }
       ],
-      "end": true
+      "end": true,
+      "thought": true,
+      "_playtest": "Playtest 2026-11-30 item 1.3: internal monologue, so it uses the brown monologue caption (it rendered as the detective speaking)."
     }
   }
 }

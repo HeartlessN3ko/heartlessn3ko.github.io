@@ -48,9 +48,14 @@
         1.125
       ],
       "yaw": -90,
-      "video": "assets/video/clockwork-dance.mp4#t=11",
+      "video": "assets/video/clockwork-dance.mp4",
       "poster": "assets/video/clockwork-dance.jpg",
-      "_video": "2026-11-21: Skye asked for about 11 s in."
+      "_video": "2026-11-21: Skye asked for about 11 s in.",
+      "loop": [
+        30,
+        45
+      ],
+      "_playtest5": "Playtest 2026-11-30 item 5: each video plays in one place only; the Agents of Chaos opening plays only on the living room TV, looping a muted mid-film segment. Clockwork Dance now plays only here, looping 30-45 s (the full crowd dance)."
     }
   ],
   "models": [
@@ -421,7 +426,7 @@
   "npcs": [
     {
       "id": "bartender",
-      "character": "bartender",
+      "character": "smarter_child",
       "at": [
         1.7,
         0,
@@ -434,7 +439,8 @@
         "entrance",
         "counter"
       ],
-      "_note": "Round 2: 0.6 m along the back bar from his old mark, so SmarterChild and he read as two people from the door and he stands within 4.5 m of the counter stop."
+      "_note": "Round 2: 0.6 m along the back bar from his old mark, so SmarterChild and he read as two people from the door and he stands within 4.5 m of the counter stop.",
+      "_playtest": "Playtest 2026-11-30 item 1.4: SmarterChild is the bartender (Skye: he always has been). He takes the bartender mark and the bartender conversation; the separate stool NPC (smarter_child) and the generic Bitty bartender are removed. id stays \"bartender\" so leads and the arrival greeting keep working."
     },
     {
       "id": "regular",
@@ -452,25 +458,6 @@
       ],
       "_at8": "2026-11-22 judge round 8: in profile at the Booths stop (face 102 degrees). He sits at the aisle end of the bench, turned toward the room and the Booths stop.",
       "_at10": "Fix pass 10 (judge 9e blocker): seated turned toward the room, his thighs passed through the booth's wooden end panel (x -5.7). The benches face along z, so a properly seated body is always in profile from the Booths stop; he now stands in the aisle at the open end of his booth, 0.25 m clear of the end panel, and turns to the player on arrival."
-    },
-    {
-      "id": "smarter_child",
-      "character": "smarter_child",
-      "dialogue": "npc_smarterchild",
-      "_note": "[N6c] Lines are Skye's (dialogue/npc_smarterchild.json). 2026-11-21 judge round 6: a retired patron who asks for refills stood behind the bar on the staff side. He now sits on the customer side, on the bar stool measured at (1.53, -1.03), seat top 0.57; a sitting Bitty's thighs are 0.20 m above its origin, so y 0.37. Half turned from the counter toward the room.",
-      "at": [
-        1.53,
-        0.37,
-        -1.03
-      ],
-      "facing": 205,
-      "_facing10": "Fix pass 10 (judge 9e C.4: side-on at the Bar counter stop, where he is talked to). Turned on the stool 34 degrees off the Bar counter lens; from the Doorway he is now in profile at the right, so he no longer competes with the bartender.",
-      "_facing9": "Fix pass 9 (judge 8e C.1: from the Doorway his back filled the centre-right of the arrival frame). He turns on the stool to face the room, three-quarter to both the Doorway (70 degrees) and the Bar counter (65 degrees), where he is talked to.",
-      "pose": "sit",
-      "talkMarkerHeight": 0.8,
-      "positions": [
-        "counter"
-      ]
     },
     {
       "id": "patron_nox",

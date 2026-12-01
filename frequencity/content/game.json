@@ -153,5 +153,15 @@
   "config": {
     "_roofCode": "Skye 2026-11-20: random four digits; each essential clue E1-E4 carries one, in order.",
     "roofCode": "7756"
+  },
+  "endingPrompt": {
+    "_note": "Playtest 2026-11-30 item 2.3: shown before travelling to the ending location; the case only ends when the player chooses.",
+    "location": "rooftop",
+    "kicker": "End the case?",
+    "title": "This ends the case",
+    "text": "Going up to the roof finishes the investigation. Explore more of Frequen City first?",
+    "progress": "About Skye: {found} of {total} found.",
+    "stay": "Explore more",
+    "go": "Go to the rooftop"
   }
 }

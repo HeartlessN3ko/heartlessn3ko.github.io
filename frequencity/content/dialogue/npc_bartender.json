@@ -47,12 +47,12 @@
   ],
   "nodes": {
     "hello": {
-      "speaker": "bartender",
+      "speaker": "smarter_child",
       "text": "A detective. In my bar. Sit anywhere that isn’t sticky. What brings you in?",
       "next": "a"
     },
     "a": {
-      "speaker": "bartender",
+      "speaker": "smarter_child",
       "text": "What’ll it be? Information costs extra. Gossip is free.",
       "next": "menu"
     },
@@ -102,17 +102,17 @@
       ]
     },
     "skye": {
-      "speaker": "bartender",
+      "speaker": "smarter_child",
       "text": "Lots of people come through. I’d need more than a name to go on.",
       "end": true
     },
     "pickup": {
-      "speaker": "bartender",
+      "speaker": "smarter_child",
       "text": "Big smile. Picked up her food and snacks, then walked off toward Frequency Tower.",
       "next": "leevee"
     },
     "leevee": {
-      "speaker": "bartender",
+      "speaker": "smarter_child",
       "text": "Leevee came asking for her a little later. I told her the same.",
       "effects": [
         {
@@ -128,7 +128,7 @@
       "end": true
     },
     "after": {
-      "speaker": "bartender",
+      "speaker": "smarter_child",
       "text": "Same story as before, detective. Food, snacks, Frequency Tower. If you find her, tell her the ketchup’s on the house.",
       "end": true,
       "final": true,
@@ -141,12 +141,12 @@
       ]
     },
     "end": {
-      "speaker": "bartender",
+      "speaker": "smarter_child",
       "text": "Come back anytime.",
       "end": true
     },
     "after2": {
-      "speaker": "bartender",
+      "speaker": "smarter_child",
       "text": "We send a real knife out with every takeaway. Plastic ones lack conviction. If you find hers, I’d like it back.",
       "effects": [
         {
@@ -159,7 +159,7 @@
       "final": true
     },
     "after3": {
-      "speaker": "bartender",
+      "speaker": "smarter_child",
       "text": "You’ve been in here more than my regulars today. I opened you a tab. It’s empty. It’s a start.",
       "effects": [
         {

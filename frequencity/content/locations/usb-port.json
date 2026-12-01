@@ -195,15 +195,26 @@
           173.7
         ],
         "target": [
-          209.0,
-          3.03,
-          176.95
+          208.4,
+          3.0,
+          177.4
         ],
         "fov": 49,
         "trackFrontage": true,
         "portrait": {
-          "fov": 59
+          "fov": 59,
+          "target": [
+            209.3,
+            2.95,
+            176.95
+          ]
         },
+        "frameSubject": [
+          209.5,
+          3.4,
+          176.92
+        ],
+        "_playtest1": "Playtest 2026-11-30 item 1.1: aimed at the midpoint of the officer and the arrival cube (was toward the TRANSFER LOG board, which left a wall corner in narrow windows). Phones aim at the officer. frameSubject = the officer's head; camera-rig turns toward it if it leaves the centre 70% of the screen.",
         "_note": "2026-11-20 judge round 3: eye 1.07 and the officer at 2.8 m; the stop now stands 3.2 m back, clear of the rope stanchion, at 1.15 m. Judge round 7: with the per-location cast size the eye returns to the standard 1.25 (this stop and Lost & Found), the look lifted with it.",
         "_fix10": "Fix 10A: aimed between the officer (7 degrees left) and the TRANSFER LOG board (right of him), now that he stands clear of the board."
       },

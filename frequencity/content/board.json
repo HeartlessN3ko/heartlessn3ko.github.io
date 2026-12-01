@@ -49,7 +49,9 @@
       "slot": "Question {n}",
       "ready": "You hold both cards",
       "missing": "A card is still out in the city",
-      "next": "Next"
+      "next": "Next",
+      "locked": "???",
+      "lockedLabel": "Answer the question before it to reveal this one."
     },
     "next": {
       "arrange": "Next: question {n}, marked above. Choose Red string and tie the two Clue cards that answer it.",
@@ -62,7 +64,7 @@
       "right": "Right · connection {n} confirmed ({done} of {total})",
       "already": "Already confirmed · connection {n}",
       "related": "Real clues, wrong pair",
-      "relatedText": "Both are Clue cards, but they don’t answer the same question. Each one leaves something open:",
+      "relatedText": "Both are Clue cards, but they don’t answer the same question.",
       "wrong": "Wrong · these don’t connect",
       "wrongOne": "“{card}” is {role}. Only Clue cards connect.",
       "wrongBoth": "Neither card is a clue. Only Clue cards connect; Theory and Background cards never do.",
@@ -72,7 +74,8 @@
       },
       "noteTitle": "Your note",
       "note": "Notes are yours. A string to a note is your own theory: it never confirms a connection.",
-      "remove": "Remove this string"
+      "remove": "Remove this string",
+      "notYet": "Real clues, but they don’t answer question {n}. Work on question {n} first."
     },
     "hints": {
       "_note": "Two tiers: the marked question and the standing footer line already name the next question, so a Hint starts with a card.",
@@ -108,6 +111,13 @@
       "top": "Back to the top ↑",
       "moreLabel": "Scroll down: {n} more cards below",
       "topLabel": "Scroll the board back to the top"
+    },
+    "teach": {
+      "_note": "Playtest 2026-11-30 item 2.2: a one-time guided first connection, shown the first time the player holds both cards for question 1.",
+      "step1": "Your first connection. Tap Red string.",
+      "step2": "Tap one Clue card. Clue cards are the ones that can take red string; they light up.",
+      "step3": "Now tap the Clue card that answers the same question: {question}",
+      "skip": "I’ve got it"
     }
   },
   "headings": [
@@ -131,9 +141,11 @@
         "e1_pickup",
         "e3_sighting"
       ],
-      "question": "Why did Skye go out?",
+      "question": "Why did Skye leave home?",
       "title": "She went out for food",
-      "text": "The pickup slip and the bartender agree: Skye collected her food today and walked off with it."
+      "text": "The pickup slip and the bartender agree: Skye collected her food today and walked off with it.",
+      "_questionWas": "Why did Skye go out?",
+      "_playtest": "Playtest 2026-11-30 item 2.1: the questions along the top were answers in disguise (food, music to the tower). They are neutral now, and only the current one shows; later ones read ??? until the one before is answered (src/ui/board.js). Phase 3 adds \"Who saw her last?\" as a fourth."
     },
     {
       "id": "d2",
@@ -141,10 +153,11 @@
         "e2_transfer",
         "e4_access"
       ],
-      "question": "Where did Skye’s song renders go?",
+      "question": "Where did she go next?",
       "title": "The song renders went to Savage Cat Productions",
       "text": "Skye asked for her latest song renders to go to Savage Cat Productions instead of Voidworks, and someone used Frequency Tower’s roof entrance after hours.",
-      "_note": "[CANDIDATE] Items 85, 86: was “The music went to the tower” / “…to go to Frequency Tower instead of Voidworks, and someone used its rooftop entrance after hours.” The renders now go to Savage Cat Productions (E2); which roof the E4 log records is Skye's call, so “its” became “a”. Round 7 (judge 7b): was “Where did Skye’s music go?” / “The music went to Savage Cat” / “her latest music … a rooftop entrance”; E2 now says song renders everywhere and E4 names Frequency Tower’s roof."
+      "_note": "[CANDIDATE] Items 85, 86: was “The music went to the tower” / “…to go to Frequency Tower instead of Voidworks, and someone used its rooftop entrance after hours.” The renders now go to Savage Cat Productions (E2); which roof the E4 log records is Skye's call, so “its” became “a”. Round 7 (judge 7b): was “Where did Skye’s music go?” / “The music went to Savage Cat” / “her latest music … a rooftop entrance”; E2 now says song renders everywhere and E4 names Frequency Tower’s roof.",
+      "_questionWas": "Where did Skye’s song renders go?"
     },
     {
       "id": "d3",
@@ -152,10 +165,11 @@
         "e3_sighting",
         "e4_access"
       ],
-      "question": "Where did she go after the bar?",
+      "question": "Where is she now?",
       "title": "A lead on the roof",
       "text": "The bartender saw Skye walk toward Frequency Tower. Someone used its roof entrance afterward. The rooftop is worth checking.",
-      "_note": "[CANDIDATE] Round 7: was “walk toward the tower. Someone used the roof entrance afterward.”; E3 and E4 both name Frequency Tower now."
+      "_note": "[CANDIDATE] Round 7: was “walk toward the tower. Someone used the roof entrance afterward.”; E3 and E4 both name Frequency Tower now.",
+      "_questionWas": "Where did she go after the bar?"
     }
   ],
   "links": [
@@ -251,13 +265,17 @@
           }
         ]
       },
-      "text": "Two of your clues answer question 1 on the Board: why did Skye go out? Tie them with red string.",
+      "text": "Two of your clues answer question 1 on the Board. Tie them with red string.",
       "shortText": "Board · Answer question 1",
-      "boardHint": "Two of your Clue cards answer question 1. Choose Red string and tap both."
+      "boardHint": "Two of your Clue cards answer question 1. Choose Red string and tap both.",
+      "_textWas": "Two of your clues answer question 1 on the Board: why did Skye go out? Tie them with red string."
     },
     {
       "when": {
         "all": [
+          {
+            "flag": "deduce:d1"
+          },
           {
             "evidence": "e2_transfer"
           },
@@ -271,13 +289,17 @@
           }
         ]
       },
-      "text": "Two of your clues answer question 2 on the Board: where did Skye’s music go? Tie them with red string.",
+      "text": "Two of your clues answer question 2 on the Board. Tie them with red string.",
       "shortText": "Board · Answer question 2",
-      "boardHint": "Two of your Clue cards answer question 2. Choose Red string and tap both."
+      "boardHint": "Two of your Clue cards answer question 2. Choose Red string and tap both.",
+      "_textWas": "Two of your clues answer question 2 on the Board: where did Skye’s music go? Tie them with red string."
     },
     {
       "when": {
         "all": [
+          {
+            "flag": "deduce:d2"
+          },
           {
             "evidence": "e3_sighting"
           },
@@ -291,9 +313,10 @@
           }
         ]
       },
-      "text": "Two of your clues answer question 3 on the Board: where did she go after the bar? Tie them with red string.",
+      "text": "Two of your clues answer question 3 on the Board. Tie them with red string.",
       "shortText": "Board · Answer question 3",
-      "boardHint": "Two of your Clue cards answer question 3. Choose Red string and tap both."
+      "boardHint": "Two of your Clue cards answer question 3. Choose Red string and tap both.",
+      "_textWas": "Two of your clues answer question 3 on the Board: where did she go after the bar? Tie them with red string."
     },
     {
       "when": {

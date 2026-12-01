@@ -71,20 +71,6 @@
       }
     },
     {
-      "id": "opening-tv",
-      "at": [
-        0,
-        2.15,
-        -15.684
-      ],
-      "size": [
-        2.4,
-        1.35
-      ],
-      "video": "assets/video/agents-of-chaos-opening.mp4",
-      "poster": "assets/video/agents-of-chaos-opening.jpg"
-    },
-    {
       "id": "oracle-riser",
       "_note": "Display riser for case 05 (judge round 2, A.3): a 5.5 cm plinth on the case floor (y 0.86) that the three Oracle panels stand in. No text.",
       "at": [
@@ -590,7 +576,8 @@
           "label": "People studies",
           "dir": "left"
         }
-      ]
+      ],
+      "_playtest5": "Playtest 2026-11-30 item 5: each video plays in one place only; the Agents of Chaos opening plays only on the living room TV, looping a muted mid-film segment. The museum TV no longer plays it; this stop is on the Phase 0 cut list awaiting Skye."
     },
     {
       "id": "realm",
@@ -1108,28 +1095,6 @@
           "kicker": "Discovery"
         }
       ]
-    },
-    {
-      "id": "opening-tv",
-      "kind": "inspect",
-      "label": "Agents of Chaos · Opening",
-      "_fix8": "Fix round 8 (judge 8f nit: on phone the magnifier sat on Sprocket's face in the film). Moved to the screen's lower-right corner.",
-      "at": [
-        0.95,
-        1.62,
-        -15.67
-      ],
-      "positions": [
-        "museum-tv"
-      ],
-      "action": {
-        "do": "inspect",
-        "title": "Agents of Chaos · Opening",
-        "text": "Agents of Chaos is Skye’s workplace sitcom set in Frequen City, starring the agents you have been meeting. This is its opening. Watch the full video with sound. It loops quietly while you explore.",
-        "video": "assets/video/agents-of-chaos-opening.mp4",
-        "poster": "assets/video/agents-of-chaos-opening.jpg",
-        "kicker": "Television"
-      }
     },
     {
       "id": "case04-diorama",
