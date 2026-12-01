@@ -22,7 +22,6 @@
     "name": "Sprocket",
     "color": "#79a8ff",
     "model": "assets/characters/cast/sprocket.glb",
-    "interactionSurface": "assets/outlines/sprocket.glb",
     "height": 1
   },
   "grok": {
@@ -165,7 +164,6 @@
     "name": "Leevee",
     "color": "#ffb0c8",
     "model": "assets/characters/cast/leevee.glb",
-    "interactionSurface": "assets/outlines/leevee.glb",
     "height": 1.32
   },
   "skye": {
