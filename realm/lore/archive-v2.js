@@ -218,7 +218,7 @@ window.SRX_PUBLIC_ARCHIVE = {
       id: "upper-plate",
       directories: ["places"], category: "places", title: "Midgar Upper Plate", subtitle: "Enclosed sectors 2, 4, 6, and 8",
       classification: "Open Civic Record",
-      image: srxAsset("locations/realm-train-station-above-plate.png", "Train station above the plate, serving Midgar's enclosed upper sectors."),
+      image: srxAsset("locations/sector-7-open-rail-station.png", "Open-air rail station in Sector 7 on Midgar's lower plate."),
       summary: "The upper plate contains Midgar's industrial, military, entertainment, and research districts.",
       body: [
         "Sector 2 houses industry and energy control; Sector 4 is reserved for military operations; Sector 6 is the Entertainment District, which contains Wall Market; Sector 8 houses corporate and research facilities.",
